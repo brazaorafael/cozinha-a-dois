@@ -1,202 +1,192 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-11-26T16:59:48-03:00",
+  "gerado_em": "2026-11-29T16:01:10-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "26/11/2026",
-    "dia_semana": "quinta",
+    "data": "29/11/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Carne Moída com Refogado de Pimentão",
+        "nome": "Escondidinho de Carne Moída com Purê de Mandioquinha Cremoso",
         "curso": "principal",
-        "tempo": "20 minutos",
-        "porque": "Uma opção de carne vermelha rápida e prática, ideal para um jantar durante a semana. O refogado de pimentão adiciona vegetais e sabor, garantindo um prato equilibrado e que pode render para o almoço do dia seguinte.",
+        "tempo": "45 minutos",
+        "porque": "Um prato reconfortante e completo com carne vermelha, que rende várias porções, perfeito para o jantar do casal e para sobrar para o almoço de uma pessoa. Preparo no forno, evitando frituras.",
         "tags": [
-          "carne_vermelha",
-          "refogado",
-          "rapido",
-          "facil"
+          "carne_moida",
+          "confort_food",
+          "forno",
+          "rende"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 colher (sopa) de azeite",
-          "1 cebola média picada",
-          "2 dentes de alho picados",
-          "500 g de patinho moído",
-          "1 pimentão vermelho médio picado",
-          "½ xícara (chá) de água",
-          "Sal e pimenta-do-reino moída na hora a gosto",
-          "Cebolinha picada a gosto para finalizar"
+          "Para o Recheio:",
+          "1 colher (sopa) de óleo",
+          "1 cebola picada",
+          "1 dente de alho amassado",
+          "500 g de carne moída",
+          "2 tomates, sem sementes, picados",
+          "1 cenoura ralada",
+          "1 colher (chá) de sal",
+          "1 pitada de pimenta-do-reino",
+          "1 colher (sopa) de salsa picada",
+          "½ caixinha de NESTLÉ® Creme de Leite Zero Lactose",
+          "Para o Purê de Mandioquinha:",
+          "600 g de mandioquinha cozida e amassada",
+          "½ caixinha de NESTLÉ® Creme de Leite Zero Lactose",
+          "1 colher (chá) de sal",
+          "1 pitada de noz-moscada",
+          "1 colher (sopa) de salsa picada"
         ],
         "preparo": [
-          "Aqueça o azeite em uma panela média em fogo médio. Refogue a cebola e o alho até ficarem macios.",
-          "Adicione a carne moída e aumente o fogo. Mexa e desfaça os grumos até a carne dourar por igual.",
-          "Junte o pimentão picado e refogue por mais 5 minutos.",
-          "Acrescente a água, tempere com sal e pimenta-do-reino. Misture bem e cozinhe por cerca de 10 minutos, ou até o líquido reduzir.",
-          "Finalize com cebolinha picada antes de servir."
+          "Para o recheio, aqueça o óleo em uma panela e refogue a cebola e o alho. Adicione a carne moída e cozinhe até dourar.",
+          "Acrescente os tomates, a cenoura, o sal e a pimenta-do-reino. Cozinhe por alguns minutos.",
+          "Finalize o recheio com a salsa e o creme de leite, misturando bem. Reserve.",
+          "Para o purê, misture a mandioquinha cozida e amassada com o creme de leite, sal, noz-moscada e salsa.",
+          "Em um refratário, espalhe metade do purê, cubra com o recheio de carne moída e finalize com o restante do purê.",
+          "Leve ao forno pré-aquecido para gratinar até dourar, por cerca de 25 minutos."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/carne-moida-com-refogado-de-pimentao",
-          "checked_at": "2026-11-26T20:01:46+00:00"
+          "suggested_url": "https://www.receitasnestle.com.br/receitas/escondidinho-de-carne-moida-com-mandioquinha-cremoso-em-45-minutos",
+          "checked_at": "2026-11-29T19:02:47+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/34714654/pexels-photo-34714654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Salteado de manjericão tailandês com carne moída, legumes, fatias de pepino e ovo frito sobre uma mesa de madeira.",
-          "bank_id": "34714654",
-          "credit": "UNDO KIM",
-          "query": "Carne Moída com Refogado de Pimentão"
+          "url": "https://images.pexels.com/photos/2162735/pexels-photo-2162735.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Visão de cima de Espaguete à Bolonhesa acompanhado de purê de batatas cremoso em uma mesa de jantar.",
+          "bank_id": "2162735",
+          "credit": "Quang Nguyen Vinh",
+          "query": "Escondidinho de Carne Moída com Purê de Mandioquinha Cremoso"
         },
-        "id": "carne-moida-com-refogado-de-pimentao-283735d9"
+        "id": "escondidinho-de-carne-moida-com-pure-de-mandioqu-80a90ab5"
       },
       {
-        "nome": "Carne de Panela com Calabresa e Legumes",
+        "nome": "Espetinho de Carne com Legumes",
         "curso": "principal",
         "tempo": "40 minutos",
-        "porque": "Um prato principal substancioso e reconfortante, com a preferência por carne vermelha e a adição de legumes variados. O preparo na panela de pressão é prático e garante a maciez da carne em pouco tempo, ideal para render uma porção extra para o almoço.",
+        "porque": "Uma opção de carne vermelha prática e equilibrada, com vegetais coloridos. Pode ser preparado no forno ou na grelha, ideal para porções individuais e para sobrar.",
         "tags": [
           "carne_vermelha",
-          "panela_de_pressao",
-          "legumes",
-          "jantar"
+          "forno",
+          "vegetais",
+          "pratico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 colher (sopa) de óleo",
-          "500g de acém em cubos",
-          "1 linguiça calabresa fatiada",
-          "1 cebola picada",
-          "2 dentes de alho amassados",
-          "1 tomate picado",
-          "1/2 xícara (chá) de extrato de tomate",
-          "2 batatas médias em cubos",
-          "2 cenouras médias em rodelas",
-          "1/2 xícara (chá) de milho verde",
+          "800g de alcatra em cubos",
           "Sal e pimenta-do-reino a gosto",
-          "Cheiro-verde picado a gosto",
-          "Água quente o suficiente para cobrir"
+          "1 cebola roxa em cubos",
+          "200g de tomates-cerejas",
+          "1 pimentão amarelo em cubos",
+          "1 pimentão verde em cubos",
+          "Azeite para regar",
+          "Espetinhos de madeira para churrasco"
         ],
         "preparo": [
-          "Em uma panela de pressão, aqueça o óleo e doure a carne em cubos. Retire e reserve.",
-          "Na mesma panela, doure a calabresa. Adicione a cebola e o alho, refogando até ficarem macios.",
-          "Acrescente o tomate picado e o extrato de tomate, mexendo por alguns minutos.",
-          "Retorne a carne à panela, junte as batatas, cenouras e o milho. Tempere com sal e pimenta.",
-          "Cubra com água quente, feche a panela e cozinhe por 20 minutos após o início da pressão.",
-          "Desligue o fogo, espere a pressão sair, abra a panela e finalize com cheiro-verde."
+          "Tempere a carne em cubos com sal e pimenta-do-reino.",
+          "Em espetinhos de madeira, intercale cubos de carne, cebola roxa, tomates-cerejas e pimentões (amarelo e verde).",
+          "Repita a sequência até completar os espetinhos, utilizando todos os ingredientes.",
+          "Disponha os espetinhos em uma fôrma com grelha, regue com azeite.",
+          "Leve ao forno médio pré-aquecido por 20 minutos ou até dourar.",
+          "Retire do forno e sirva em seguida, acompanhado de farofa e vinagrete (opcional)."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.guiadacozinha.com.br/receitas/carne-de-panela-com-calabresa-e-legumes/",
-          "checked_at": "2026-11-26T20:01:47+00:00"
+          "suggested_url": "https://www.guiadacozinha.com.br/receitas/espetinho-de-carne-com-legumes-veja-como-fazer-em-casa/",
+          "checked_at": "2026-11-29T19:02:48+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/4768954/pexels-photo-4768954.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Um prato colorido de legumes assados e carne em uma panela de cerâmica azul, ideal para jantares em família.",
-          "bank_id": "4768954",
-          "credit": "Denys Gromov",
-          "query": "Carne de Panela com Calabresa e Legumes"
+          "url": "https://images.pexels.com/photos/9510363/pexels-photo-9510363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosos espetinhos de carne de cordeiro grelhados acompanhados de brócolis frescos, perfeitos para uma refeição saborosa.",
+          "bank_id": "9510363",
+          "credit": "Karl Solano",
+          "query": "Espetinho de Carne com Legumes"
         },
-        "id": "carne-de-panela-com-calabresa-e-legumes-ceffdbb3"
+        "id": "espetinho-de-carne-com-legumes-30b1c454"
       },
       {
-        "nome": "Antepasto de Berinjela Assado",
+        "nome": "Salada Rápida de Grão-de-Bico",
         "curso": "entrada",
-        "tempo": "45 minutos",
-        "porque": "Uma entrada leve e saborosa, perfeita para abrir o apetite. É preparada no forno, evitando frituras, e pode ser feita com antecedência, rendendo para outras ocasiões. Rica em vegetais e fácil de fazer.",
+        "tempo": "15 minutos",
+        "porque": "Uma entrada leve, saudável e extremamente rápida de preparar, ideal para abrir o apetite sem pesar. Utiliza ingredientes simples e acessíveis.",
         "tags": [
-          "entrada",
+          "salada",
           "vegetariano",
-          "forno",
-          "facil"
+          "rapido",
+          "leve"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "2 berinjelas grandes",
-          "1 pimentão amarelo",
-          "1 pimentão verde",
-          "1 pimentão vermelho",
-          "2 cebolas médias",
-          "3 colheres (sopa) de azeitonas pretas picadas",
-          "3 colheres (sopa) de uvas-passas (opcional)",
-          "3 dentes de alho picados",
-          "Pimenta calabresa a gosto",
-          "Orégano a gosto",
-          "Sal a gosto",
-          "Azeite de oliva a gosto"
+          "1½ xícara (chá) de grão-de-bico cozido (1 lata)",
+          "2 colheres (sopa) de caldo de limão",
+          "4 colheres (sopa) de azeite",
+          "20 folhas de manjericão fresco",
+          "Sal e pimenta-do-reino moída na hora a gosto"
         ],
         "preparo": [
-          "Corte as berinjelas, pimentões e cebolas em cubos pequenos.",
-          "Em uma tigela grande, misture todos os vegetais cortados, o alho, azeitonas, uvas-passas, pimenta calabresa, orégano e sal.",
-          "Regue generosamente com azeite de oliva e misture bem para que todos os ingredientes fiquem envolvidos.",
-          "Espalhe a mistura em uma assadeira grande.",
-          "Leve ao forno pré-aquecido a 180°C por cerca de 45 minutos, mexendo a cada 15 minutos para dourar por igual.",
-          "Sirva morno ou frio, acompanhado de torradas ou pão italiano."
+          "Escorra o grão-de-bico da lata e, se desejar, lave em água corrente.",
+          "Em uma tigela, coloque o grão-de-bico escorrido.",
+          "Adicione o caldo de limão, o azeite e as folhas de manjericão picadas.",
+          "Tempere com sal e pimenta-do-reino a gosto.",
+          "Misture bem todos os ingredientes e sirva imediatamente."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://www.tudogostoso.com.br/receita/40720-antepasto-com-berinjela.html",
-          "title": "Antepasto com berinjela",
-          "domain": "tudogostoso.com.br",
-          "confidence": 0.72,
-          "checked_at": "2026-11-26T20:01:47+00:00"
+          "url": "https://panelinha.com.br/receita/salada-rapida-de-grao-de-bico",
+          "title": "Salada rápida de grão-de-bico - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-11-29T19:02:49+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://static.itdg.com.br/images/1200-675/e8f9191370f8417835468b1cdc96b8fa/shutterstock-2182030149.jpg",
-          "alt": "Antepasto de Berinjela Assado"
+          "url": "https://i.panelinha.com.br/i1/bk-3575-salada-grao-de-bico-mexicana.webp",
+          "alt": "Salada Rápida de Grão-de-Bico"
         },
-        "id": "antepasto-de-berinjela-assado-f1f80fd6"
+        "id": "salada-rapida-de-grao-de-bico-f701bcb3"
       },
       {
-        "nome": "Frutas Assadas com Farofa Doce Crocante e Iogurte",
+        "nome": "Creme de Papaia com Cassis",
         "curso": "sobremesa",
-        "tempo": "40 minutos",
-        "porque": "Uma sobremesa leve e equilibrada, que utiliza frutas frescas e é preparada no forno, sem fritura. A farofa crocante adiciona textura e a combinação com iogurte natural a torna uma opção saudável e deliciosa.",
+        "tempo": "10 minutos",
+        "porque": "Uma sobremesa clássica, leve e refrescante, perfeita para finalizar o jantar. É extremamente rápida e fácil de preparar, sem a necessidade de forno.",
         "tags": [
-          "sobremesa",
-          "frutas",
-          "forno",
-          "leve"
+          "fruta",
+          "rapido",
+          "leve",
+          "sem_forno"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "½ xícara (chá) de suco de laranja",
-          "1 xícara (chá) de morangos picados",
-          "½ colher (chá) de essência de baunilha",
-          "4 ameixas secas picadas (ou outra fruta como pêssego, pera)",
-          "2 colheres (sopa) de ameixa seca picada (para a farofa)",
-          "2 colheres (sopa) de aveia em flocos",
-          "1 colher (sopa) de coco ralado",
-          "1 colher (sopa) de azeite",
-          "1 colher (sopa) de água",
-          "1 colher (sopa) de amêndoas em lascas",
-          "2 potes de iogurte natural (170g cada)"
+          "1 mamão papaia maduro, sem casca e sem sementes (cerca de 400g)",
+          "350g de sorvete de creme",
+          "Licor de cassis a gosto para servir"
         ],
         "preparo": [
-          "Em uma assadeira pequena, misture o suco de laranja, morangos picados, baunilha e as ameixas picadas.",
-          "Para a farofa, bata a ameixa, aveia, coco ralado, azeite e água no liquidificador até formar uma pasta.",
-          "Espalhe a pasta em outra assadeira e adicione as amêndoas em lascas.",
-          "Leve as duas assadeiras ao forno médio (200°C) pré-aquecido por cerca de 40 minutos, mexendo as frutas na metade do tempo.",
-          "Sirva as frutas assadas ainda quentes, com o suco que se formou, acompanhadas do iogurte natural e da farofa crocante."
+          "Descasque o mamão papaia, descarte as sementes e corte a polpa em pedaços.",
+          "Congele os pedaços de mamão por algumas horas até ficarem firmes.",
+          "No liquidificador ou processador, bata o mamão congelado com o sorvete de creme até obter um creme homogêneo.",
+          "Sirva imediatamente em taças individuais.",
+          "Regue com licor de cassis a gosto antes de servir."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://www.receitasnestle.com.br/receitas/frutas-assadas-com-farofa-doce-crocante-e-iogurte",
-          "title": "Frutas Assadas com Farofa Doce Crocante e Iogurte",
-          "domain": "receitasnestle.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-11-26T20:01:50+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.panelinha.com.br/receita/Creme-de-papaia-congelado-com-licor-de-cassis",
+          "checked_at": "2026-11-29T19:02:50+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/834225dade429b97068139ea198e0561.jpg",
-          "alt": "Frutas Assadas com Farofa Doce Crocante e Iogurte"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/264727/pexels-photo-264727.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Uma panqueca de dar água na boca coberta com frutas frescas e creme em um prato estiloso, perfeita para um café da manhã doce.",
+          "bank_id": "264727",
+          "credit": "Pixabay",
+          "query": "Creme de Papaia com Cassis"
         },
-        "id": "frutas-assadas-com-farofa-doce-crocante-e-iogurt-f86d5d55"
+        "id": "creme-de-papaia-com-cassis-c6f7ec8b"
       }
     ]
   },
