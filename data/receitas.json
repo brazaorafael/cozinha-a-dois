@@ -1,192 +1,193 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-11-29T16:01:10-03:00",
+  "gerado_em": "2026-11-30T20:56:01-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "29/11/2026",
-    "dia_semana": "domingo",
+    "data": "30/11/2026",
+    "dia_semana": "segunda",
     "pratos": [
       {
-        "nome": "Escondidinho de Carne Moída com Purê de Mandioquinha Cremoso",
+        "nome": "Bife Grelhado com Vinagrete",
         "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Um prato reconfortante e completo com carne vermelha, que rende várias porções, perfeito para o jantar do casal e para sobrar para o almoço de uma pessoa. Preparo no forno, evitando frituras.",
-        "tags": [
-          "carne_moida",
-          "confort_food",
-          "forno",
-          "rende"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "Para o Recheio:",
-          "1 colher (sopa) de óleo",
-          "1 cebola picada",
-          "1 dente de alho amassado",
-          "500 g de carne moída",
-          "2 tomates, sem sementes, picados",
-          "1 cenoura ralada",
-          "1 colher (chá) de sal",
-          "1 pitada de pimenta-do-reino",
-          "1 colher (sopa) de salsa picada",
-          "½ caixinha de NESTLÉ® Creme de Leite Zero Lactose",
-          "Para o Purê de Mandioquinha:",
-          "600 g de mandioquinha cozida e amassada",
-          "½ caixinha de NESTLÉ® Creme de Leite Zero Lactose",
-          "1 colher (chá) de sal",
-          "1 pitada de noz-moscada",
-          "1 colher (sopa) de salsa picada"
-        ],
-        "preparo": [
-          "Para o recheio, aqueça o óleo em uma panela e refogue a cebola e o alho. Adicione a carne moída e cozinhe até dourar.",
-          "Acrescente os tomates, a cenoura, o sal e a pimenta-do-reino. Cozinhe por alguns minutos.",
-          "Finalize o recheio com a salsa e o creme de leite, misturando bem. Reserve.",
-          "Para o purê, misture a mandioquinha cozida e amassada com o creme de leite, sal, noz-moscada e salsa.",
-          "Em um refratário, espalhe metade do purê, cubra com o recheio de carne moída e finalize com o restante do purê.",
-          "Leve ao forno pré-aquecido para gratinar até dourar, por cerca de 25 minutos."
-        ],
-        "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://www.receitasnestle.com.br/receitas/escondidinho-de-carne-moida-com-mandioquinha-cremoso-em-45-minutos",
-          "checked_at": "2026-11-29T19:02:47+00:00"
-        },
-        "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/2162735/pexels-photo-2162735.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Visão de cima de Espaguete à Bolonhesa acompanhado de purê de batatas cremoso em uma mesa de jantar.",
-          "bank_id": "2162735",
-          "credit": "Quang Nguyen Vinh",
-          "query": "Escondidinho de Carne Moída com Purê de Mandioquinha Cremoso"
-        },
-        "id": "escondidinho-de-carne-moida-com-pure-de-mandioqu-80a90ab5"
-      },
-      {
-        "nome": "Espetinho de Carne com Legumes",
-        "curso": "principal",
-        "tempo": "40 minutos",
-        "porque": "Uma opção de carne vermelha prática e equilibrada, com vegetais coloridos. Pode ser preparado no forno ou na grelha, ideal para porções individuais e para sobrar.",
+        "tempo": "25 minutos",
+        "porque": "Carne vermelha, preparo rápido na grelha (frigideira), equilibrado com o frescor do vinagrete e diferente de outros bifes na lista de 'evitar'.",
         "tags": [
           "carne_vermelha",
-          "forno",
-          "vegetais",
-          "pratico"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "800g de alcatra em cubos",
-          "Sal e pimenta-do-reino a gosto",
-          "1 cebola roxa em cubos",
-          "200g de tomates-cerejas",
-          "1 pimentão amarelo em cubos",
-          "1 pimentão verde em cubos",
-          "Azeite para regar",
-          "Espetinhos de madeira para churrasco"
-        ],
-        "preparo": [
-          "Tempere a carne em cubos com sal e pimenta-do-reino.",
-          "Em espetinhos de madeira, intercale cubos de carne, cebola roxa, tomates-cerejas e pimentões (amarelo e verde).",
-          "Repita a sequência até completar os espetinhos, utilizando todos os ingredientes.",
-          "Disponha os espetinhos em uma fôrma com grelha, regue com azeite.",
-          "Leve ao forno médio pré-aquecido por 20 minutos ou até dourar.",
-          "Retire do forno e sirva em seguida, acompanhado de farofa e vinagrete (opcional)."
-        ],
-        "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://www.guiadacozinha.com.br/receitas/espetinho-de-carne-com-legumes-veja-como-fazer-em-casa/",
-          "checked_at": "2026-11-29T19:02:48+00:00"
-        },
-        "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/9510363/pexels-photo-9510363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosos espetinhos de carne de cordeiro grelhados acompanhados de brócolis frescos, perfeitos para uma refeição saborosa.",
-          "bank_id": "9510363",
-          "credit": "Karl Solano",
-          "query": "Espetinho de Carne com Legumes"
-        },
-        "id": "espetinho-de-carne-com-legumes-30b1c454"
-      },
-      {
-        "nome": "Salada Rápida de Grão-de-Bico",
-        "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Uma entrada leve, saudável e extremamente rápida de preparar, ideal para abrir o apetite sem pesar. Utiliza ingredientes simples e acessíveis.",
-        "tags": [
-          "salada",
-          "vegetariano",
+          "grelhado",
           "rapido",
-          "leve"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1½ xícara (chá) de grão-de-bico cozido (1 lata)",
-          "2 colheres (sopa) de caldo de limão",
-          "4 colheres (sopa) de azeite",
-          "20 folhas de manjericão fresco",
-          "Sal e pimenta-do-reino moída na hora a gosto"
-        ],
-        "preparo": [
-          "Escorra o grão-de-bico da lata e, se desejar, lave em água corrente.",
-          "Em uma tigela, coloque o grão-de-bico escorrido.",
-          "Adicione o caldo de limão, o azeite e as folhas de manjericão picadas.",
-          "Tempere com sal e pimenta-do-reino a gosto.",
-          "Misture bem todos os ingredientes e sirva imediatamente."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/salada-rapida-de-grao-de-bico",
-          "title": "Salada rápida de grão-de-bico - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-11-29T19:02:49+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-3575-salada-grao-de-bico-mexicana.webp",
-          "alt": "Salada Rápida de Grão-de-Bico"
-        },
-        "id": "salada-rapida-de-grao-de-bico-f701bcb3"
-      },
-      {
-        "nome": "Creme de Papaia com Cassis",
-        "curso": "sobremesa",
-        "tempo": "10 minutos",
-        "porque": "Uma sobremesa clássica, leve e refrescante, perfeita para finalizar o jantar. É extremamente rápida e fácil de preparar, sem a necessidade de forno.",
-        "tags": [
-          "fruta",
-          "rapido",
-          "leve",
-          "sem_forno"
+          "equilibrado"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 mamão papaia maduro, sem casca e sem sementes (cerca de 400g)",
-          "350g de sorvete de creme",
-          "Licor de cassis a gosto para servir"
+          "2 bifes de contrafilé (ou outro corte de sua preferência)",
+          "1 colher (chá) de azeite",
+          "Sal a gosto",
+          "Pimenta-do-reino moída na hora a gosto",
+          "1 tomate maduro picado em cubos pequenos",
+          "1/2 cebola pequena picada finamente",
+          "2 colheres (sopa) de azeite extra virgem (para o vinagrete)",
+          "1 colher (sopa) de vinagre de vinho tinto ou maçã (para o vinagrete)",
+          "Cheiro-verde picado a gosto (para o vinagrete)"
         ],
         "preparo": [
-          "Descasque o mamão papaia, descarte as sementes e corte a polpa em pedaços.",
-          "Congele os pedaços de mamão por algumas horas até ficarem firmes.",
-          "No liquidificador ou processador, bata o mamão congelado com o sorvete de creme até obter um creme homogêneo.",
-          "Sirva imediatamente em taças individuais.",
-          "Regue com licor de cassis a gosto antes de servir."
+          "Tempere os bifes de contrafilé com sal e pimenta-do-reino moída na hora.",
+          "Para o vinagrete, misture em uma tigela o tomate picado, a cebola picada e o cheiro-verde.",
+          "Adicione 2 colheres de sopa de azeite e 1 colher de sopa de vinagre ao vinagrete. Tempere com sal e pimenta a gosto e reserve.",
+          "Aqueça uma frigideira grande (de preferência de ferro ou antiaderente) em fogo alto com 1 colher de chá de azeite.",
+          "Quando a frigideira estiver bem quente, coloque os bifes. Deixe dourar por cerca de 3 a 4 minutos de cada lado para um ponto malpassado, ou ajuste ao seu gosto.",
+          "Retire os bifes da frigideira e deixe-os descansar por alguns minutos antes de fatiar, para que os sucos se redistribuam.",
+          "Sirva os bifes grelhados imediatamente, acompanhados do vinagrete fresco."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/Creme-de-papaia-congelado-com-licor-de-cassis",
-          "checked_at": "2026-11-29T19:02:50+00:00"
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/bife-grelhado-com-vinagrete",
+          "title": "Bife grelhado com vinagrete - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-11-30T23:57:40+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/264727/pexels-photo-264727.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Uma panqueca de dar água na boca coberta com frutas frescas e creme em um prato estiloso, perfeita para um café da manhã doce.",
-          "bank_id": "264727",
-          "credit": "Pixabay",
-          "query": "Creme de Papaia com Cassis"
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-6334-bife-grelhado-com-vinagrete.webp",
+          "alt": "Bife Grelhado com Vinagrete"
         },
-        "id": "creme-de-papaia-com-cassis-c6f7ec8b"
+        "id": "bife-grelhado-com-vinagrete-f66a1291"
+      },
+      {
+        "nome": "Frango com Quiabo",
+        "curso": "principal",
+        "tempo": "40 minutos",
+        "porque": "Prato completo com proteína e vegetais, refogado, saboroso e diferente das outras receitas de frango na lista de 'evitar'. Ideal para sobrar.",
+        "tags": [
+          "frango",
+          "refogado",
+          "completo",
+          "caseiro"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "1 kg de coxa e sobrecoxa de frango sem pele",
+          "2 colheres (sopa) de azeite",
+          "1 cebola média picada",
+          "2 dentes de alho picados",
+          "1 pimentão verde pequeno picado",
+          "2 tomates maduros picados",
+          "1/2 xícara (chá) de extrato de tomate",
+          "1 xícara (chá) de água",
+          "500 g de quiabo",
+          "Sal a gosto",
+          "Pimenta-do-reino a gosto",
+          "Cheiro-verde picado a gosto"
+        ],
+        "preparo": [
+          "Tempere o frango com sal e pimenta-do-reino a gosto.",
+          "Em uma panela grande, aqueça o azeite em fogo médio-alto. Doure o frango em porções até ficar bem selado. Retire e reserve.",
+          "Na mesma panela, refogue a cebola, o alho e o pimentão até ficarem macios. Adicione os tomates picados e o extrato de tomate, refogando por mais alguns minutos.",
+          "Retorne o frango dourado para a panela. Adicione a água, tampe e cozinhe em fogo baixo por cerca de 20 minutos, ou até o frango ficar macio.",
+          "Enquanto o frango cozinha, lave e seque bem o quiabo. Corte as pontas e pique em rodelas de aproximadamente 1 cm.",
+          "Adicione o quiabo picado ao frango na panela e cozinhe por mais 10 a 15 minutos, ou até o quiabo ficar macio e sem baba, mexendo ocasionalmente.",
+          "Finalize o prato com cheiro-verde picado a gosto e sirva quente, acompanhado de arroz branco."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/frango-com-quiabo",
+          "title": "Frango com quiabo - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-11-30T23:57:40+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-3716-30-panelinha-29-01-20-foto260.webp",
+          "alt": "Frango com Quiabo"
+        },
+        "id": "frango-com-quiabo-aa344cf0"
+      },
+      {
+        "nome": "Patê de Atum",
+        "curso": "entrada",
+        "tempo": "10 minutos",
+        "porque": "Uma entrada leve, prática e rápida de preparar, ideal para abrir o apetite. Rende bem e é fácil de ter ingredientes em casa.",
+        "tags": [
+          "facil",
+          "rapido",
+          "frio",
+          "proteina"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "1 lata de atum em conserva (em água ou óleo, escorrido)",
+          "1/2 cebola pequena picada finamente",
+          "2 colheres (sopa) de maionese",
+          "1 colher (sopa) de azeite",
+          "Raspas de 1/2 limão (opcional)",
+          "Sal a gosto",
+          "Pimenta-do-reino a gosto",
+          "Cheiro-verde picado a gosto (para decorar)"
+        ],
+        "preparo": [
+          "Escorra bem o atum e coloque em uma tigela. Com um garfo, desfaça o atum.",
+          "Pique a cebola bem fininha e adicione ao atum na tigela.",
+          "Acrescente a maionese, o azeite e as raspas de limão (se for usar).",
+          "Misture todos os ingredientes muito bem até obter uma pasta homogênea.",
+          "Tempere com sal e pimenta-do-reino a gosto, ajustando conforme sua preferência.",
+          "Transfira o patê para um recipiente e leve à geladeira por pelo menos 15 minutos para firmar os sabores antes de servir.",
+          "Sirva o patê de atum com torradas, pães ou vegetais frescos."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/pate-de-atum",
+          "title": "Patê de atum - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-11-30T23:57:40+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-5853-pate.webp",
+          "alt": "Patê de Atum"
+        },
+        "id": "pate-de-atum-d0741874"
+      },
+      {
+        "nome": "Amendoim Doce",
+        "curso": "sobremesa",
+        "tempo": "15 minutos",
+        "porque": "Sobremesa clássica, fácil e rápida de fazer com poucos ingredientes, perfeita para um doce caseiro.",
+        "tags": [
+          "doce",
+          "rapido",
+          "caseiro",
+          "amendoim"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "1 xícara (chá) de amendoim cru",
+          "1 xícara (chá) de açúcar",
+          "1 xícara (chá) de água"
+        ],
+        "preparo": [
+          "Em uma panela de fundo grosso, junte o amendoim cru, o açúcar e a água.",
+          "Leve a panela ao fogo médio e comece a mexer. Deixe ferver, mexendo sempre para que o açúcar não grude no fundo.",
+          "Continue mexendo. Quando a calda começar a engrossar e o açúcar cristalizar, formando uma 'areia' em volta dos amendoins, mexa rápido e vigorosamente por cerca de 4 minutos.",
+          "Desligue o fogo e transfira o amendoim doce imediatamente para outra vasilha ou uma assadeira untada.",
+          "Espalhe bem os amendoins na assadeira, separando-os com uma colher, e dê uma chacoalhada para que não grudem uns nos outros.",
+          "Deixe o amendoim doce esfriar completamente em temperatura ambiente antes de servir ou guardar."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://receitas.globo.com/ana-maria-braga/doces/amendoim-doce.ghtml",
+          "title": "Amendoim doce | Receitas",
+          "domain": "receitas.globo.com",
+          "confidence": 1.0,
+          "checked_at": "2026-11-30T23:57:42+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://s2-receitas.glbimg.com/aJMWf4bLP-OUcLM8uPkoIK4bqtY=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2025/9/f/Ba89HGSCqc329cUF9wkA/amendoim-doce.jpg",
+          "alt": "Amendoim Doce"
+        },
+        "id": "amendoim-doce-c7ef73b2"
       }
     ]
   },

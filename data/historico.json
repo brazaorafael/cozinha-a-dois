@@ -6582,5 +6582,41 @@
     ],
     "data": "29/11/2026",
     "fonte_status": "unverified"
+  },
+  {
+    "id": "frango-com-quiabo-aa344cf0",
+    "titulo": "Frango com Quiabo",
+    "tags": [
+      "frango",
+      "refogado",
+      "completo",
+      "caseiro"
+    ],
+    "data": "30/11/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "pate-de-atum-d0741874",
+    "titulo": "Patê de Atum",
+    "tags": [
+      "facil",
+      "rapido",
+      "frio",
+      "proteina"
+    ],
+    "data": "30/11/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "amendoim-doce-c7ef73b2",
+    "titulo": "Amendoim Doce",
+    "tags": [
+      "doce",
+      "rapido",
+      "caseiro",
+      "amendoim"
+    ],
+    "data": "30/11/2026",
+    "fonte_status": "verified"
   }
 ]
