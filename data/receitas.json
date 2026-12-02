@@ -1,42 +1,114 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-11-30T20:56:01-03:00",
+  "gerado_em": "2026-12-02T05:31:09-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "30/11/2026",
-    "dia_semana": "segunda",
+    "data": "02/12/2026",
+    "dia_semana": "quarta",
     "pratos": [
       {
-        "nome": "Bife Grelhado com Vinagrete",
+        "nome": "Bife acebolado",
         "curso": "principal",
-        "tempo": "25 minutos",
-        "porque": "Carne vermelha, preparo rápido na grelha (frigideira), equilibrado com o frescor do vinagrete e diferente de outros bifes na lista de 'evitar'.",
+        "tempo": "30 minutos",
+        "porque": "Clássico brasileiro infalível para o casal, rápido e com técnica explicada para a carne ficar macia e a cebola no ponto.",
         "tags": [
           "carne_vermelha",
-          "grelhado",
           "rapido",
-          "equilibrado"
+          "facil"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de bife de contrafilé ou alcatra",
+          "2 cebolas grandes cortadas em rodelas",
+          "2 colheres de sopa de manteiga",
+          "1 colher de sopa de azeite",
+          "Sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Tempere os bifes com sal e pimenta-do-reino a gosto.",
+          "Aqueça uma frigideira grande com o azeite e metade da manteiga em fogo alto.",
+          "Grele os bifes rapidamente de cada vez para não juntar água e reserve.",
+          "Na mesma frigideira, adicione o restante da manteiga e refogue as cebolas até dourarem.",
+          "Retorne os bifes para a frigideira junto com as cebolas apenas para aquecer e sirva."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/bife-acebolado",
+          "title": "Bife acebolado - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-02T08:31:17+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+          "alt": "Bife acebolado"
+        },
+        "id": "bife-acebolado-959638fa"
+      },
+      {
+        "nome": "Estrogonofe de carne",
+        "curso": "principal",
+        "tempo": "40 minutos",
+        "porque": "Preparo favorito com carne vermelha que rende perfeitamente para o jantar a dois e sobra na medida certa para o almoço individual.",
+        "tags": [
+          "carne_vermelha",
+          "pratico",
+          "conforto"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de miolo de alcatra em tiras",
+          "1 caixa de creme de leite fresco",
+          "200g de cogumelos fatiados",
+          "2 colheres de sopa de extrato de tomate",
+          "1 cebola picada e 2 dentes de alho picados"
+        ],
+        "preparo": [
+          "Tempere as tiras de carne com sal e pimenta.",
+          "Doure a carne em uma panela quente com um fio de azeite e reserve.",
+          "Na mesma panela, refogue a cebola, o alho e os cogumelos até maciarem.",
+          "Acrescente o extrato de tomate e devolva a carne à panela.",
+          "Misture o creme de leite fresco, deixe aquecer sem ferver e finalize."
+        ],
+        "fonte": {
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://panelinha.com.br/receita/estrogonofe-de-carne",
+          "checked_at": "2026-12-02T08:31:17+00:00"
+        },
+        "imagem": {
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/29935503/pexels-photo-29935503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Um delicioso prato de estrogonofe de carne com arroz e vegetais servido à mesa.",
+          "bank_id": "29935503",
+          "credit": "khezez  | خزاز",
+          "query": "Estrogonofe de carne"
+        },
+        "id": "estrogonofe-de-carne-b437bab9"
+      },
+      {
+        "nome": "Bife grelhado com vinagrete",
+        "curso": "entrada",
+        "tempo": "20 minutos",
+        "porque": "Prato fresco e rápido que traz um toque de churrasco para o dia a dia com preparo simples na grelha ou frigideira.",
+        "tags": [
+          "entrada",
+          "fresco",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 bifes de contrafilé (ou outro corte de sua preferência)",
-          "1 colher (chá) de azeite",
-          "Sal a gosto",
-          "Pimenta-do-reino moída na hora a gosto",
-          "1 tomate maduro picado em cubos pequenos",
-          "1/2 cebola pequena picada finamente",
-          "2 colheres (sopa) de azeite extra virgem (para o vinagrete)",
-          "1 colher (sopa) de vinagre de vinho tinto ou maçã (para o vinagrete)",
-          "Cheiro-verde picado a gosto (para o vinagrete)"
+          "2 tomates picados em cubos pequenos",
+          "1 cebola pequena picada",
+          "1/2 pimentão verde picado",
+          "Azeite, vinagre, sal e cheiro-verde a gosto"
         ],
         "preparo": [
-          "Tempere os bifes de contrafilé com sal e pimenta-do-reino moída na hora.",
-          "Para o vinagrete, misture em uma tigela o tomate picado, a cebola picada e o cheiro-verde.",
-          "Adicione 2 colheres de sopa de azeite e 1 colher de sopa de vinagre ao vinagrete. Tempere com sal e pimenta a gosto e reserve.",
-          "Aqueça uma frigideira grande (de preferência de ferro ou antiaderente) em fogo alto com 1 colher de chá de azeite.",
-          "Quando a frigideira estiver bem quente, coloque os bifes. Deixe dourar por cerca de 3 a 4 minutos de cada lado para um ponto malpassado, ou ajuste ao seu gosto.",
-          "Retire os bifes da frigideira e deixe-os descansar por alguns minutos antes de fatiar, para que os sucos se redistribuam.",
-          "Sirva os bifes grelhados imediatamente, acompanhados do vinagrete fresco."
+          "Higienize e pique todos os vegetais em cubos bem pequenos.",
+          "Em uma tigela, misture o tomate, a cebola e o pimentão.",
+          "Tempere com azeite, vinagre, sal e cheiro-verde picado.",
+          "Deixe descansar por alguns minutos para apurar o sabor e sirva como entrada."
         ],
         "fonte": {
           "status": "verified",
@@ -44,150 +116,53 @@
           "title": "Bife grelhado com vinagrete - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-11-30T23:57:40+00:00"
+          "checked_at": "2026-12-02T08:31:18+00:00"
         },
         "imagem": {
           "kind": "source",
           "url": "https://i.panelinha.com.br/i1/bk-6334-bife-grelhado-com-vinagrete.webp",
-          "alt": "Bife Grelhado com Vinagrete"
+          "alt": "Bife grelhado com vinagrete"
         },
         "id": "bife-grelhado-com-vinagrete-f66a1291"
       },
       {
-        "nome": "Frango com Quiabo",
-        "curso": "principal",
-        "tempo": "40 minutos",
-        "porque": "Prato completo com proteína e vegetais, refogado, saboroso e diferente das outras receitas de frango na lista de 'evitar'. Ideal para sobrar.",
-        "tags": [
-          "frango",
-          "refogado",
-          "completo",
-          "caseiro"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1 kg de coxa e sobrecoxa de frango sem pele",
-          "2 colheres (sopa) de azeite",
-          "1 cebola média picada",
-          "2 dentes de alho picados",
-          "1 pimentão verde pequeno picado",
-          "2 tomates maduros picados",
-          "1/2 xícara (chá) de extrato de tomate",
-          "1 xícara (chá) de água",
-          "500 g de quiabo",
-          "Sal a gosto",
-          "Pimenta-do-reino a gosto",
-          "Cheiro-verde picado a gosto"
-        ],
-        "preparo": [
-          "Tempere o frango com sal e pimenta-do-reino a gosto.",
-          "Em uma panela grande, aqueça o azeite em fogo médio-alto. Doure o frango em porções até ficar bem selado. Retire e reserve.",
-          "Na mesma panela, refogue a cebola, o alho e o pimentão até ficarem macios. Adicione os tomates picados e o extrato de tomate, refogando por mais alguns minutos.",
-          "Retorne o frango dourado para a panela. Adicione a água, tampe e cozinhe em fogo baixo por cerca de 20 minutos, ou até o frango ficar macio.",
-          "Enquanto o frango cozinha, lave e seque bem o quiabo. Corte as pontas e pique em rodelas de aproximadamente 1 cm.",
-          "Adicione o quiabo picado ao frango na panela e cozinhe por mais 10 a 15 minutos, ou até o quiabo ficar macio e sem baba, mexendo ocasionalmente.",
-          "Finalize o prato com cheiro-verde picado a gosto e sirva quente, acompanhado de arroz branco."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/frango-com-quiabo",
-          "title": "Frango com quiabo - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-11-30T23:57:40+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-3716-30-panelinha-29-01-20-foto260.webp",
-          "alt": "Frango com Quiabo"
-        },
-        "id": "frango-com-quiabo-aa344cf0"
-      },
-      {
-        "nome": "Patê de Atum",
-        "curso": "entrada",
-        "tempo": "10 minutos",
-        "porque": "Uma entrada leve, prática e rápida de preparar, ideal para abrir o apetite. Rende bem e é fácil de ter ingredientes em casa.",
-        "tags": [
-          "facil",
-          "rapido",
-          "frio",
-          "proteina"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1 lata de atum em conserva (em água ou óleo, escorrido)",
-          "1/2 cebola pequena picada finamente",
-          "2 colheres (sopa) de maionese",
-          "1 colher (sopa) de azeite",
-          "Raspas de 1/2 limão (opcional)",
-          "Sal a gosto",
-          "Pimenta-do-reino a gosto",
-          "Cheiro-verde picado a gosto (para decorar)"
-        ],
-        "preparo": [
-          "Escorra bem o atum e coloque em uma tigela. Com um garfo, desfaça o atum.",
-          "Pique a cebola bem fininha e adicione ao atum na tigela.",
-          "Acrescente a maionese, o azeite e as raspas de limão (se for usar).",
-          "Misture todos os ingredientes muito bem até obter uma pasta homogênea.",
-          "Tempere com sal e pimenta-do-reino a gosto, ajustando conforme sua preferência.",
-          "Transfira o patê para um recipiente e leve à geladeira por pelo menos 15 minutos para firmar os sabores antes de servir.",
-          "Sirva o patê de atum com torradas, pães ou vegetais frescos."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/pate-de-atum",
-          "title": "Patê de atum - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-11-30T23:57:40+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-5853-pate.webp",
-          "alt": "Patê de Atum"
-        },
-        "id": "pate-de-atum-d0741874"
-      },
-      {
-        "nome": "Amendoim Doce",
+        "nome": "Picadinho oriental",
         "curso": "sobremesa",
-        "tempo": "15 minutos",
-        "porque": "Sobremesa clássica, fácil e rápida de fazer com poucos ingredientes, perfeita para um doce caseiro.",
+        "tempo": "30 minutos",
+        "porque": "Versão rápida e agridoce com carne e vegetais variados, pronta em poucos minutos em frigideira alta ou wok.",
         "tags": [
-          "doce",
-          "rapido",
-          "caseiro",
-          "amendoim"
+          "agridoce",
+          "pratico",
+          "frutas"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "1 xícara (chá) de amendoim cru",
-          "1 xícara (chá) de açúcar",
-          "1 xícara (chá) de água"
+          "2 xícaras de abacaxi em cubos",
+          "1 xícara de brócolis em florets",
+          "1 colher de sopa de açúcar",
+          "Suco de 1 laranja e raspas de gengibre"
         ],
         "preparo": [
-          "Em uma panela de fundo grosso, junte o amendoim cru, o açúcar e a água.",
-          "Leve a panela ao fogo médio e comece a mexer. Deixe ferver, mexendo sempre para que o açúcar não grude no fundo.",
-          "Continue mexendo. Quando a calda começar a engrossar e o açúcar cristalizar, formando uma 'areia' em volta dos amendoins, mexa rápido e vigorosamente por cerca de 4 minutos.",
-          "Desligue o fogo e transfira o amendoim doce imediatamente para outra vasilha ou uma assadeira untada.",
-          "Espalhe bem os amendoins na assadeira, separando-os com uma colher, e dê uma chacoalhada para que não grudem uns nos outros.",
-          "Deixe o amendoim doce esfriar completamente em temperatura ambiente antes de servir ou guardar."
+          "Em uma frigideira, doure os cubos de abacaxi com o açúcar até caramelizarem levemente.",
+          "Adicione os florets de brócolis e umas gotas de água para cozinhar no vapor.",
+          "Acrescente o suco de laranja e o gengibre ralado.",
+          "Deixe reduzir ligeiramente formando uma calda aromática e sirva morno."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://receitas.globo.com/ana-maria-braga/doces/amendoim-doce.ghtml",
-          "title": "Amendoim doce | Receitas",
-          "domain": "receitas.globo.com",
-          "confidence": 1.0,
-          "checked_at": "2026-11-30T23:57:42+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://panelinha.com.br/receita/picadinho-oriental",
+          "checked_at": "2026-12-02T08:31:18+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://s2-receitas.glbimg.com/aJMWf4bLP-OUcLM8uPkoIK4bqtY=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2025/9/f/Ba89HGSCqc329cUF9wkA/amendoim-doce.jpg",
-          "alt": "Amendoim Doce"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/34139149/pexels-photo-34139149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Close-up do chef servindo dois pratos de refogado com carne e vegetais.",
+          "bank_id": "34139149",
+          "credit": "Th2city Santana",
+          "query": "Picadinho oriental"
         },
-        "id": "amendoim-doce-c7ef73b2"
+        "id": "picadinho-oriental-3f0e239a"
       }
     ]
   },
