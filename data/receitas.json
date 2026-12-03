@@ -1,168 +1,173 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-02T05:31:09-03:00",
+  "gerado_em": "2026-12-03T10:07:52-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "02/12/2026",
-    "dia_semana": "quarta",
+    "data": "03/12/2026",
+    "dia_semana": "quinta",
     "pratos": [
       {
-        "nome": "Bife acebolado",
+        "nome": "Carne de panela com batata e cenoura na pressão",
         "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Clássico brasileiro infalível para o casal, rápido e com técnica explicada para a carne ficar macia e a cebola no ponto.",
+        "tempo": "45 minutos",
+        "porque": "Prato reconfortante à base de carne vermelha, muito prático na pressão e que rende sobras perfeitas para o almoço individual do dia seguinte.",
         "tags": [
           "carne_vermelha",
-          "rapido",
-          "facil"
+          "principal",
+          "almoco"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "400g de bife de contrafilé ou alcatra",
-          "2 cebolas grandes cortadas em rodelas",
-          "2 colheres de sopa de manteiga",
-          "1 colher de sopa de azeite",
-          "Sal e pimenta-do-reino a gosto"
+          "500g de acém em cubos",
+          "3 batatas-bolinha cortadas ao meio",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "2 xícaras de caldo de carne caseiro",
+          "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino a gosto.",
-          "Aqueça uma frigideira grande com o azeite e metade da manteiga em fogo alto.",
-          "Grele os bifes rapidamente de cada vez para não juntar água e reserve.",
-          "Na mesma frigideira, adicione o restante da manteiga e refogue as cebolas até dourarem.",
-          "Retorne os bifes para a frigideira junto com as cebolas apenas para aquecer e sirva."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-acebolado",
-          "title": "Bife acebolado - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-02T08:31:17+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife acebolado"
-        },
-        "id": "bife-acebolado-959638fa"
-      },
-      {
-        "nome": "Estrogonofe de carne",
-        "curso": "principal",
-        "tempo": "40 minutos",
-        "porque": "Preparo favorito com carne vermelha que rende perfeitamente para o jantar a dois e sobra na medida certa para o almoço individual.",
-        "tags": [
-          "carne_vermelha",
-          "pratico",
-          "conforto"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de miolo de alcatra em tiras",
-          "1 caixa de creme de leite fresco",
-          "200g de cogumelos fatiados",
-          "2 colheres de sopa de extrato de tomate",
-          "1 cebola picada e 2 dentes de alho picados"
-        ],
-        "preparo": [
-          "Tempere as tiras de carne com sal e pimenta.",
-          "Doure a carne em uma panela quente com um fio de azeite e reserve.",
-          "Na mesma panela, refogue a cebola, o alho e os cogumelos até maciarem.",
-          "Acrescente o extrato de tomate e devolva a carne à panela.",
-          "Misture o creme de leite fresco, deixe aquecer sem ferver e finalize."
+          "Tempere os cubos de acém com sal e pimenta-do-reino a gosto.",
+          "Em uma panela de pressão, aqueça o azeite e doure a carne de todos os lados.",
+          "Adicione a cebola e o alho, refogando até murchar.",
+          "Junte as batatas, as cenouras e o caldo de carne, tampe a panela e cozinhe por 25 minutos após pegar pressão.",
+          "Espere a pressão sair naturalmente, abra a panela, ajuste o sal se necessário e sirva quente."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/estrogonofe-de-carne",
-          "checked_at": "2026-12-02T08:31:17+00:00"
+          "suggested_url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batata-com-cenoura-na-pressao",
+          "checked_at": "2026-12-03T13:08:00+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/29935503/pexels-photo-29935503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Um delicioso prato de estrogonofe de carne com arroz e vegetais servido à mesa.",
-          "bank_id": "29935503",
-          "credit": "khezez  | خزاز",
-          "query": "Estrogonofe de carne"
+          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
+          "bank_id": "6545671",
+          "credit": "Thiago Rebouças",
+          "query": "Carne de panela com batata e cenoura na pressão"
         },
-        "id": "estrogonofe-de-carne-b437bab9"
+        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
       },
       {
-        "nome": "Bife grelhado com vinagrete",
+        "nome": "Frango com mel e especiarias na Air Fryer da Rita Lobo",
+        "curso": "principal",
+        "tempo": "30 minutos",
+        "porque": "Preparo rápido feito na Airfryer sem sujar o fogão, com excelente equilíbrio de proteínas e tempo inferior a 45 minutos para complementar o jantar.",
+        "tags": [
+          "frango",
+          "airfryer",
+          "pratico"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de filé de peito de frango cortado em tiras",
+          "1 colher de sopa de mel",
+          "1 colher de chá de páprica doce",
+          "2 dentes de alho picados",
+          "2 colheres de sopa de azeite",
+          "Sal a gosto"
+        ],
+        "preparo": [
+          "Em uma tigela, misture o azeite, o mel, a páprica, o alho picado e o sal.",
+          "Adicione as tiras de peito de frango e envolva bem com o tempero.",
+          "Preaqueça a Airfryer a 200°C por 5 minutos.",
+          "Disponha as tiras de frango na cesta sem sobrepor muito.",
+          "Asse por cerca de 15 a 20 minutos, virando na metade do tempo, até dourar."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/frango-com-mel-e-especiarias-na-air-fryer",
+          "title": "Frango com mel e especiarias na Air Fryer da Rita Lobo - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-03T13:08:01+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-6081-ayu9237.webp",
+          "alt": "Frango com mel e especiarias na Air Fryer da Rita Lobo"
+        },
+        "id": "frango-com-mel-e-especiarias-na-air-fryer-da-rit-c734c14d"
+      },
+      {
+        "nome": "Salada Caprese no Palito",
         "curso": "entrada",
-        "tempo": "20 minutos",
-        "porque": "Prato fresco e rápido que traz um toque de churrasco para o dia a dia com preparo simples na grelha ou frigideira.",
+        "tempo": "15 minutos",
+        "porque": "Entrada leve, refrescante, muito rápida de preparar e que estimula o consumo de vegetais sem exigir fogão.",
         "tags": [
           "entrada",
-          "fresco",
+          "vegetariano",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 tomates picados em cubos pequenos",
-          "1 cebola pequena picada",
-          "1/2 pimentão verde picado",
-          "Azeite, vinagre, sal e cheiro-verde a gosto"
+          "1 xícara de tomate-cereja",
+          "1 xícara de queijo muçarela de búfala em bolinhas",
+          "Folhas de manjericão fresco a gosto",
+          "1 colher de sopa de azeite de oliva",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Higienize e pique todos os vegetais em cubos bem pequenos.",
-          "Em uma tigela, misture o tomate, a cebola e o pimentão.",
-          "Tempere com azeite, vinagre, sal e cheiro-verde picado.",
-          "Deixe descansar por alguns minutos para apurar o sabor e sirva como entrada."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-grelhado-com-vinagrete",
-          "title": "Bife grelhado com vinagrete - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-02T08:31:18+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-6334-bife-grelhado-com-vinagrete.webp",
-          "alt": "Bife grelhado com vinagrete"
-        },
-        "id": "bife-grelhado-com-vinagrete-f66a1291"
-      },
-      {
-        "nome": "Picadinho oriental",
-        "curso": "sobremesa",
-        "tempo": "30 minutos",
-        "porque": "Versão rápida e agridoce com carne e vegetais variados, pronta em poucos minutos em frigideira alta ou wok.",
-        "tags": [
-          "agridoce",
-          "pratico",
-          "frutas"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "2 xícaras de abacaxi em cubos",
-          "1 xícara de brócolis em florets",
-          "1 colher de sopa de açúcar",
-          "Suco de 1 laranja e raspas de gengibre"
-        ],
-        "preparo": [
-          "Em uma frigideira, doure os cubos de abacaxi com o açúcar até caramelizarem levemente.",
-          "Adicione os florets de brócolis e umas gotas de água para cozinhar no vapor.",
-          "Acrescente o suco de laranja e o gengibre ralado.",
-          "Deixe reduzir ligeiramente formando uma calda aromática e sirva morno."
+          "Lave bem os tomates-cereja e as folhas de manjericão fresco.",
+          "Em palitos de dente ou de churrasco pequenos, monte intercalando uma bolinha de muçarela de búfala, uma folha de manjericão e um tomate-cereja.",
+          "Disponha os palitos em um prato de servir de forma harmoniosa.",
+          "Regue com o azeite de oliva e tempere com uma pitada de sal e pimenta-do-reino antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/picadinho-oriental",
-          "checked_at": "2026-12-02T08:31:18+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br/receita/193026-salada-caprese-no-palito.html",
+          "checked_at": "2026-12-03T13:08:02+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/34139149/pexels-photo-34139149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Close-up do chef servindo dois pratos de refogado com carne e vegetais.",
-          "bank_id": "34139149",
-          "credit": "Th2city Santana",
-          "query": "Picadinho oriental"
+          "url": "https://images.pexels.com/photos/5639959/pexels-photo-5639959.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Apetitosa salada Caprese com mozzarella, tomates e manjericão em uma tábua de madeira.",
+          "bank_id": "5639959",
+          "credit": "Shameel mukkath",
+          "query": "Salada Caprese no Palito"
         },
-        "id": "picadinho-oriental-3f0e239a"
+        "id": "salada-caprese-no-palito-0e6d4eb3"
+      },
+      {
+        "nome": "Mousse de Limão",
+        "curso": "sobremesa",
+        "tempo": "10 minutos",
+        "porque": "Sobremesa clássica, extremamente rápida, refrescante e que utiliza ingredientes acessíveis do dia a dia brasileiro.",
+        "tags": [
+          "sobremesa",
+          "doce",
+          "facil"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "1 lata de leite condensado",
+          "1 caixinha de creme de leite",
+          "1/2 xícara de suco de limão espremido"
+        ],
+        "preparo": [
+          "Esprema os limões para obter a medida necessária de suco fresco.",
+          "No liquidificador, coloque o leite condensado, o creme de leite e o suco de limão.",
+          "Bata por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
+          "Despeje em taças individuais ou em uma travessa.",
+          "Leve à geladeira por pelo menos 2 horas antes de servir."
+        ],
+        "fonte": {
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.tudogostoso.com.br/receita/1888-mousse-de-limao.html",
+          "checked_at": "2026-12-03T13:08:03+00:00"
+        },
+        "imagem": {
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
+          "bank_id": "1893566",
+          "credit": "Valeria Boltneva",
+          "query": "Mousse de Limão"
+        },
+        "id": "mousse-de-limao-faf56e6d"
       }
     ]
   },
