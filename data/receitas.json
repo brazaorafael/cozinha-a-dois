@@ -1,43 +1,42 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-03T10:07:52-03:00",
+  "gerado_em": "2026-12-04T16:36:54-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "03/12/2026",
-    "dia_semana": "quinta",
+    "data": "04/12/2026",
+    "dia_semana": "sexta",
     "pratos": [
       {
         "nome": "Carne de panela com batata e cenoura na pressão",
         "curso": "principal",
         "tempo": "45 minutos",
-        "porque": "Prato reconfortante à base de carne vermelha, muito prático na pressão e que rende sobras perfeitas para o almoço individual do dia seguinte.",
+        "porque": "Carne vermelha macia e reconfortante, perfeita para o jantar do casal com sobra garantida para o almoço individual do dia seguinte. Prática e feita na pressão.",
         "tags": [
           "carne_vermelha",
-          "principal",
-          "almoco"
+          "panela_de_pressao",
+          "pratico"
         ],
         "rende_sobra": true,
         "ingredientes": [
           "500g de acém em cubos",
-          "3 batatas-bolinha cortadas ao meio",
-          "2 cenouras em rodelas grossas",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "2 xícaras de caldo de carne caseiro",
-          "Azeite, sal e pimenta-do-reino a gosto"
+          "4 batatas-bolinha",
+          "2 cenouras",
+          "1 cebola",
+          "2 dentes de alho",
+          "1/2 xícara de vinho tinto"
         ],
         "preparo": [
-          "Tempere os cubos de acém com sal e pimenta-do-reino a gosto.",
-          "Em uma panela de pressão, aqueça o azeite e doure a carne de todos os lados.",
-          "Adicione a cebola e o alho, refogando até murchar.",
-          "Junte as batatas, as cenouras e o caldo de carne, tampe a panela e cozinhe por 25 minutos após pegar pressão.",
-          "Espere a pressão sair naturalmente, abra a panela, ajuste o sal se necessário e sirva quente."
+          "Doure a cebola e o alho picados em uma panela de pressão com um fio de azeite.",
+          "Adicione os cubos de acém e sele a carne de todos os lados.",
+          "Acrescente o vinho tinto, as cenouras em rodelas grossas e as batatas.",
+          "Cubra com água, tampe a panela e cozinhe por 30 minutos após pegar pressão.",
+          "Espere a pressão sair, ajuste o sal e sirva quente."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batata-com-cenoura-na-pressao",
-          "checked_at": "2026-12-03T13:08:00+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/carne-de-panela-com-cenoura-e-batata-na-pressao",
+          "checked_at": "2026-12-04T19:37:03+00:00"
         },
         "imagem": {
           "kind": "bank",
@@ -50,75 +49,73 @@
         "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
       },
       {
-        "nome": "Frango com mel e especiarias na Air Fryer da Rita Lobo",
+        "nome": "Strogonoff de Carne",
         "curso": "principal",
         "tempo": "30 minutos",
-        "porque": "Preparo rápido feito na Airfryer sem sujar o fogão, com excelente equilíbrio de proteínas e tempo inferior a 45 minutos para complementar o jantar.",
+        "porque": "Um clássico favorito que agrada muito, rápido de preparar em cerca de 30 minutos, ideal para o jantar a dois com excelente rendimento.",
         "tags": [
-          "frango",
-          "airfryer",
-          "pratico"
+          "carne_vermelha",
+          "rapido",
+          "fogao"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "400g de filé de peito de frango cortado em tiras",
-          "1 colher de sopa de mel",
-          "1 colher de chá de páprica doce",
-          "2 dentes de alho picados",
-          "2 colheres de sopa de azeite",
-          "Sal a gosto"
+          "400g de alcatra ou filé mignon em tiras",
+          "1 cebola picada",
+          "1 vidro de champignon fatiado",
+          "1 caixinha de creme de leite",
+          "2 colheres de sopa de ketchup"
         ],
         "preparo": [
-          "Em uma tigela, misture o azeite, o mel, a páprica, o alho picado e o sal.",
-          "Adicione as tiras de peito de frango e envolva bem com o tempero.",
-          "Preaqueça a Airfryer a 200°C por 5 minutos.",
-          "Disponha as tiras de frango na cesta sem sobrepor muito.",
-          "Asse por cerca de 15 a 20 minutos, virando na metade do tempo, até dourar."
+          "Tempore a carne com sal e pimenta a gosto.",
+          "Em uma frigideira grande, doure a carne em fogo alto com um pouco de azeite e reserve.",
+          "Na mesma panela, refogue a cebola e adicione os champignons.",
+          "Incorpore o ketchup e o creme de leite, misturando bem até aquecer.",
+          "Retorne a carne à panela, envolva no molho e sirva em seguida."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/frango-com-mel-e-especiarias-na-air-fryer",
-          "title": "Frango com mel e especiarias na Air Fryer da Rita Lobo - Panelinha",
-          "domain": "panelinha.com.br",
+          "url": "https://www.receitasnestle.com.br/receitas/strogonoff-de-carne",
+          "title": "Strogonoff de Carne Cremoso",
+          "domain": "receitasnestle.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-03T13:08:01+00:00"
+          "checked_at": "2026-12-04T19:37:04+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-6081-ayu9237.webp",
-          "alt": "Frango com mel e especiarias na Air Fryer da Rita Lobo"
+          "url": "https://images.aws.nestle.recipes/original/a137913359bba1ea995698b2e1e9e295_strogonoff-carne-receitas-nestle.jpeg",
+          "alt": "Strogonoff de Carne"
         },
-        "id": "frango-com-mel-e-especiarias-na-air-fryer-da-rit-c734c14d"
+        "id": "strogonoff-de-carne-49937a49"
       },
       {
         "nome": "Salada Caprese no Palito",
         "curso": "entrada",
         "tempo": "15 minutos",
-        "porque": "Entrada leve, refrescante, muito rápida de preparar e que estimula o consumo de vegetais sem exigir fogão.",
+        "porque": "Entrada leve, rápida e refrescante que equilibra o cardápio com vegetais frescos sem exigir esforço no fogão.",
         "tags": [
-          "entrada",
           "vegetariano",
-          "rapido"
+          "rapido",
+          "frio"
         ],
         "rende_sobra": false,
         "ingredientes": [
           "1 xícara de tomate-cereja",
-          "1 xícara de queijo muçarela de búfala em bolinhas",
-          "Folhas de manjericão fresco a gosto",
-          "1 colher de sopa de azeite de oliva",
-          "Sal e pimenta-do-reino a gosto"
+          "1 pacote de mussarela de búfala em bolinhas",
+          "Folhas de manjericão fresco",
+          "Azeite de oliva e sal a gosto"
         ],
         "preparo": [
-          "Lave bem os tomates-cereja e as folhas de manjericão fresco.",
-          "Em palitos de dente ou de churrasco pequenos, monte intercalando uma bolinha de muçarela de búfala, uma folha de manjericão e um tomate-cereja.",
-          "Disponha os palitos em um prato de servir de forma harmoniosa.",
-          "Regue com o azeite de oliva e tempere com uma pitada de sal e pimenta-do-reino antes de servir."
+          "Lave bem os tomates-cereja e as folhas de manjericão.",
+          "Em palitos de dente ou espetinhos pequenos, monte intercalando uma bolinha de mussarela de búfala, uma folha de manjericão e um tomate-cereja.",
+          "Disponha os espetinhos em um prato.",
+          "Tempore com um fio de azeite e uma pitada de sal antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/193026-salada-caprese-no-palito.html",
-          "checked_at": "2026-12-03T13:08:02+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br/receita/189745-salada-caprese-no-palito.html",
+          "checked_at": "2026-12-04T19:37:04+00:00"
         },
         "imagem": {
           "kind": "bank",
@@ -133,31 +130,31 @@
       {
         "nome": "Mousse de Limão",
         "curso": "sobremesa",
-        "tempo": "10 minutos",
-        "porque": "Sobremesa clássica, extremamente rápida, refrescante e que utiliza ingredientes acessíveis do dia a dia brasileiro.",
+        "tempo": "15 minutos",
+        "porque": "Sobremesa clássica, prática, de preparo rápido e que utiliza ingredientes acessíveis, fechando o jantar com um toque cítrico refrescante.",
         "tags": [
           "sobremesa",
           "doce",
-          "facil"
+          "rapido"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
           "1 lata de leite condensado",
           "1 caixinha de creme de leite",
-          "1/2 xícara de suco de limão espremido"
+          "1/2 xícara de suco de limão espremido",
+          "Raspas de limão para decorar"
         ],
         "preparo": [
-          "Esprema os limões para obter a medida necessária de suco fresco.",
-          "No liquidificador, coloque o leite condensado, o creme de leite e o suco de limão.",
+          "Coloque o leite condensado, o creme de leite e o suco de limão no liquidificador.",
           "Bata por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
-          "Despeje em taças individuais ou em uma travessa.",
-          "Leve à geladeira por pelo menos 2 horas antes de servir."
+          "Despeje a mousse em tigelinhas individuais.",
+          "Leve à geladeira por pelo menos 2 horas para firmar antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/1888-mousse-de-limao.html",
-          "checked_at": "2026-12-03T13:08:03+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br/receita/2889-mousse-de-limao-simples.html",
+          "checked_at": "2026-12-04T19:37:05+00:00"
         },
         "imagem": {
           "kind": "bank",

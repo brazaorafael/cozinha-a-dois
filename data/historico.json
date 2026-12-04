@@ -6640,5 +6640,16 @@
     ],
     "data": "03/12/2026",
     "fonte_status": "verified"
+  },
+  {
+    "id": "strogonoff-de-carne-49937a49",
+    "titulo": "Strogonoff de Carne",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "fogao"
+    ],
+    "data": "04/12/2026",
+    "fonte_status": "verified"
   }
 ]
