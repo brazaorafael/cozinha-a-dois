@@ -1,121 +1,125 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-04T16:36:54-03:00",
+  "gerado_em": "2026-12-05T16:07:01-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "04/12/2026",
-    "dia_semana": "sexta",
+    "data": "05/12/2026",
+    "dia_semana": "sábado",
     "pratos": [
       {
-        "nome": "Carne de panela com batata e cenoura na pressão",
+        "nome": "Bife Acebolado",
         "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Carne vermelha macia e reconfortante, perfeita para o jantar do casal com sobra garantida para o almoço individual do dia seguinte. Prática e feita na pressão.",
+        "tempo": "30 minutos",
+        "porque": "Excelente opção para o jantar do casal, com técnica para a carne ficar macia e a cebola dourada. Rende o jantar e sobra uma porção perfeita para o almoço individual do dia seguinte.",
         "tags": [
           "carne_vermelha",
-          "panela_de_pressao",
+          "rapido",
           "pratico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de acém em cubos",
-          "4 batatas-bolinha",
-          "2 cenouras",
-          "1 cebola",
-          "2 dentes de alho",
-          "1/2 xícara de vinho tinto"
+          "2 bifes de contrafilé ou alcatra",
+          "1 cebola grande cortada em rodelas",
+          "1 colher de sopa de manteiga",
+          "1 colher de sopa de azeite",
+          "1 colher de chá de vinagre",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Doure a cebola e o alho picados em uma panela de pressão com um fio de azeite.",
-          "Adicione os cubos de acém e sele a carne de todos os lados.",
-          "Acrescente o vinho tinto, as cenouras em rodelas grossas e as batatas.",
-          "Cubra com água, tampe a panela e cozinhe por 30 minutos após pegar pressão.",
-          "Espere a pressão sair, ajuste o sal e sirva quente."
+          "Tempere os bifes com sal e pimenta-do-reino em ambos os lados.",
+          "Aqueça uma frigideira grande com o azeite e a manteiga em fogo alto.",
+          "Doure os bifes rapidamente de cada lado para manter a suculência e reserve-os.",
+          "Na mesma frigideira, adicione as cebolas e deixe dourar, raspando o fundinho da carne.",
+          "Junte o vinagre para deglacear e misture bem.",
+          "Volte os bifes para a frigideira junto com as cebolas apenas para aquecer e sirva."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/bife-acebolado",
+          "title": "Bife acebolado - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-05T19:07:09+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+          "alt": "Bife Acebolado"
+        },
+        "id": "bife-acebolado-959638fa"
+      },
+      {
+        "nome": "Alcatra ao molho de queijos",
+        "curso": "principal",
+        "tempo": "45 minutos",
+        "porque": "Uma receita rápida de 45 minutos que eleva o jantar do casal a algo especial, combinando a carne grelhada com um molho cremoso e acompanhamento de salada fresca.",
+        "tags": [
+          "carne_vermelha",
+          "especial",
+          "queijo"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "2 bifes altos de alcatra",
+          "50g de queijo gorgonzola picado",
+          "50g de queijo parmesão ralado",
+          "2 colheres de sopa de requeijão cremoso",
+          "1 caixa de creme de leite",
+          "Azeite, sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Tempere os bifes de alcatra com sal e pimenta-do-reino.",
+          "Grele os bifes em uma frigideira quente com um fio de azeite até o ponto desejado e reserve.",
+          "Em uma panela pequena, derreta o gorgonzola em fogo baixo junto com o creme de leite.",
+          "Acrescente o requeijão e o parmesão ralado, mexendo sempre até obter um molho homogêneo e cremoso.",
+          "Despeje o molho de queijos quente por cima dos bifes grelhados e sirva em seguida."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/carne-de-panela-com-cenoura-e-batata-na-pressao",
-          "checked_at": "2026-12-04T19:37:03+00:00"
+          "suggested_url": "https://guiadacozinha.com.br/alcatra-ao-molho-de-queijos/",
+          "checked_at": "2026-12-05T19:07:15+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
-          "bank_id": "6545671",
-          "credit": "Thiago Rebouças",
-          "query": "Carne de panela com batata e cenoura na pressão"
+          "url": "https://images.pexels.com/photos/33673991/pexels-photo-33673991.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Delicioso prato de fettuccine alfredo cremoso acompanhado de bife de carne macia e molho rico de cogumelos.",
+          "bank_id": "33673991",
+          "credit": "pedro furtado",
+          "query": "Alcatra ao molho de queijos"
         },
-        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
-      },
-      {
-        "nome": "Strogonoff de Carne",
-        "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Um clássico favorito que agrada muito, rápido de preparar em cerca de 30 minutos, ideal para o jantar a dois com excelente rendimento.",
-        "tags": [
-          "carne_vermelha",
-          "rapido",
-          "fogao"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "400g de alcatra ou filé mignon em tiras",
-          "1 cebola picada",
-          "1 vidro de champignon fatiado",
-          "1 caixinha de creme de leite",
-          "2 colheres de sopa de ketchup"
-        ],
-        "preparo": [
-          "Tempore a carne com sal e pimenta a gosto.",
-          "Em uma frigideira grande, doure a carne em fogo alto com um pouco de azeite e reserve.",
-          "Na mesma panela, refogue a cebola e adicione os champignons.",
-          "Incorpore o ketchup e o creme de leite, misturando bem até aquecer.",
-          "Retorne a carne à panela, envolva no molho e sirva em seguida."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://www.receitasnestle.com.br/receitas/strogonoff-de-carne",
-          "title": "Strogonoff de Carne Cremoso",
-          "domain": "receitasnestle.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-04T19:37:04+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://images.aws.nestle.recipes/original/a137913359bba1ea995698b2e1e9e295_strogonoff-carne-receitas-nestle.jpeg",
-          "alt": "Strogonoff de Carne"
-        },
-        "id": "strogonoff-de-carne-49937a49"
+        "id": "alcatra-ao-molho-de-queijos-ddd51e5d"
       },
       {
         "nome": "Salada Caprese no Palito",
         "curso": "entrada",
         "tempo": "15 minutos",
-        "porque": "Entrada leve, rápida e refrescante que equilibra o cardápio com vegetais frescos sem exigir esforço no fogão.",
+        "porque": "Entrada leve, refrescante, muito prática de montar e que harmoniza perfeitamente com os pratos principais de carne vermelha.",
         "tags": [
-          "vegetariano",
-          "rapido",
-          "frio"
+          "entrada",
+          "leve",
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 xícara de tomate-cereja",
-          "1 pacote de mussarela de búfala em bolinhas",
+          "1 xícara de tomates-cereja lavados",
+          "150g de mini muçarela de búfala",
           "Folhas de manjericão fresco",
-          "Azeite de oliva e sal a gosto"
+          "Azeite de oliva",
+          "Sal e orégano a gosto",
+          "Palitos de dente ou de churrasco cortados"
         ],
         "preparo": [
-          "Lave bem os tomates-cereja e as folhas de manjericão.",
-          "Em palitos de dente ou espetinhos pequenos, monte intercalando uma bolinha de mussarela de búfala, uma folha de manjericão e um tomate-cereja.",
-          "Disponha os espetinhos em um prato.",
-          "Tempore com um fio de azeite e uma pitada de sal antes de servir."
+          "Lave bem os tomates-cereja e as folhas de manjericão fresco.",
+          "Em cada palito, espete uma folha de manjericão dobrada, uma bolinha de muçarela de búfala e um tomate-cereja.",
+          "Disponha os espetinhos em um prato travessa de forma harmoniosa.",
+          "Tempere levemente com um fio de azeite, umapitada de sal e orégano antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/189745-salada-caprese-no-palito.html",
-          "checked_at": "2026-12-04T19:37:04+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br/receita/189914-salada-caprese-no-palito.html",
+          "checked_at": "2026-12-05T19:07:16+00:00"
         },
         "imagem": {
           "kind": "bank",
@@ -130,8 +134,8 @@
       {
         "nome": "Mousse de Limão",
         "curso": "sobremesa",
-        "tempo": "15 minutos",
-        "porque": "Sobremesa clássica, prática, de preparo rápido e que utiliza ingredientes acessíveis, fechando o jantar com um toque cítrico refrescante.",
+        "tempo": "10 minutos",
+        "porque": "Sobremesa clássica, extremamente rápida, refrescante e que utiliza poucos ingredientes acessíveis no mercado brasileiro.",
         "tags": [
           "sobremesa",
           "doce",
@@ -140,21 +144,21 @@
         "rende_sobra": true,
         "ingredientes": [
           "1 lata de leite condensado",
-          "1 caixinha de creme de leite",
-          "1/2 xícara de suco de limão espremido",
-          "Raspas de limão para decorar"
+          "1 lata de creme de leite (sem soro)",
+          "1/2 xícara de chá de suco de limão espremido"
         ],
         "preparo": [
-          "Coloque o leite condensado, o creme de leite e o suco de limão no liquidificador.",
-          "Bata por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
-          "Despeje a mousse em tigelinhas individuais.",
-          "Leve à geladeira por pelo menos 2 horas para firmar antes de servir."
+          "Esprema os limões até obter meia xícara de chá de suco coado.",
+          "No liquidificador, coloque o leite condensado, o creme de leite e o suco de limão.",
+          "Bata em velocidade média por cerca de 3 minutos até obter uma mistura homogênea e levemente consistente.",
+          "Despeje em taças individuais ou em uma travessa.",
+          "Leve à geladeira por pelo menos 2 horas antes de servir para firmar."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/2889-mousse-de-limao-simples.html",
-          "checked_at": "2026-12-04T19:37:05+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br/receita/3482-mousse-de-limao-simples.html",
+          "checked_at": "2026-12-05T19:07:17+00:00"
         },
         "imagem": {
           "kind": "bank",

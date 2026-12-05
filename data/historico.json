@@ -6651,5 +6651,16 @@
     ],
     "data": "04/12/2026",
     "fonte_status": "verified"
+  },
+  {
+    "id": "alcatra-ao-molho-de-queijos-ddd51e5d",
+    "titulo": "Alcatra ao molho de queijos",
+    "tags": [
+      "carne_vermelha",
+      "especial",
+      "queijo"
+    ],
+    "data": "05/12/2026",
+    "fonte_status": "unverified"
   }
 ]
