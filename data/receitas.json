@@ -1,174 +1,178 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-05T16:07:01-03:00",
+  "gerado_em": "2026-12-06T16:03:53-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "05/12/2026",
-    "dia_semana": "sábado",
+    "data": "06/12/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Bife Acebolado",
+        "nome": "Picadinho de filé mignon",
         "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Excelente opção para o jantar do casal, com técnica para a carne ficar macia e a cebola dourada. Rende o jantar e sobra uma porção perfeita para o almoço individual do dia seguinte.",
+        "tempo": "35 minutos",
+        "porque": "Prato principal à base de carne vermelha preferida, saboroso, reconfortante e que rende perfeitamente a sobra para o almoço individual.",
         "tags": [
+          "principal",
           "carne_vermelha",
-          "rapido",
           "pratico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "2 bifes de contrafilé ou alcatra",
-          "1 cebola grande cortada em rodelas",
-          "1 colher de sopa de manteiga",
-          "1 colher de sopa de azeite",
-          "1 colher de chá de vinagre",
-          "Sal e pimenta-do-reino a gosto"
+          "500g de filé mignon em cubos",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "2 colheres de sopa de extrato de tomate",
+          "1 colher de sopa de molho inglês",
+          "1 colher de sopa de farinha de trigo",
+          "Azeite, sal e salsa picada a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino em ambos os lados.",
-          "Aqueça uma frigideira grande com o azeite e a manteiga em fogo alto.",
-          "Doure os bifes rapidamente de cada lado para manter a suculência e reserve-os.",
-          "Na mesma frigideira, adicione as cebolas e deixe dourar, raspando o fundinho da carne.",
-          "Junte o vinagre para deglacear e misture bem.",
-          "Volte os bifes para a frigideira junto com as cebolas apenas para aquecer e sirva."
+          "Tempere os cubos de carne com sal e pimenta.",
+          "Em uma panela com azeite, doure a carne em lotes e reserve.",
+          "Na mesma panela, refogue a cebola e o alho até murcharem.",
+          "Polvilhe a farinha de trigo, adicione o extrato de tomate, o molho inglês e devolva a carne.",
+          "Cozinhe por alguns minutos até o molho encorpar, finalize com salsa e sirva."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-acebolado",
-          "title": "Bife acebolado - Panelinha",
+          "url": "https://panelinha.com.br/receita/picadinho-de-file-mignon",
+          "title": "Picadinho de filé mignon - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-05T19:07:09+00:00"
+          "checked_at": "2026-12-06T19:04:02+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife Acebolado"
+          "url": "https://i.panelinha.com.br/i1/bk-4502-picadinho-receita.webp",
+          "alt": "Picadinho de filé mignon"
         },
-        "id": "bife-acebolado-959638fa"
+        "id": "picadinho-de-file-mignon-c8e4be37"
       },
       {
-        "nome": "Alcatra ao molho de queijos",
+        "nome": "Frango xadrez",
         "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Uma receita rápida de 45 minutos que eleva o jantar do casal a algo especial, combinando a carne grelhada com um molho cremoso e acompanhamento de salada fresca.",
+        "tempo": "30 minutos",
+        "porque": "Segundo prato principal ágil, rico em vegetais coloridos e com excelente equilíbrio de proteínas para complementar o cardápio.",
         "tags": [
-          "carne_vermelha",
-          "especial",
-          "queijo"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "2 bifes altos de alcatra",
-          "50g de queijo gorgonzola picado",
-          "50g de queijo parmesão ralado",
-          "2 colheres de sopa de requeijão cremoso",
-          "1 caixa de creme de leite",
-          "Azeite, sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Tempere os bifes de alcatra com sal e pimenta-do-reino.",
-          "Grele os bifes em uma frigideira quente com um fio de azeite até o ponto desejado e reserve.",
-          "Em uma panela pequena, derreta o gorgonzola em fogo baixo junto com o creme de leite.",
-          "Acrescente o requeijão e o parmesão ralado, mexendo sempre até obter um molho homogêneo e cremoso.",
-          "Despeje o molho de queijos quente por cima dos bifes grelhados e sirva em seguida."
-        ],
-        "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://guiadacozinha.com.br/alcatra-ao-molho-de-queijos/",
-          "checked_at": "2026-12-05T19:07:15+00:00"
-        },
-        "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/33673991/pexels-photo-33673991.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Delicioso prato de fettuccine alfredo cremoso acompanhado de bife de carne macia e molho rico de cogumelos.",
-          "bank_id": "33673991",
-          "credit": "pedro furtado",
-          "query": "Alcatra ao molho de queijos"
-        },
-        "id": "alcatra-ao-molho-de-queijos-ddd51e5d"
-      },
-      {
-        "nome": "Salada Caprese no Palito",
-        "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Entrada leve, refrescante, muito prática de montar e que harmoniza perfeitamente com os pratos principais de carne vermelha.",
-        "tags": [
-          "entrada",
-          "leve",
-          "vegetariano"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "1 xícara de tomates-cereja lavados",
-          "150g de mini muçarela de búfala",
-          "Folhas de manjericão fresco",
-          "Azeite de oliva",
-          "Sal e orégano a gosto",
-          "Palitos de dente ou de churrasco cortados"
-        ],
-        "preparo": [
-          "Lave bem os tomates-cereja e as folhas de manjericão fresco.",
-          "Em cada palito, espete uma folha de manjericão dobrada, uma bolinha de muçarela de búfala e um tomate-cereja.",
-          "Disponha os espetinhos em um prato travessa de forma harmoniosa.",
-          "Tempere levemente com um fio de azeite, umapitada de sal e orégano antes de servir."
-        ],
-        "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/189914-salada-caprese-no-palito.html",
-          "checked_at": "2026-12-05T19:07:16+00:00"
-        },
-        "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/5639959/pexels-photo-5639959.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Apetitosa salada Caprese com mozzarella, tomates e manjericão em uma tábua de madeira.",
-          "bank_id": "5639959",
-          "credit": "Shameel mukkath",
-          "query": "Salada Caprese no Palito"
-        },
-        "id": "salada-caprese-no-palito-0e6d4eb3"
-      },
-      {
-        "nome": "Mousse de Limão",
-        "curso": "sobremesa",
-        "tempo": "10 minutos",
-        "porque": "Sobremesa clássica, extremamente rápida, refrescante e que utiliza poucos ingredientes acessíveis no mercado brasileiro.",
-        "tags": [
-          "sobremesa",
-          "doce",
+          "principal",
+          "frango",
+          "vegetais",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 lata de leite condensado",
-          "1 lata de creme de leite (sem soro)",
-          "1/2 xícara de chá de suco de limão espremido"
+          "400g de peito de frango em cubos",
+          "1 pimentão vermelho em cubos",
+          "1 pimentão amarelo em cubos",
+          "1 cebola em cubos",
+          "3 colheres de sopa de shoyu",
+          "2 colheres de sopa de amendoim torrado",
+          "1 colher de sopa de amido de milho",
+          "Azeite e água"
         ],
         "preparo": [
-          "Esprema os limões até obter meia xícara de chá de suco coado.",
-          "No liquidificador, coloque o leite condensado, o creme de leite e o suco de limão.",
-          "Bata em velocidade média por cerca de 3 minutos até obter uma mistura homogênea e levemente consistente.",
-          "Despeje em taças individuais ou em uma travessa.",
-          "Leve à geladeira por pelo menos 2 horas antes de servir para firmar."
+          "Tempere o frango com uma pitada de sal e reserve.",
+          "Em uma frigideira grande com azeite, doure os cubos de frango e retire-os.",
+          "No mesmo fundo, refogue a cebola e os pimentões até ficarem macios.",
+          "Dissolva o amido de milho em um pouco de água com o shoyu e junte aos vegetais.",
+          "Retorne o frango à panela, polvilhe o amendoim torrado e misture até engrossar."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/frango-xadrez",
+          "title": "Frango xadrez - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-06T19:04:03+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-9566-blog-frango-xadrez-2.webp",
+          "alt": "Frango xadrez"
+        },
+        "id": "frango-xadrez-10f44e3e"
+      },
+      {
+        "nome": "Salada caprese clássica",
+        "curso": "entrada",
+        "tempo": "15 minutos",
+        "porque": "Entrada leve, fresca e super rápida que abre o apetite combinando tomates maduros e muçarela de búfala.",
+        "tags": [
+          "entrada",
+          "vegetariano",
+          "facil",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "5 tomates maduros",
+          "3 muçarelas de búfala",
+          "3 ramos de manjericão fresco",
+          "Azeite a gosto",
+          "Sal e pimenta-do-reino moída na hora a gosto"
+        ],
+        "preparo": [
+          "Lave e seque os tomates e as folhas de manjericão.",
+          "Corte os tomates e as muçarelas de búfala em fatias.",
+          "Disponha as fatias intercaladas em uma travessa.",
+          "Espalhe as folhas de manjericão por cima.",
+          "Tempere com azeite, sal e pimenta-do-reino a gosto antes de servir."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/salada-caprese-classica",
+          "title": "Salada caprese clássica - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-06T19:04:03+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-2040-receita-esta-caprese.webp",
+          "alt": "Salada caprese clássica"
+        },
+        "id": "salada-caprese-classica-3d7b2b58"
+      },
+      {
+        "nome": "Brigadeiro de colher da Rita Lobo",
+        "curso": "sobremesa",
+        "tempo": "15 minutos",
+        "porque": "Sobremesa clássica brasileira rápida, cremosa e na medida certa para encerrar o jantar a dois com muito aconchego.",
+        "tags": [
+          "sobremesa",
+          "doce",
+          "facil",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "1 lata de leite condensado (395 g)",
+          "1 ⅓ xícara de chá de leite",
+          "2 colheres de sopa de cacau em pó",
+          "1 colher de sopa de manteiga"
+        ],
+        "preparo": [
+          "Em uma panela média, coloque o leite condensado, o leite, o cacau em pó e a manteiga.",
+          "Misture bem com um batedor de arame até dissolver o cacau.",
+          "Leve ao fogo médio, mexendo sempre com uma espátula de silicone.",
+          "Cozinhe por cerca de 15 minutos após ferver, até obter uma consistência cremosa.",
+          "Transfira para tigelinhas individuais e sirva morno ou em temperatura ambiente."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/3482-mousse-de-limao-simples.html",
-          "checked_at": "2026-12-05T19:07:17+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/brigadeiro-de-colher-da-rita-lobo",
+          "checked_at": "2026-12-06T19:04:04+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
-          "bank_id": "1893566",
-          "credit": "Valeria Boltneva",
-          "query": "Mousse de Limão"
+          "url": "https://images.pexels.com/photos/10003880/pexels-photo-10003880.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Uma vibrante composição plana apresentando pratos e colheres de cerâmica coloridos com designs abstratos.",
+          "bank_id": "10003880",
+          "credit": "Karen Laårk Boshoff",
+          "query": "Brigadeiro de colher da Rita Lobo"
         },
-        "id": "mousse-de-limao-faf56e6d"
+        "id": "brigadeiro-de-colher-da-rita-lobo-c32e6513"
       }
     ]
   },
