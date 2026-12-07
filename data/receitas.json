@@ -1,6 +1,6 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-06T16:03:53-03:00",
+  "gerado_em": "2026-12-07T00:44:30-03:00",
   "diario": {
     "tipo": "diario",
     "data": "06/12/2026",
@@ -178,192 +178,167 @@
   },
   "semanal": {
     "tipo": "semanal",
-    "periodo": "23/11 a 29/11/2026",
+    "periodo": "14/12 a 20/12/2026",
     "dias": [
       {
         "dia": "Segunda",
         "pratos": [
           {
-            "nome": "Bife de Alcatra ao Molho Madeira",
+            "nome": "Bife Acebolado",
             "curso": "principal",
-            "tempo": "30 minutos",
-            "porque": "Prato principal com carne vermelha, rápido e fácil de preparar, ideal para um jantar saboroso e prático.",
+            "tempo": "20 minutos",
+            "porque": "Clássico rápido, prático e saboroso para o início da semana, ideal para o casal e com sobra na medida certa para o almoço individual.",
             "tags": [
               "carne_vermelha",
               "rapido",
-              "refogado",
-              "jantar_especial"
+              "brasileira"
             ],
-            "rende_sobra": false,
+            "rende_sobra": true,
             "ingredientes": [
-              "300 gramas de filé de alcatra (2 unidades)",
-              "2 colheres de sopa de manteiga",
-              "1 colher de sopa de azeite de oliva",
-              "1 colher de sopa de amido de milho ou farinha de trigo",
-              "½ unidade de cebola picada",
-              "1 dente de alho picado",
-              "90 mililitros de vinho madeira ou vinho tinto seco",
-              "1 xícara de caldo de carne",
-              "100 gramas de champignons fatiados (opcional)",
-              "1 pitada de sal a gosto",
-              "1 pitada de pimenta-do-reino a gosto"
+              "2 bifes de contrafilé ou alcatra",
+              "1 cebola grande",
+              "1 colher (sopa) de azeite",
+              "1 colher (sopa) de manteiga",
+              "Sal e pimenta-do-reino a gosto"
             ],
             "preparo": [
-              "Tempere os filés de alcatra com sal e pimenta-do-reino.",
-              "Em uma frigideira, aqueça manteiga e azeite, sele os filés por 2 a 3 minutos de cada lado e reserve.",
-              "Na mesma frigideira, refogue a cebola e o alho.",
-              "Adicione o vinho madeira e o caldo de carne, deixando reduzir.",
-              "Engrosse o molho com amido de milho dissolvido e adicione os champignons.",
-              "Retorne os bifes ao molho e sirva imediatamente."
+              "Descasque e corte a cebola em meias-luas finas.",
+              "Tempere os bifes com sal e pimenta-do-reino.",
+              "Aqueça uma frigideira grande com o azeite e doure os bifes por cerca de 2 minutos de cada lado.",
+              "Retire a carne, adicione a manteiga e a cebola na mesma frigideira, refogando até caramelizar levemente.",
+              "Volte os bifes para a frigideira apenas para aquecer e sirva com a cebola por cima."
+            ],
+            "fonte": {
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/bife-acebolado",
+              "title": "Bife acebolado - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-07T03:44:54+00:00"
+            },
+            "imagem": {
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+              "alt": "Bife Acebolado"
+            },
+            "id": "bife-acebolado-959638fa"
+          },
+          {
+            "nome": "Frango Assado com Batatas Simples",
+            "curso": "principal",
+            "tempo": "45 minutos",
+            "porque": "Prato reconfortante feito no forno, com excelente equilíbrio entre proteína e carboidrato, rendendo porções fartas.",
+            "tags": [
+              "frango",
+              "forno",
+              "facil"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "500g de cortes de frango (coxa e sobrecoxa ou peito)",
+              "3 batatas médias cortadas em rodelas grossas",
+              "1 cebola picada",
+              "2 dentes de alho amassados",
+              "Azeite, sal e cheiro-verde a gosto"
+            ],
+            "preparo": [
+              "Em um recipiente, misture o frango com o alho, a cebola, o azeite e o sal.",
+              "Incorpore as batatas e o cheiro-verde diretamente na mistura.",
+              "Transfira tudo para uma assadeira grande, espalhando em uma única camada.",
+              "Cubra com papel-alumínio e leve ao forno preaquecido a 200ºC por 30 minutos.",
+              "Retire o papel e deixe assar por mais 15 minutos até dourar."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudoreceitas.com/receita-de-alcatra-ao-molho-madeira-4552.html",
-              "checked_at": "2026-11-23T03:02:02+00:00"
+              "suggested_url": "https://www.receitasnestle.com.br/receitas/frango-assado-com-batatas-simples",
+              "checked_at": "2026-12-07T03:44:55+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/31843915/pexels-photo-31843915.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Bife grelhado com molho de cogumelos e salada fresca em uma mesa rústica de madeira. Uma delícia culinária perfeita.",
-              "bank_id": "31843915",
-              "credit": "Allan González",
-              "query": "Bife de Alcatra ao Molho Madeira"
+              "url": "https://images.pexels.com/photos/33328012/pexels-photo-33328012.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Prato saboroso de frango assado e batatas servido em uma grande frigideira, perfeito para reuniões em família.",
+              "bank_id": "33328012",
+              "credit": "Tahir Xəlfəquliyev",
+              "query": "Frango Assado com Batatas Simples"
             },
-            "id": "bife-de-alcatra-ao-molho-madeira-ef9b8eef"
+            "id": "frango-assado-com-batatas-simples-06a060c6"
           },
           {
-            "nome": "Ensopado Rápido de Frango com Grão-de-Bico",
-            "curso": "principal",
-            "tempo": "30 minutos",
-            "porque": "Prato principal com frango e vegetais, rápido e prático, com potencial para sobras para o almoço do dia seguinte.",
-            "tags": [
-              "frango",
-              "refogado",
-              "rapido",
-              "saudavel",
-              "rende_sobra"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "1 peito de frango inteiro sem pele nem osso (cerca de 500 g)",
-              "1 lata de grão-de-bico cozido (1½ xícara [chá] de grãos)",
-              "1 lata de tomate italiano pelado em cubos (com o líquido)",
-              "½ cebola",
-              "1 dente de alho",
-              "½ xícara (chá) de água",
-              "Raspas e caldo de ½ limão",
-              "1 colher (sopa) de mel",
-              "1 colher (chá) de cominho em pó",
-              "½ colher (chá) de cúrcuma",
-              "1 pitada de pimenta-de-caiena",
-              "1 folha de louro",
-              "Azeite a gosto",
-              "Sal e pimenta-do-reino moída na hora a gosto",
-              "Folhas de coentro a gosto para servir"
-            ],
-            "preparo": [
-              "Pique a cebola e o alho finos. Corte o frango em cubos e tempere com sal e pimenta.",
-              "Em uma panela, refogue a cebola no azeite por 2 minutos. Adicione o alho, louro e especiarias, refogando por 1 minuto.",
-              "Junte o tomate pelado e a água, tempere com sal e adicione o frango. Cozinhe em fogo médio por 5 minutos.",
-              "Escorra o grão-de-bico e adicione ao ensopado junto com o mel, cozinhando por mais 1 minuto.",
-              "Desligue o fogo, misture as raspas e o caldo de limão. Sirva com coentro picado."
-            ],
-            "fonte": {
-              "status": "verified",
-              "url": "https://panelinha.com.br/receita/ensopado-rapido-de-frango-com-grao-de-bico",
-              "title": "Ensopado rápido de frango com grão-de-bico - Panelinha",
-              "domain": "panelinha.com.br",
-              "confidence": 1.0,
-              "checked_at": "2026-11-23T03:02:04+00:00"
-            },
-            "imagem": {
-              "kind": "source",
-              "url": "https://i.panelinha.com.br/i1/bk-8943-blog-ensopado-de-frango-com-grao-de-bico-2.webp",
-              "alt": "Ensopado Rápido de Frango com Grão-de-Bico"
-            },
-            "id": "ensopado-rapido-de-frango-com-grao-de-bico-bbd6ce37"
-          },
-          {
-            "nome": "Salada de Pepino com Iogurte",
+            "nome": "Salada de Folhas Verdes com Tomate",
             "curso": "entrada",
-            "tempo": "15 minutos",
-            "porque": "Entrada leve e refrescante, rápida de preparar e ideal para acompanhar pratos principais.",
+            "tempo": "10 minutos",
+            "porque": "Entrada leve, refrescante e cheia de vegetais para equilibrar a refeição pesada.",
             "tags": [
               "vegetariano",
               "rapido",
-              "leve",
               "salada"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 pepinos japoneses",
-              "1 pote de iogurte natural sem açúcar (170 g)",
-              "1 colher (sopa) de azeite",
-              "½ maço de endro (dill) ou 20 folhas de hortelã",
-              "Sal e pimenta-do-reino moída na hora a gosto"
+              "1 maço de alface lavado e rasgado",
+              "2 tomates maduros em gomos",
+              "Azeite, vinagre e sal a gosto"
             ],
             "preparo": [
-              "Lave e seque os pepinos e o endro (ou hortelã). Pique fino metade das folhas de endro.",
-              "Rale os pepinos na parte grossa do ralador e esprema para retirar o excesso de água.",
-              "Transfira para uma tigela, junte o iogurte, o azeite, o endro picado e tempere com sal e pimenta-do-reino. Misture bem.",
-              "Finalize com as folhas de endro restantes e sirva."
+              "Lave e seque bem as folhas de alface.",
+              "Corte os tomates em gomos regulares.",
+              "Disponha as folhas e os tomates em uma tigela.",
+              "Tempere com azeite, vinagre e sal momentos antes de servir."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Salada-de-pepino-com-iogurte",
-              "checked_at": "2026-11-23T03:02:04+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/bife-grelhado-com-vinagrete",
+              "checked_at": "2026-12-07T03:44:56+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/34298925/pexels-photo-34298925.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Deliciosa salada mista com rabanetes, pepinos e folhas verdes. Perfeita para uma alimentação saudável.",
-              "bank_id": "34298925",
-              "credit": "Jonathan Borba",
-              "query": "Salada de Pepino com Iogurte"
+              "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
+              "bank_id": "806361",
+              "credit": "Ronmar Lacamiento",
+              "query": "Salada de Folhas Verdes com Tomate"
             },
-            "id": "salada-de-pepino-com-iogurte-a64129a5"
+            "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
           },
           {
-            "nome": "Creme de Papaia com Cassis",
+            "nome": "Mousse de Limão Prático",
             "curso": "sobremesa",
-            "tempo": "10 minutos (preparo) + 3 horas (congelam",
-            "porque": "Sobremesa clássica, leve e refrescante, com preparo rápido e sabor elegante.",
+            "tempo": "15 minutos",
+            "porque": "Sobremesa rápida de 3 ingredientes, com toque cítrico refrescante.",
             "tags": [
+              "sobremesa",
               "doce",
-              "fruta",
-              "rapido",
-              "leve"
+              "rapido"
             ],
-            "rende_sobra": false,
+            "rende_sobra": true,
             "ingredientes": [
-              "1 mamão papaia",
-              "Licor de cassis a gosto para servir",
-              "Sorvete de creme (opcional)"
+              "1 lata de leite condensado",
+              "1 lata de creme de leite",
+              "Suco de 4 limões coado"
             ],
             "preparo": [
-              "Corte o mamão papaia ao meio, descarte as sementes e retire a polpa em pedaços uniformes.",
-              "Transfira para uma assadeira e leve ao congelador por pelo menos 3 horas, ou até congelar.",
-              "Na hora de servir, retire o mamão do congelador e deixe em temperatura ambiente por 10 minutos.",
-              "Bata os pedaços de mamão congelado no processador até obter um creme liso e cremoso (cerca de 7 minutos).",
-              "Sirva imediatamente com licor de cassis a gosto."
+              "Esprema o suco dos limões e reserve.",
+              "No liquidificador, coloque o leite condensado e o creme de leite.",
+              "Com o liquidificador ligado, adicione o suco de limão aos poucos até engrossar.",
+              "Despeje em tigelinhas individuais e leve à geladeira por pelo menos 1 hora."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Creme-de-papaia-com-cassis",
-              "checked_at": "2026-11-23T03:02:05+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/9079-mousse-de-limao-simples.html",
+              "checked_at": "2026-12-07T03:44:57+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/264727/pexels-photo-264727.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Uma panqueca de dar água na boca coberta com frutas frescas e creme em um prato estiloso, perfeita para um café da manhã doce.",
-              "bank_id": "264727",
-              "credit": "Pixabay",
-              "query": "Creme de Papaia com Cassis"
+              "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
+              "bank_id": "1893566",
+              "credit": "Valeria Boltneva",
+              "query": "Mousse de Limão Prático"
             },
-            "id": "creme-de-papaia-com-cassis-c6f7ec8b"
+            "id": "mousse-de-limao-pratico-efeb81a2"
           }
         ]
       },
@@ -371,192 +346,163 @@
         "dia": "Terça",
         "pratos": [
           {
-            "nome": "Bife de Contrafilé na Pressão",
+            "nome": "Bife Grelhado com Vinagrete",
             "curso": "principal",
-            "tempo": "35 minutos",
-            "porque": "Prato principal com carne vermelha, prático e com potencial para sobras, utilizando panela de pressão para agilizar o cozimento.",
+            "tempo": "20 minutos",
+            "porque": "Preparo ágil de carne vermelha com toque especial e acompanhamento fresco e equilibrado.",
             "tags": [
               "carne_vermelha",
-              "panela_de_pressao",
               "rapido",
-              "rende_sobra"
+              "grelhado"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 kg de contrafilé em bifes grossos",
-              "2 cebolas grandes em rodelas",
-              "4 dentes de alho amassados",
-              "1 pimentão verde em tiras",
-              "1 tomate picado",
-              "½ xícara (chá) de cheiro-verde picado",
-              "1 xícara (chá) de água",
-              "Sal e pimenta-do-reino a gosto",
-              "Óleo para refogar"
+              "2 bifes de alcatra",
+              "2 tomates picados em cubos pequenos",
+              "1 cebola pequena picada",
+              "¼ de xícara (chá) de vinagre",
+              "Azeite e sal a gosto"
             ],
             "preparo": [
-              "Tempere os bifes de contrafilé com sal e pimenta-do-reino.",
-              "Na panela de pressão, aqueça o óleo e doure os bifes dos dois lados. Retire e reserve.",
-              "Na mesma panela, refogue a cebola e o alho até dourarem.",
-              "Adicione o pimentão e o tomate, refogando por alguns minutos.",
-              "Retorne os bifes à panela, adicione a água e o cheiro-verde.",
-              "Tampe a panela de pressão e cozinhe por 20 minutos após pegar pressão. Desligue e espere a pressão sair naturalmente. Sirva."
+              "Em uma tigela, misture o tomate, a cebola, o vinagre, azeite e sal para fazer o vinagrete; reserve.",
+              "Tempere os bifes de alcatra com sal a gosto.",
+              "Aqueça uma frigideira grande em fogo alto com um fio de azeite.",
+              "Coloque os bifes e deixe dourar por 2 minutos sem mexer.",
+              "Vire e doure por mais 2 minutos, servindo em seguida com o vinagrete por cima."
             ],
             "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://anamariabraga.globo.com/receitas/bife-de-contrafile-na-pressao/",
-              "checked_at": "2026-11-23T03:02:07+00:00"
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/bife-grelhado-com-vinagrete",
+              "title": "Bife grelhado com vinagrete - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-07T03:44:57+00:00"
             },
             "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/3660/food-restaurant-dinner-lunch.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso bife servido com batatas e fatias de tomate fresco. Perfeito para o almoço ou jantar.",
-              "bank_id": "3660",
-              "credit": "JÉSHOOTS",
-              "query": "Bife de Contrafilé na Pressão"
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-6334-bife-grelhado-com-vinagrete.webp",
+              "alt": "Bife Grelhado com Vinagrete"
             },
-            "id": "bife-de-contrafile-na-pressao-4baa5da0"
+            "id": "bife-grelhado-com-vinagrete-f66a1291"
           },
           {
-            "nome": "Omelete de Forno com Legumes",
+            "nome": "Carne com Vagem e Agrião na Cachaça",
             "curso": "principal",
-            "tempo": "25 minutos",
-            "porque": "Prato principal leve e saudável, rico em proteína (ovos) e vegetais, fácil de fazer no forno com potencial para sobras.",
+            "tempo": "40 minutos",
+            "porque": "Mistura carne vermelha em cubos com vegetais fibrosos e sabor marcante, pronta em cerca de 45 minutos.",
             "tags": [
-              "ovos",
-              "vegetariano",
-              "forno",
-              "rapido",
-              "saudavel",
-              "rende_sobra"
+              "carne_vermelha",
+              "panela_unica",
+              "vegetais"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "400 g de legumes variados (de sua preferência)",
-              "2 colheres (sopa) de azeitonas sem caroço",
-              "4 colheres (sopa) de milho verde (em conserva)",
-              "4 ovos (claras e gemas separadas)",
-              "1 colher (sopa) de leite em pó",
-              "1 colher (sopa) de chia",
-              "1 pitada de sal",
-              "1 pitada de pimenta a gosto",
-              "Azeite para pincelar a fôrma",
-              "100 g de queijo muçarela ralado",
-              "1 colher (sopa) de orégano"
+              "400g de ponta de alcatra em cubos",
+              "200g de vagem cortada ao meio",
+              "1 cebola picada",
+              "2 tomates picados",
+              "2 colheres (sopa) de cachaça",
+              "Azeite e sal a gosto"
             ],
             "preparo": [
-              "Amasse os legumes cozidos, adicione as azeitonas e o milho verde. Reserve.",
-              "Bata as claras em neve, junte as gemas, o leite em pó, a chia, sal e pimenta.",
-              "Pincele uma fôrma com azeite.",
-              "Despeje metade da mistura de ovos, distribua os legumes, cubra com o restante dos ovos.",
-              "Adicione o queijo muçarela e polvilhe orégano.",
-              "Leve ao forno preaquecido a 180ºC por cerca de 25 minutos, ou até dourar."
+              "Doure os cubos de carne em uma panela com azeite e reserve.",
+              "Na mesma panela, refogue a cebola e o tomate por 2 minutos.",
+              "Volte a carne, regue com a cachaça com cuidado e deixe evaporar.",
+              "Acrescente a vagem, tampe e cozinhe por cerca de 10 minutos em fogo baixo.",
+              "Desligue, misture folhas de agrião frescas e sirva."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://anamariabraga.globo.com/receitas/omelete-de-forno-com-legumes/",
-              "checked_at": "2026-11-23T03:02:08+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/carne-com-vagem-e-agriao-na-cacacha",
+              "checked_at": "2026-12-07T03:44:57+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/14302155/pexels-photo-14302155.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Deliciosa frittata de legumes caseira cozida em uma frigideira de ferro fundido com ingredientes frescos.",
-              "bank_id": "14302155",
-              "credit": "Steve House",
-              "query": "Omelete de Forno com Legumes"
+              "url": "https://images.pexels.com/photos/38343257/pexels-photo-38343257.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Um close de um prato composto por arroz branco, batatas assadas, vagem refogada e carne macia, oferecendo uma refeição deliciosa.",
+              "bank_id": "38343257",
+              "credit": "Gizem Gökce",
+              "query": "Carne com Vagem e Agrião na Cachaça"
             },
-            "id": "omelete-de-forno-com-legumes-c958751d"
+            "id": "carne-com-vagem-e-agriao-na-cachaca-95e266dc"
           },
           {
-            "nome": "Tomate Recheado com Ricota",
+            "nome": "Bruschetta à Pomodoro",
             "curso": "entrada",
-            "tempo": "40 minutos",
-            "porque": "Entrada leve e saborosa, com recheio de ricota e ervas, assada no forno para um toque saudável.",
+            "tempo": "15 minutos",
+            "porque": "Entrada italiana clássica, crocante e muito saborosa com tomates frescos.",
             "tags": [
-              "vegetariano",
-              "forno",
-              "leve",
-              "entrada"
+              "entrada",
+              "rapido",
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "4 tomates maduros",
-              "1 colher (sopa) de azeite",
-              "4 colheres (sopa) de cebola picada",
-              "4 colheres (sopa) de ricota amassada",
-              "1 colher (sopa) de salsa picada",
-              "1 colher (sopa) de cebolinha-verde picada",
-              "1 colher (sopa) de manjericão picado",
-              "1 sachê de MAGGI® MEU SEGREDO® Cheiro Verde",
-              "1 pitada de pimenta-do-reino",
-              "2 colheres (sopa) de queijo parmesão ralado"
+              "4 fatias de pão italiano",
+              "2 tomates picados sem sementes",
+              "1 dente de alho",
+              "Folhas de manjericão, azeite e sal a gosto"
             ],
             "preparo": [
-              "Pré-aqueça o forno a 180 °C. Unte uma assadeira com azeite.",
-              "Corte os tomates ao meio, retire o miolo e tempere com sal.",
-              "Em uma tigela, misture a ricota esfarelada, cebola picada, manjericão, salsa, cebolinha, MAGGI® MEU SEGREDO® e azeite. Tempere com sal e pimenta do reino.",
-              "Recheie os tomates com a mistura de ricota e polvilhe queijo parmesão.",
-              "Leve ao forno por cerca de 35-40 minutos, ou até dourar."
+              "Leve as fatias de pão ao forno ou torradeira até dourarem levemente.",
+              "Esfregue o dente de alho cortado em uma das faces de cada fatia de pão ainda quente.",
+              "Misture o tomate picado com azeite, sal e manjericão fresco.",
+              "Distribua a mistura de tomates sobre as fatias de pão e sirva imediatamente."
             ],
             "fonte": {
-              "status": "verified",
-              "url": "https://www.receitasnestle.com.br/receitas/tomate-recheado-com-ricota",
-              "title": "Tomate Recheado com Ricota",
-              "domain": "receitasnestle.com.br",
-              "confidence": 1.0,
-              "checked_at": "2026-11-23T03:02:12+00:00"
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.tudogostoso.com.br/receita/114402-bruschetta-tradicional.html",
+              "checked_at": "2026-12-07T03:44:58+00:00"
             },
             "imagem": {
-              "kind": "source",
-              "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/6c6d35cd911af0da72c637ad7e7c2dc6.jpg",
-              "alt": "Tomate Recheado com Ricota"
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/36933464/pexels-photo-36933464.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Vista de cima para baixo de uma variedade de salgados e bruschettas dispostos em bandejas de madeira para um evento.",
+              "bank_id": "36933464",
+              "credit": "Jonathan Borba",
+              "query": "Bruschetta à Pomodoro"
             },
-            "id": "tomate-recheado-com-ricota-ce1ee9ac"
+            "id": "bruschetta-a-pomodoro-2dbccb16"
           },
           {
-            "nome": "Mousse de Manga",
+            "nome": "Salada de Frutas com Calda de Hortelã",
             "curso": "sobremesa",
-            "tempo": "10 minutos (preparo) + 2 horas (geladeir",
-            "porque": "Sobremesa tropical e cremosa, fácil de preparar e ideal para refrescar.",
+            "tempo": "15 minutos",
+            "porque": "Opção leve, refrescante e rica em vitaminas para encerrar a refeição.",
             "tags": [
-              "doce",
-              "fruta",
-              "rapido",
-              "cremoso"
+              "sobremesa",
+              "frutas",
+              "leve"
             ],
-            "rende_sobra": false,
+            "rende_sobra": true,
             "ingredientes": [
-              "1 Leite MOÇA® (lata ou caixinha) 395 g",
-              "1 manga grande picada",
-              "2 colheres (sopa) de suco de limão",
-              "5 colheres (sopa) de água fria",
-              "1 envelope de gelatina em pó sem sabor",
-              "3 claras",
-              "3 colheres (sopa) de açúcar"
+              "1 banana picada",
+              "1 maçã picada",
+              "1 xícara de mamão em cubos",
+              "Folhas de hortelã picadas e suco de 1 laranja"
             ],
             "preparo": [
-              "Hidrate a gelatina em pó com a água fria e dissolva em banho-maria ou micro-ondas.",
-              "No liquidificador, bata a manga picada com o Leite MOÇA e o suco de limão.",
-              "Adicione a gelatina dissolvida e bata novamente até incorporar.",
-              "Em outra tigela, bata as claras em neve e adicione o açúcar aos poucos, formando um merengue.",
-              "Incorpore delicadamente o merengue à mistura de manga.",
-              "Despeje em taças individuais ou um refratário e leve à geladeira por pelo menos 2 horas, ou até firmar."
+              "Higienize e pique todas as frutas em cubos médios.",
+              "Misture-as em uma tigela funda.",
+              "Regue com o suco de laranja fresco para evitar que escureçam.",
+              "Polvilhe a hortelã picada por cima, misture delicadamente e sirvaz gelado."
             ],
             "fonte": {
               "status": "verified",
-              "url": "https://www.receitasnestle.com.br/receitas/mousse-de-manga",
-              "title": "Receita de mousse de manga cremoso",
+              "url": "https://www.receitasnestle.com.br/receitas/salada-de-frutas",
+              "title": "Salada de Frutas",
               "domain": "receitasnestle.com.br",
-              "confidence": 1.0,
-              "checked_at": "2026-11-23T03:02:12+00:00"
+              "confidence": 0.58,
+              "checked_at": "2026-12-07T03:45:01+00:00"
             },
             "imagem": {
               "kind": "source",
-              "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/90b00a050d2fca1dda730f37f85f248e.jpg",
-              "alt": "Mousse de Manga"
+              "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/52367d2793b7c118e9f9db4aa9987105.jpg",
+              "alt": "Salada de Frutas com Calda de Hortelã"
             },
-            "id": "mousse-de-manga-8b1eec8f"
+            "id": "salada-de-frutas-com-calda-de-hortela-23380469"
           }
         ]
       },
@@ -564,264 +510,34 @@
         "dia": "Quarta",
         "pratos": [
           {
-            "nome": "Bisteca Grelhada com Páprica e Sálvia",
-            "curso": "principal",
-            "tempo": "20 minutos (marinada) + 6 minutos (grelh",
-            "porque": "Prato principal com carne de porco, rápido de grelhar e suculento, com temperos aromáticos para um sabor especial.",
-            "tags": [
-              "carne_de_porco",
-              "grelhado",
-              "rapido",
-              "saboroso"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "2 bistecas de porco",
-              "1 colher (sopa) de sal",
-              "1 colher (chá) de açúcar",
-              "2 colheres (chá) de páprica",
-              "2 folhas de louro",
-              "2 xícaras (chá) de água",
-              "4 ramos de sálvia",
-              "Pimenta-do-reino moída na hora a gosto",
-              "1 colher (sopa) de azeite"
-            ],
-            "preparo": [
-              "Em uma tigela, tempere as bistecas com sal, açúcar e páprica. Adicione as folhas de louro e cubra com água.",
-              "Deixe marinar em temperatura ambiente por 20 minutos (ou até 12 horas na geladeira).",
-              "Retire as bistecas do soro e seque bem com papel-toalha.",
-              "Aqueça uma frigideira grande em fogo médio, regue com azeite.",
-              "Grelhe as bistecas com os ramos de sálvia por cerca de 3 minutos de cada lado, até dourarem.",
-              "Sirva imediatamente."
-            ],
-            "fonte": {
-              "status": "verified",
-              "url": "https://panelinha.com.br/receita/bisteca-grelhada-com-paprica-e-salvia",
-              "title": "Bisteca grelhada com páprica e sálvia - Panelinha",
-              "domain": "panelinha.com.br",
-              "confidence": 1.0,
-              "checked_at": "2026-11-23T03:02:13+00:00"
-            },
-            "imagem": {
-              "kind": "source",
-              "url": "https://i.panelinha.com.br/i1/bk-6733-blog-ayu8166.webp",
-              "alt": "Bisteca Grelhada com Páprica e Sálvia"
-            },
-            "id": "bisteca-grelhada-com-paprica-e-salvia-5c60ee47"
-          },
-          {
-            "nome": "Filé de Merluza Grelhado",
-            "curso": "principal",
-            "tempo": "20 minutos",
-            "porque": "Única opção de peixe da semana, leve, saudável e rápido de preparar na grelha, ideal para uma refeição equilibrada.",
-            "tags": [
-              "peixe",
-              "grelhado",
-              "rapido",
-              "saudavel"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "4 filés de merluza (cerca de 150g cada)",
-              "Suco de 1 limão",
-              "2 dentes de alho amassados",
-              "Sal e pimenta-do-reino a gosto",
-              "2 colheres (sopa) de azeite",
-              "Salsinha picada para finalizar (opcional)"
-            ],
-            "preparo": [
-              "Tempere os filés de merluza com suco de limão, alho, sal e pimenta-do-reino. Deixe marinar por 10 minutos.",
-              "Aqueça uma frigideira antiaderente ou grelha em fogo médio com o azeite.",
-              "Grelhe os filés por cerca de 4 a 5 minutos de cada lado, ou até ficarem cozidos e dourados.",
-              "Sirva imediatamente, se desejar, com salsinha picada."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.receitasnestle.com.br/receitas/file-de-merluza-grelhado",
-              "checked_at": "2026-11-23T03:02:13+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/5860604/pexels-photo-5860604.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso filé de peixe grelhado servido com legumes em um container plástico.",
-              "bank_id": "5860604",
-              "credit": "Gustavo Santana",
-              "query": "Filé de Merluza Grelhado"
-            },
-            "id": "file-de-merluza-grelhado-b8287103"
-          },
-          {
-            "nome": "Cenoura Assada com Mel e Alecrim",
-            "curso": "entrada",
-            "tempo": "25 minutos",
-            "porque": "Entrada simples e saborosa, com o dulçor do mel e o aroma do alecrim, assada no forno para um preparo fácil.",
-            "tags": [
-              "vegetariano",
-              "forno",
-              "rapido",
-              "saudavel"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "4 cenouras médias",
-              "2 colheres (sopa) de azeite",
-              "1 colher (sopa) de mel",
-              "2 ramos de alecrim fresco",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Pré-aqueça o forno a 200°C. Lave e descasque as cenouras, corte-as em palitos ou rodelas grossas.",
-              "Em uma tigela, misture as cenouras com o azeite, o mel, as folhas de alecrim, sal e pimenta-do-reino.",
-              "Espalhe as cenouras em uma assadeira em uma única camada.",
-              "Leve ao forno por cerca de 20-25 minutos, virando na metade do tempo, até ficarem macias e levemente caramelizadas.",
-              "Sirva quente."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Cenoura-assada-com-mel-e-alecrim",
-              "checked_at": "2026-11-23T03:02:15+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/32659125/pexels-photo-32659125.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Batatas e cenouras assadas coloridas, decoradas com ervas, em uma assadeira.",
-              "bank_id": "32659125",
-              "credit": "🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳",
-              "query": "Cenoura Assada com Mel e Alecrim"
-            },
-            "id": "cenoura-assada-com-mel-e-alecrim-935a10ea"
-          },
-          {
-            "nome": "Maçã Assada com Canela",
-            "curso": "sobremesa",
-            "tempo": "30 minutos",
-            "porque": "Sobremesa leve e reconfortante, fácil de preparar no forno e com o aroma clássico de maçã e canela.",
-            "tags": [
-              "doce",
-              "fruta",
-              "forno",
-              "leve"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "2 maçãs (tipo Fuji ou Gala)",
-              "2 colheres (sopa) de açúcar mascavo",
-              "1 colher (chá) de canela em pó",
-              "1 colher (sopa) de manteiga",
-              "¼ xícara (chá) de água"
-            ],
-            "preparo": [
-              "Pré-aqueça o forno a 180°C. Lave bem as maçãs e retire o miolo com um descaroçador, sem perfurar a base.",
-              "Em uma tigela pequena, misture o açúcar mascavo e a canela.",
-              "Recheie o centro de cada maçã com essa mistura e coloque um pedacinho de manteiga por cima.",
-              "Disponha as maçãs em uma assadeira pequena, adicione a água no fundo da assadeira.",
-              "Leve ao forno por cerca de 25-30 minutos, ou até as maçãs ficarem macias. Sirva quente."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.receitasnestle.com.br/receitas/maca-assada-com-canela",
-              "checked_at": "2026-11-23T03:02:17+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/5662079/pexels-photo-5662079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Vista de cima de uma torta de maçã rústica cercada por maçãs e paus de canela em uma mesa de madeira.",
-              "bank_id": "5662079",
-              "credit": "KATRIN  BOLOVTSOVA",
-              "query": "Maçã Assada com Canela"
-            },
-            "id": "maca-assada-com-canela-fe267046"
-          }
-        ]
-      },
-      {
-        "dia": "Quinta",
-        "pratos": [
-          {
-            "nome": "Carne Moída com Vagem e Cenoura",
-            "curso": "principal",
-            "tempo": "30 minutos",
-            "porque": "Prato principal com carne vermelha e vegetais, rápido e prático para o dia a dia, com potencial para sobras.",
-            "tags": [
-              "carne_vermelha",
-              "refogado",
-              "rapido",
-              "saudavel",
-              "rende_sobra"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500 g de carne moída",
-              "1 cebola picada",
-              "2 dentes de alho picados",
-              "200 g de vagem picada",
-              "2 cenouras médias em cubos pequenos",
-              "1 lata de tomate pelado picado",
-              "½ xícara (chá) de água",
-              "Azeite a gosto",
-              "Sal e pimenta-do-reino a gosto",
-              "Salsinha picada para finalizar"
-            ],
-            "preparo": [
-              "Em uma panela, aqueça o azeite e doure a carne moída, desfazendo os grumos. Tempere com sal e pimenta. Reserve.",
-              "Na mesma panela, refogue a cebola e o alho até dourarem.",
-              "Adicione a vagem e a cenoura, refogando por alguns minutos.",
-              "Junte o tomate pelado e a água, deixe ferver e cozinhe até os legumes ficarem macios.",
-              "Retorne a carne moída à panela, misture bem e cozinhe por mais 5 minutos para apurar os sabores.",
-              "Finalize com salsinha picada e sirva."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Carne-moida-com-vagem-e-cenoura",
-              "checked_at": "2026-11-23T03:02:17+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/9949171/pexels-photo-9949171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso prato taiwanês com vagem refogada, carne moída e pimentões para um toque picante.",
-              "bank_id": "9949171",
-              "credit": "Chen Te",
-              "query": "Carne Moída com Vagem e Cenoura"
-            },
-            "id": "carne-moida-com-vagem-e-cenoura-4e1b0fc8"
-          },
-          {
-            "nome": "Coxa e Sobrecoxa de Frango na Airfryer",
+            "nome": "Sobrecoxa Assada Perfeita",
             "curso": "principal",
             "tempo": "35 minutos",
-            "porque": "Prato principal com frango, crocante e suculento, preparado na airfryer para uma opção mais saudável e prática.",
+            "porque": "Uso da airfryer ou forno para garantir proteína suculenta com pouquíssima gordura adicionada e preparo descomplicado.",
             "tags": [
               "frango",
               "airfryer",
-              "rapido",
-              "crocante"
+              "pratico"
             ],
-            "rende_sobra": false,
+            "rende_sobra": true,
             "ingredientes": [
-              "4 coxas e sobrecoxas de frango",
-              "Suco de 1 limão",
-              "2 dentes de alho amassados",
+              "4 sobrecoxas de frango",
+              "1 colher (sopa) de azeite",
               "1 colher (chá) de páprica doce",
-              "1 colher (chá) de orégano",
-              "Sal e pimenta-do-reino a gosto",
-              "1 colher (sopa) de azeite"
+              "2 dentes de alho picados",
+              "Sal e alecrim a gosto"
             ],
             "preparo": [
-              "Tempere as coxas e sobrecoxas com suco de limão, alho, páprica, orégano, sal e pimenta-do-reino. Deixe marinar por 15 minutos.",
-              "Pré-aqueça a airfryer a 180°C por 5 minutos.",
-              "Pincele as peças de frango com azeite e coloque-as na cesta da airfryer, sem sobrepor.",
-              "Cozinhe por 20 minutos, vire as peças e cozinhe por mais 15 minutos, ou até ficarem douradas e cozidas por completo.",
-              "Sirva quente."
+              "Tempere as sobrecoxas com o alho, a páprica, o sal e o alecrim.",
+              "Regue com o azeite e esfregue bem para fixar os temperos.",
+              "Acomode as sobrecoxas na cesta da airfryer ou em uma assadeira.",
+              "Asse a 200ºC por cerca de 30 a 35 minutos, virando na metade do tempo para dourar por igual."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/16281-coxa-e-sobrecoxa-de-frango-na-airfryer.html",
-              "checked_at": "2026-11-23T03:02:19+00:00"
+              "suggested_url": "https://www.guiadacozinha.com.br/sobrecoxa-assada-perfeita/",
+              "checked_at": "2026-12-07T03:45:01+00:00"
             },
             "imagem": {
               "kind": "bank",
@@ -829,272 +545,280 @@
               "alt": "Deliciosa coxa de frango assada com batatas crocantes guarnecidas com ervas frescas em um prato floral.",
               "bank_id": "30578207",
               "credit": "Rinat Askarov",
-              "query": "Coxa e Sobrecoxa de Frango na Airfryer"
+              "query": "Sobrecoxa Assada Perfeita"
             },
-            "id": "coxa-e-sobrecoxa-de-frango-na-airfryer-2c13521c"
+            "id": "sobrecoxa-assada-perfeita-f8b46adb"
           },
           {
-            "nome": "Pão de Queijo de Frigideira",
-            "curso": "entrada",
-            "tempo": "15 minutos",
-            "porque": "Entrada rápida e prática, ideal para um lanche ou acompanhamento, com o sabor clássico do pão de queijo.",
+            "nome": "Bife Rolê (Bracciola)",
+            "curso": "principal",
+            "tempo": "45 minutos",
+            "porque": "Receita tradicional de carne vermelha recheada com legumes, excelente para variar o cardápio com alto rendimento.",
             "tags": [
-              "vegetariano",
-              "rapido",
-              "lanche",
-              "queijo"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "1 ovo",
-              "2 colheres (sopa) de leite",
-              "2 colheres (sopa) de polvilho doce",
-              "2 colheres (sopa) de queijo parmesão ralado",
-              "1 pitada de sal",
-              "Manteiga ou azeite para untar"
-            ],
-            "preparo": [
-              "Em uma tigela, bata o ovo. Adicione o leite, o polvilho doce, o queijo parmesão ralado e o sal. Misture bem até obter uma massa homogênea.",
-              "Aqueça uma frigideira antiaderente pequena e unte com manteiga ou azeite.",
-              "Despeje a massa na frigideira e espalhe para formar um disco.",
-              "Cozinhe em fogo baixo com a frigideira tampada por cerca de 3 a 5 minutos de cada lado, ou até dourar e firmar.",
-              "Sirva quente."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/11491-pao-de-queijo-de-frigideira.html",
-              "checked_at": "2026-11-23T03:02:21+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/29095928/pexels-photo-29095928.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Visão de cima de queijo assado com tomate-cereja, pão fresco e um toque de alecrim em uma tábua de corte.",
-              "bank_id": "29095928",
-              "credit": "Tiago Morheto",
-              "query": "Pão de Queijo de Frigideira"
-            },
-            "id": "pao-de-queijo-de-frigideira-1e5c1d0c"
-          },
-          {
-            "nome": "Gelatina Colorida",
-            "curso": "sobremesa",
-            "tempo": "20 minutos (preparo) + 4 horas (geladeir",
-            "porque": "Sobremesa divertida e refrescante, fácil de preparar e com um visual atraente.",
-            "tags": [
-              "doce",
-              "leve",
-              "rapido",
-              "colorido"
+              "carne_vermelha",
+              "tradicional",
+              "molho"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "3 caixas de gelatina de sabores diferentes (ex: morango, limão, abacaxi)",
-              "3 xícaras (chá) de água fervente",
-              "3 xícaras (chá) de água fria",
-              "1 lata de leite condensado",
-              "1 caixa de creme de leite (200g)",
-              "1 envelope de gelatina incolor sem sabor"
+              "4 bifes de coxão mole",
+              "1 cenoura cortada em palitos",
+              "fatias de bacon",
+              "1 cebola picada",
+              "1 xícara de extrato de tomate",
+              "Sal e palitos de dente"
             ],
             "preparo": [
-              "Prepare cada sabor de gelatina separadamente, dissolvendo em 1 xícara de água fervente e adicionando 1 xícara de água fria. Leve à geladeira até firmar.",
-              "Corte as gelatinas coloridas em cubos e reserve.",
-              "Hidrate a gelatina incolor conforme as instruções da embalagem e dissolva.",
-              "No liquidificador, bata o leite condensado, o creme de leite e a gelatina incolor dissolvida.",
-              "Em um refratário, intercale camadas de cubos de gelatina colorida e o creme branco.",
-              "Leve à geladeira por pelo menos 4 horas, ou até firmar completamente. Sirva gelado."
+              "Abra os bifes, tempere com sal e coloque um pedaço de bacon e palitos de cenoura no centro de cada um.",
+              "Enrole firmemente e feche com palitos de dente.",
+              "Doure os rolinhos em uma panela com um fio de azeite por todos os lados.",
+              "Adicione a cebola picada e o extrato de tomate com um pouco de água.",
+              "Tampe e deixe cozinhar em fogo baixo por 30 minutos até a carne ficar macia."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/11489-gelatina-colorida.html",
-              "checked_at": "2026-11-23T03:02:23+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/bracciola",
+              "checked_at": "2026-12-07T03:45:02+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/13800894/pexels-photo-13800894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Arranjo elegante de doces coloridos de gelatina de frutas em um prato branco com folhas, visto de cima.",
-              "bank_id": "13800894",
-              "credit": "준섭 윤",
-              "query": "Gelatina Colorida"
+              "url": "https://images.pexels.com/photos/3660/food-restaurant-dinner-lunch.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Delicioso bife servido com batatas e fatias de tomate fresco. Perfeito para o almoço ou jantar.",
+              "bank_id": "3660",
+              "credit": "JÉSHOOTS",
+              "query": "Bife Rolê (Bracciola)"
             },
-            "id": "gelatina-colorida-5d2e7d52"
+            "id": "bife-role-bracciola-c73e16bc"
+          },
+          {
+            "nome": "Salada Caprese no Palito",
+            "curso": "entrada",
+            "tempo": "10 minutos",
+            "porque": "Entrada charmosa, rápida e que combina queijo, tomate e manjericão de forma elegante.",
+            "tags": [
+              "entrada",
+              "rapido",
+              "vegetariano"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "1 xícara de tomates-cereja",
+              "1 xícara de muçarela de búfala em bolinhas",
+              "Folhas de manjericão fresco",
+              "Azeite ecreme de balsâmico a gosto"
+            ],
+            "preparo": [
+              "Lave os tomates e seque as folhas de manjericão.",
+              "Em palitos de dente ou espetinhos pequenos, monte intercalando: uma folha de manjericão, uma bolinha de queijo e um tomate-cereja.",
+              "Disponha em um prato e regue levemente com azeite e creme de balsâmico antes de servir."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.tudogostoso.com.br/receita/189280-salada-caprese-no-palito.html",
+              "checked_at": "2026-12-07T03:45:03+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/5639959/pexels-photo-5639959.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Apetitosa salada Caprese com mozzarella, tomates e manjericão em uma tábua de madeira.",
+              "bank_id": "5639959",
+              "credit": "Shameel mukkath",
+              "query": "Salada Caprese no Palito"
+            },
+            "id": "salada-caprese-no-palito-0e6d4eb3"
+          },
+          {
+            "nome": "Mousse de Abacate",
+            "curso": "sobremesa",
+            "tempo": "10 minutos",
+            "porque": "Sobremesa cremosa, nutritiva e muito rápida de liquidificador.",
+            "tags": [
+              "sobremesa",
+              "doce",
+              "facil"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "1 abacate maduro médio",
+              "½ lata de leite condensado",
+              "Suco de ½ limão"
+            ],
+            "preparo": [
+              "Retire a polpa do abacate e coloque no liquidificador.",
+              "Adicione o leite condensado e o suco de limão.",
+              "Bata até obter um creme totalmente homogêneo e liso.",
+              "Distribua em taças e leve à geladeira por 30 minutos antes de consumir."
+            ],
+            "fonte": {
+              "status": "verified",
+              "url": "https://www.receitasnestle.com.br/receitas/mousse-de-abacate",
+              "title": "Mousse de Abacate com Chocolate",
+              "domain": "receitasnestle.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-07T03:45:03+00:00"
+            },
+            "imagem": {
+              "kind": "source",
+              "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/2dd2259918691a60e7451e0e9b6aec29.jpg",
+              "alt": "Mousse de Abacate"
+            },
+            "id": "mousse-de-abacate-49bbf593"
           }
         ]
       },
       {
-        "dia": "Sexta",
+        "dia": "Quinta",
         "pratos": [
           {
-            "nome": "Lagarto Assado na Panela de Pressão",
+            "nome": "Bife com Molho de Limão e Grão-de-Bico",
             "curso": "principal",
-            "tempo": "45 minutos",
-            "porque": "Prato principal com carne vermelha, suculento e com potencial para sobras, cozido na panela de pressão para agilizar o processo.",
+            "tempo": "25 minutos",
+            "porque": "Refeição completa feita em uma única frigideira, unindo carne vermelha e leguminosa rica em fibras de forma muito ágil.",
             "tags": [
               "carne_vermelha",
-              "panela_de_pressao",
-              "rende_sobra",
-              "saboroso"
+              "pratica",
+              "frigideira_unica"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 peça de lagarto (cerca de 1 kg)",
-              "2 colheres (sopa) de óleo",
-              "1 cebola grande picada",
-              "3 dentes de alho amassados",
-              "1 lata de molho de tomate",
-              "1 xícara (chá) de água",
-              "Sal e pimenta-do-reino a gosto",
-              "Folhas de louro a gosto"
+              "2 bifes de contrafilé",
+              "½ lata de grão-de-bico cozido",
+              "Raspas e caldo de 1 limão-siciliano",
+              "1 colher (sopa) de manteiga gelada",
+              "Azeite, sal e pimenta a gosto"
             ],
             "preparo": [
-              "Tempere a peça de lagarto com sal e pimenta-do-reino.",
-              "Na panela de pressão, aqueça o óleo e sele o lagarto de todos os lados até dourar. Retire e reserve.",
-              "Na mesma panela, refogue a cebola e o alho até dourarem.",
-              "Adicione o molho de tomate, a água e as folhas de louro. Misture bem.",
-              "Retorne o lagarto à panela, tampe e cozinhe por 40 minutos após pegar pressão.",
-              "Desligue o fogo, espere a pressão sair naturalmente. Fatie o lagarto e sirva com o molho."
+              "Refogue o grão-de-bico em uma frigideira com um fio de azeite e pitada de sal por 2 minutos; reserve.",
+              "Na mesma frigideira bem quente, grelhe os bifes temperados com sal por 2 minutos de cada lado.",
+              "Retire a carne, adicione água, o caldo e as raspas de limão na frigideira, raspando o fundo.",
+              "Incorpore a manteiga gelada para emulsionar o molho.",
+              "Sirva os bifes regados com o molho cítrico e acompanhados do grão-de-bico."
             ],
             "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/11494-lagarto-assado-na-panela-de-pressao.html",
-              "checked_at": "2026-11-23T03:02:25+00:00"
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/bife-com-molho-de-limao-e-grao-de-bico",
+              "title": "Bife com molho de limão e grão-de-bico - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-07T03:45:03+00:00"
             },
             "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/4768954/pexels-photo-4768954.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Um prato colorido de legumes assados e carne em uma panela de cerâmica azul, ideal para jantares em família.",
-              "bank_id": "4768954",
-              "credit": "Denys Gromov",
-              "query": "Lagarto Assado na Panela de Pressão"
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-7174-img-9932.webp",
+              "alt": "Bife com Molho de Limão e Grão-de-Bico"
             },
-            "id": "lagarto-assado-na-panela-de-pressao-00dc4c33"
+            "id": "bife-com-molho-de-limao-e-grao-de-bico-43f65ca8"
           },
           {
-            "nome": "Frango Cremoso com Milho",
+            "nome": "Carne Moída com Batatas",
             "curso": "principal",
             "tempo": "30 minutos",
-            "porque": "Prato principal com frango, cremoso e saboroso, rápido de preparar e ideal para um jantar aconchegante.",
+            "porque": "Prato afetivo de panela que rende muito bem e agrada ao paladar de qualquer casal.",
             "tags": [
-              "frango",
-              "refogado",
-              "rapido",
-              "cremoso"
+              "carne_moida",
+              "conforto",
+              "caseiro"
             ],
-            "rende_sobra": false,
+            "rende_sobra": true,
             "ingredientes": [
-              "500 g de peito de frango em cubos",
+              "400g de patinho moído",
+              "2 batatas médias cortadas em cubos",
               "1 cebola picada",
               "2 dentes de alho picados",
-              "1 lata de milho verde escorrido",
-              "1 caixa de creme de leite (200g)",
-              "½ xícara (chá) de leite",
-              "1 colher (sopa) de amido de milho",
-              "Azeite a gosto",
-              "Sal e pimenta-do-reino a gosto",
-              "Salsinha picada para finalizar"
+              "Molho de tomate, azeite e sal a gosto"
             ],
             "preparo": [
-              "Tempere os cubos de frango com sal e pimenta-do-reino.",
-              "Em uma panela, aqueça o azeite e doure o frango. Retire e reserve.",
-              "Na mesma panela, refogue a cebola e o alho até dourarem.",
-              "Adicione o milho verde e refogue por 2 minutos.",
-              "Em um recipiente, dissolva o amido de milho no leite e adicione à panela junto com o creme de leite. Mexa até engrossar.",
-              "Retorne o frango à panela, misture bem e cozinhe por mais 5 minutos. Finalize com salsinha e sirva."
+              "Em uma panela, refogue a cebola e o alho no azeite até dourarem.",
+              "Adicione a carne moída e mexa bem até que esteja completamente cozida e soltinha.",
+              "Acrescente as batatas em cubos e o molho de tomate.",
+              "Cubra com um pouco de água, tampe e deixe cozinhar em fogo médio até que as batatas fiquem macias.",
+              "Ajuste o sal e finalize com cheiro-verde."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Frango-cremoso-com-milho",
-              "checked_at": "2026-11-23T03:02:26+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/1885-carne-moida-com-batata.html",
+              "checked_at": "2026-12-07T03:45:04+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/5175602/pexels-photo-5175602.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso schnitzel de frango com molho cremoso, coberto com queijo, servido com purê de batatas e vegetais frescos.",
-              "bank_id": "5175602",
-              "credit": "Shameel mukkath",
-              "query": "Frango Cremoso com Milho"
+              "url": "https://images.pexels.com/photos/34429590/pexels-photo-34429590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Delicioso ensopado de carne moída com batatas e ervilhas, decorado com ervas frescas em uma tigela branca.",
+              "bank_id": "34429590",
+              "credit": "Laura oliveira",
+              "query": "Carne Moída com Batatas"
             },
-            "id": "frango-cremoso-com-milho-3f06368b"
+            "id": "carne-moida-com-batatas-e6e43c19"
           },
           {
-            "nome": "Chips de Batata Doce na Airfryer",
+            "nome": "Salada de Pepino ao Murro",
             "curso": "entrada",
-            "tempo": "20 minutos",
-            "porque": "Entrada saudável e crocante, preparada na airfryer para uma opção de petisco sem fritura.",
+            "tempo": "15 minutos",
+            "porque": "Entrada refrescante, crocante e com toque oriental divertido de preparar.",
             "tags": [
-              "vegetariano",
-              "airfryer",
-              "rapido",
-              "saudavel",
-              "crocante"
+              "entrada",
+              "salada",
+              "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 batatas-doces médias",
-              "Sal a gosto",
-              "Temperos a gosto (orégano, pimenta-do-reino, páprica, açafrão)",
-              "Azeite suficiente para regar"
+              "1 pepino japonês grande",
+              "1 colher (sopa) de vinagre de arroz",
+              "1 colher (chá) de óleo de gergelim",
+              "Sal a gosto"
             ],
             "preparo": [
-              "Lave e seque as batatas-doces. Descasque se desejar, ou mantenha a casca.",
-              "Corte em fatias finas (mandolin ou faca).",
-              "Polvilhe com sal, temperos e regue com azeite. Misture bem.",
-              "Distribua os chips na Airfryer sem sobrepô-los.",
-              "Cozinhe por 8 a 10 minutos a 180ºC, virando na metade do tempo, até ficarem crocantes.",
-              "Sirva em seguida."
+              "Lave bem o pepino japonês e corte as pontas.",
+              "Com a ajuda de um rolo de macarrão ou socador, dê leves batidas no pepino até que ele rache levemente.",
+              "Corte o pepino em pedaços diagonais.",
+              "Tempere com o vinagre de arroz, o óleo de gergelim e sal, misturando bem antes de servir."
             ],
             "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.guiadacozinha.com.br/receitas/chips-de-batata-doce-na-airfryer/",
-              "checked_at": "2026-11-23T03:02:27+00:00"
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/salada-de-pepino-ao-murro",
+              "title": "Salada de pepino ao murro - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-07T03:45:04+00:00"
             },
             "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/12118917/pexels-photo-12118917.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Uma tigela de madeira com batatas fritas crocantes, acompanhadas de um molho cremoso e batatas inteiras em uma bandeja rústica.",
-              "bank_id": "12118917",
-              "credit": "Gonzalo Ruiz",
-              "query": "Chips de Batata Doce na Airfryer"
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-7071-ayu2245-1.webp",
+              "alt": "Salada de Pepino ao Murro"
             },
-            "id": "chips-de-batata-doce-na-airfryer-25424b0b"
+            "id": "salada-de-pepino-ao-murro-c8a0527d"
           },
           {
             "nome": "Brownie de Caneca",
             "curso": "sobremesa",
             "tempo": "5 minutos",
-            "porque": "Sobremesa individual e rápida, perfeita para satisfazer a vontade de doce em poucos minutos no micro-ondas.",
+            "porque": "Sobremesa individual expressa feita no micro-ondas para matar a vontade de chocolate.",
             "tags": [
-              "doce",
-              "rapido",
-              "micro_ondas",
-              "chocolate"
+              "sobremesa",
+              "chocolate",
+              "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 colheres (sopa) de farinha de trigo",
+              "2 colheres (sopa) de manteiga derretida",
               "2 colheres (sopa) de açúcar",
-              "1 colher (sopa) de chocolate em pó 50% cacau",
-              "1 pitada de sal",
-              "2 colheres (sopa) de leite",
-              "1 colher (sopa) de óleo",
-              "Gotas de chocolate (opcional)"
+              "2 colheres (sopa) de achocolatado ou cacau em pó",
+              "3 colheres (sopa) de farinha de trigo",
+              "2 colheres (sopa) de leite"
             ],
             "preparo": [
-              "Em uma caneca grande, misture a farinha de trigo, o açúcar, o chocolate em pó e o sal.",
-              "Adicione o leite e o óleo, misturando bem até obter uma massa homogênea.",
-              "Se desejar, adicione as gotas de chocolate e misture levemente.",
-              "Leve ao micro-ondas em potência alta por 1 minuto e 20 segundos a 1 minuto e 40 segundos (o tempo pode variar).",
-              "O brownie deve estar úmido no centro. Sirva quente."
+              "Em uma caneca grande, derreta a manteiga por alguns segundos no micro-ondas.",
+              "Adicione o açúcar e o achocolatado, misturando bem com um garfo.",
+              "Acrescente o leite e a farinha de trigo, mexendo vigorosamente até obter uma massa lisa.",
+              "Leve ao micro-ondas em potência alta por cerca de 1 minuto a 1 minuto e meio e sirva morno."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/11488-brownie-de-caneca.html",
-              "checked_at": "2026-11-23T03:02:29+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/190240-brownie-de-caneca.html",
+              "checked_at": "2026-12-07T03:45:05+00:00"
             },
             "imagem": {
               "kind": "bank",
@@ -1109,175 +833,316 @@
         ]
       },
       {
-        "dia": "Sábado",
+        "dia": "Sexta",
         "pratos": [
           {
-            "nome": "Carne de Panela com Mandioca na Pressão",
+            "nome": "Tilápia Assada com Crosta de Castanha",
             "curso": "principal",
-            "tempo": "40 minutos",
-            "porque": "Prato principal com carne vermelha e mandioca, reconfortante e com potencial para sobras, cozido na panela de pressão para agilizar.",
+            "tempo": "25 minutos",
+            "porque": "Única opção de peixe da semana, leve, saudável e com crosta crocante saborosa.",
             "tags": [
-              "carne_vermelha",
-              "panela_de_pressao",
-              "rende_sobra",
-              "confort_food"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500 g de carne bovina para panela (paleta, acém)",
-              "500 g de mandioca em pedaços",
-              "1 cebola grande picada",
-              "3 dentes de alho amassados",
-              "1 tomate picado",
-              "1 pimentão verde picado",
-              "1 sachê de tempero para carne",
-              "1 xícara (chá) de água",
-              "Óleo para refogar",
-              "Sal e pimenta-do-reino a gosto",
-              "Cheiro-verde picado para finalizar"
-            ],
-            "preparo": [
-              "Tempere a carne com sal, pimenta-do-reino e o tempero para carne.",
-              "Na panela de pressão, aqueça o óleo e doure a carne de todos os lados. Retire e reserve.",
-              "Na mesma panela, refogue a cebola, o alho, o tomate e o pimentão.",
-              "Retorne a carne à panela, adicione a mandioca e a água.",
-              "Tampe a panela de pressão e cozinhe por 30 minutos após pegar pressão.",
-              "Desligue o fogo, espere a pressão sair naturalmente. Verifique o cozimento da carne e da mandioca. Se necessário, cozinhe mais um pouco sem pressão. Finalize com cheiro-verde e sirva."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/15447-carne-de-panela-com-mandioca-na-pressao.html",
-              "checked_at": "2026-11-23T03:02:30+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/18303016/pexels-photo-18303016.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Close-up de carne de sol brasileira com molho cremoso servido com batatas fritas de mandioca crocantes. Uma delícia culinária de Maceió.",
-              "bank_id": "18303016",
-              "credit": "Matheus Alves",
-              "query": "Carne de Panela com Mandioca na Pressão"
-            },
-            "id": "carne-de-panela-com-mandioca-na-pressao-4e2241b1"
-          },
-          {
-            "nome": "Frango Assado com Batatas e Cenouras",
-            "curso": "principal",
-            "tempo": "45 minutos",
-            "porque": "Prato principal com frango e vegetais, assado no forno para um preparo prático e com potencial para sobras.",
-            "tags": [
-              "frango",
+              "peixe",
               "forno",
-              "rende_sobra",
               "saudavel"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "4 sobrecoxas de frango (com ou sem pele)",
-              "3 batatas médias em cubos grandes",
-              "2 cenouras médias em rodelas grossas",
-              "1 cebola grande em gomos",
-              "2 dentes de alho amassados",
-              "Suco de 1 limão",
-              "2 colheres (sopa) de azeite",
-              "1 colher (chá) de páprica doce",
-              "Alecrim fresco a gosto",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere as sobrecoxas de frango com suco de limão, alho, páprica, sal e pimenta-do-reino. Deixe marinar por 15 minutos.",
-              "Pré-aqueça o forno a 200°C.",
-              "Em uma assadeira grande, misture as batatas, cenouras e cebola com azeite, sal, pimenta-do-reino e alecrim.",
-              "Disponha as sobrecoxas de frango sobre os vegetais na assadeira.",
-              "Leve ao forno por cerca de 40-45 minutos, virando o frango na metade do tempo, até dourar e cozinhar por completo. Sirva."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Frango-assado-com-batatas-e-cenouras",
-              "checked_at": "2026-11-23T03:02:31+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/16845749/pexels-photo-16845749.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso frango assado com molho, vegetais e batatas servido em um prato. Perfeito para uma refeição gourmet.",
-              "bank_id": "16845749",
-              "credit": "Huzaifa Bukhari",
-              "query": "Frango Assado com Batatas e Cenouras"
-            },
-            "id": "frango-assado-com-batatas-e-cenouras-18315e0a"
-          },
-          {
-            "nome": "Cogumelos Salteados com Alho e Azeite",
-            "curso": "entrada",
-            "tempo": "15 minutos",
-            "porque": "Entrada rápida e saborosa, com cogumelos frescos salteados, ideal para um toque sofisticado e leve.",
-            "tags": [
-              "vegetariano",
-              "rapido",
-              "refogado",
-              "leve"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "200 g de cogumelos frescos (shitake, paris ou portobello)",
-              "2 dentes de alho picados",
-              "2 colheres (sopa) de azeite",
-              "Salsinha picada a gosto",
+              "2 filés de tilápia",
+              "¼ de xícara de castanha de caju triturada",
+              "1 colher (sopa) de azeite",
+              "Suco de ½ limão",
               "Sal e pimenta-do-reino a gosto"
             ],
             "preparo": [
-              "Limpe os cogumelos com um pano úmido e fatie-os (se necessário).",
-              "Em uma frigideira, aqueça o azeite em fogo médio-alto.",
-              "Adicione o alho picado e refogue por 1 minuto, sem deixar dourar.",
-              "Acrescente os cogumelos fatiados e salteie por cerca de 5 a 7 minutos, até ficarem macios e levemente dourados.",
-              "Tempere com sal, pimenta-do-reino e finalize com salsinha picada. Sirva quente."
+              "Tempere os filés de tilápia com o suco de limão, sal e pimenta-do-reino.",
+              "Disponha os filés em uma assadeira untada com azeite.",
+              "Cubra a superfície de cada filé com a castanha de caju triturada, pressionando levemente.",
+              "Leve ao forno preaquecido a 200ºC por cerca de 15 a 20 minutos até o peixe estar cozido e a crosta dourada."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Cogumelos-salteados-com-alho-e-azeite",
-              "checked_at": "2026-11-23T03:02:32+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/188166-tilapia-assada-com-crosta-de-castanha.html",
+              "checked_at": "2026-12-07T03:45:06+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/5718116/pexels-photo-5718116.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Close-up de cogumelos salteados decorados com ervas em um prato branco.",
-              "bank_id": "5718116",
-              "credit": "kaboompics",
-              "query": "Cogumelos Salteados com Alho e Azeite"
+              "url": "https://images.pexels.com/photos/16020702/pexels-photo-16020702.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Delicioso carne com crosta de ervas servido com batatas pequenas assadas em um prato de ardósia.",
+              "bank_id": "16020702",
+              "credit": "Khải Huyền Trương",
+              "query": "Tilápia Assada com Crosta de Castanha"
             },
-            "id": "cogumelos-salteados-com-alho-e-azeite-7536b420"
+            "id": "tilapia-assada-com-crosta-de-castanha-30ee6295"
+          },
+          {
+            "nome": "Frango Xadrez Rápido",
+            "curso": "principal",
+            "tempo": "30 minutos",
+            "porque": "Prato oriental prático que une frango, legumes crocantes e molho agridoce na medida certa.",
+            "tags": [
+              "frango",
+              "oriental",
+              "pratico"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "300g de peito de frango em cubos",
+              "½ pimentão verde e ½ vermelho em cubos",
+              "1 cebola pequena em cubos",
+              "2 colheres (sopa) de molho inglês ou shoyu",
+              "Azeite e amendoim torrado a gosto"
+            ],
+            "preparo": [
+              "Doure os cubos de frango em uma frigideira grande com azeite e reserve.",
+              "Na mesma frigideira, refogue a cebola e os pimentões até ficarem macio-crocantes.",
+              "Retorne o frango à frigideira e adicione o molho shoyu.",
+              "Mexa bem por 2 minutos para apurar os sabores.",
+              "Finalize polvilhando amendoim torrado por cima antes de servir."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.tudogostoso.com.br/receita/1149-frango-xadrez.html",
+              "checked_at": "2026-12-07T03:45:07+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/6941026/pexels-photo-6941026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Um prato de dar água na boca com asas de frango crocantes acompanhadas de pimentas vermelhas frescas.",
+              "bank_id": "6941026",
+              "credit": "Alena Shekhovtcova",
+              "query": "Frango Xadrez Rápido"
+            },
+            "id": "frango-xadrez-rapido-516da089"
+          },
+          {
+            "nome": "Salada Verde com Cenoura Ralada",
+            "curso": "entrada",
+            "tempo": "10 minutos",
+            "porque": "Entrada leve e colorida que complementa a refeição com fibras adicionais.",
+            "tags": [
+              "entrada",
+              "salada",
+              "vegetariano"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "Folhas de rúcula higienizadas",
+              "1 cenoura pequena ralada",
+              "Azeite, limão e sal a gosto"
+            ],
+            "preparo": [
+              "Disponha a rúcula em uma travessa.",
+              "Distribua a cenoura ralada por cima das folhas.",
+              "Tempere com azeite, suco de limão e sal logo antes de levar à mesa."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.panelinha.com.br/receita/bife-grelhado-com-vinagrete",
+              "checked_at": "2026-12-07T03:45:07+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/37081055/pexels-photo-37081055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Salada colorida de legumes mistos com cenouras, feijões e folhas verdes em um prato branco.",
+              "bank_id": "37081055",
+              "credit": "Teguh S",
+              "query": "Salada Verde com Cenoura Ralada"
+            },
+            "id": "salada-verde-com-cenoura-ralada-a4921c7f"
+          },
+          {
+            "nome": "Mousse de Maracujá",
+            "curso": "sobremesa",
+            "tempo": "15 minutos",
+            "porque": "Sobremesa cremosa e clássica com o contraste perfeito entre o doce e o azedinho.",
+            "tags": [
+              "sobremesa",
+              "doce",
+              "gelado"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "1 lata de leite condensado",
+              "1 lata de creme de leite",
+              "1 medida da lata de suco de maracujá concentrado"
+            ],
+            "preparo": [
+              "No liquidificador, bata o leite condensado, o creme de leite e o suco de maracujá até engrossar.",
+              "Despeje a mistura em recipientes individuais ou em uma travessa.",
+              "Leve à geladeira por pelo menos 2 horas até firmar completamente antes de servir."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.tudogostoso.com.br/receita/1126-mousse-de-maracuja.html",
+              "checked_at": "2026-12-07T03:45:08+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/15792481/pexels-photo-15792481.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Close-up de uma mão despejando molho de maracujá sobre panna cotta em uma mesa rústica.",
+              "bank_id": "15792481",
+              "credit": "Eric Melo",
+              "query": "Mousse de Maracujá"
+            },
+            "id": "mousse-de-maracuja-faf326c4"
+          }
+        ]
+      },
+      {
+        "dia": "Sábado",
+        "pratos": [
+          {
+            "nome": "Strogonoff de Carne Simples",
+            "curso": "principal",
+            "tempo": "30 minutos",
+            "porque": "Prato queridinho dos casais jovens, rápido de fazer e com excelente aproveitamento.",
+            "tags": [
+              "carne_vermelha",
+              "pratico",
+              "molho_cremoso"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "400g de alcatra em tiras finas",
+              "1 cebola picada",
+              "2 colheres (sopa) de extrato de tomate",
+              "1 caixinha de creme de leite",
+              "1 colher (sopa) de manteiga e sal a gosto"
+            ],
+            "preparo": [
+              "Em uma panela, derreta a manteiga e doure a cebola picada.",
+              "Adicione as tiras de carne e refogue até que percam a cor vermelha e soltem suco.",
+              "Acrescente o extrato de tomate e um pouco de água, cozinhando por 5 minutos.",
+              "Desligue o fogo, incorpore o creme de leite sem deixar ferver e acerte o sal.",
+              "Sirva acompanhado de arroz branco e batata palha."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.tudogostoso.com.br/receita/1962-strogonoff-de-carne.html",
+              "checked_at": "2026-12-07T03:45:09+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/34837746/pexels-photo-34837746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Pedaços de carne cozida robusta em uma panela, perfeitos para refeições caseiras.",
+              "bank_id": "34837746",
+              "credit": "Caleb Oquendo",
+              "query": "Strogonoff de Carne Simples"
+            },
+            "id": "strogonoff-de-carne-simples-9afab7fc"
+          },
+          {
+            "nome": "Frango Cremoso com Milho",
+            "curso": "principal",
+            "tempo": "30 minutos",
+            "porque": "Opção reconfortante e cremosa de frango para variar o cardápio do fim de semana.",
+            "tags": [
+              "frango",
+              "cremoso",
+              "facil"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "300g de peito de frango em cubos",
+              "1 lata de milho verde escorrido",
+              "1 caixinha de creme de leite",
+              "1 dente de alho picado",
+              "Azeite e sal a gosto"
+            ],
+            "preparo": [
+              "Refogue o alho no azeite e adicione os cubos de frango, dourando de todos os lados.",
+              "Acrescente o milho verde escorrido e misture bem.",
+              "Adicione o creme de leite, abaixe o fogo e cozinhe por 5 minutos até engrossar levemente.",
+              "Ajuste o sal e finalize com cheiro-verde picado."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.receitasnestle.com.br/receitas/frango-cremoso-com-milho",
+              "checked_at": "2026-12-07T03:45:10+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/5175602/pexels-photo-5175602.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Delicioso schnitzel de frango com molho cremoso, coberto com queijo, servido com purê de batatas e vegetais frescos.",
+              "bank_id": "5175602",
+              "credit": "Shameel mukkath",
+              "query": "Frango Cremoso com Milho"
+            },
+            "id": "frango-cremoso-com-milho-3f06368b"
+          },
+          {
+            "nome": "Dadinho de Tapioca com Queijo Coalho",
+            "curso": "entrada",
+            "tempo": "40 minutos",
+            "porque": "Entrada de boteco sofisticada e irresistível, assada no forno para evitar fritura.",
+            "tags": [
+              "entrada",
+              "forno",
+              "petisco"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "150g de tapioca granulada",
+              "150g de queijo coalho ralado",
+              "250ml de leite",
+              "Sal e pimenta branca a gosto"
+            ],
+            "preparo": [
+              "Em uma tigela, misture a tapioca granulada e o queijo coalho ralado.",
+              "Aqueça o leite com uma pitada de sal e despeje sobre a mistura seca, mexendo sem parar para não empelotar.",
+              "Despeje em uma assadeira forrada com plástico e deixe esfriar até firmar na geladeira.",
+              "Corte em cubos pequenos e asse em forno preaquecido a 200ºC por 20 minutos até dourar."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.panelinha.com.br/receita/dadinho-de-tapioca",
+              "checked_at": "2026-12-07T03:45:10+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/39982822/pexels-photo-39982822.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Deliciosos cubos de tapioca crocantes acompanhados de molho picante, servidos em uma mesa de madeira.",
+              "bank_id": "39982822",
+              "credit": "Tiago Silveira",
+              "query": "Dadinho de Tapioca com Queijo Coalho"
+            },
+            "id": "dadinho-de-tapioca-com-queijo-coalho-c2205193"
           },
           {
             "nome": "Pudim de Chia com Frutas",
             "curso": "sobremesa",
-            "tempo": "10 minutos (preparo) + 4 horas (geladeir",
-            "porque": "Sobremesa saudável e nutritiva, com preparo rápido e ideal para ser feita com antecedência.",
+            "tempo": "10 minutos",
+            "porque": "Sobremesa leve, nutritiva e ideal para equilibrar o fim de semana.",
             "tags": [
-              "doce",
+              "sobremesa",
               "saudavel",
-              "fruta",
-              "rapido"
+              "leve"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "2 colheres (sopa) de sementes de chia",
-              "1 xícara (chá) de leite (vegetal ou de vaca)",
-              "1 colher (sopa) de mel ou adoçante a gosto",
-              "Frutas frescas picadas para servir (ex: morango, manga, kiwi)"
+              "3 colheres (sopa) de sementes de chia",
+              "1 copo de leite de coco ou leite comum",
+              "1 colher (sopa) de mel",
+              "Frutas picadas para cobrir"
             ],
             "preparo": [
-              "Em um pote com tampa, misture as sementes de chia, o leite e o mel (ou adoçante).",
-              "Mexa bem para que as sementes não grudem no fundo.",
-              "Leve à geladeira por pelo menos 4 horas, ou de preferência de um dia para o outro, para que a chia hidrate e forme um pudim.",
-              "Na hora de servir, misture novamente e adicione as frutas frescas picadas por cima."
+              "Em um potinho, misture a chia, o leite e o mel.",
+              "Mexa bem e deixe descansar por 10 minutos, depois mexa novamente para evitar grumos.",
+              "Leve à geladeira por pelo menos 2 horas até adquirir consistência de pudim.",
+              "Cubra com frutas picadas antes de servir."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.guiadacozinha.com.br/receitas/pudim-de-chia-com-frutas/",
-              "checked_at": "2026-11-23T03:02:33+00:00"
+              "suggested_url": "https://www.receitasnestle.com.br/receitas/pudim-de-chia",
+              "checked_at": "2026-12-07T03:45:12+00:00"
             },
             "imagem": {
               "kind": "bank",
@@ -1295,178 +1160,164 @@
         "dia": "Domingo",
         "pratos": [
           {
-            "nome": "Bisteca de Porco Assada com Batatas",
+            "nome": "Carne de Panela com Mandioca na Pressão",
             "curso": "principal",
             "tempo": "45 minutos",
-            "porque": "Prato principal com carne de porco e acompanhamento em uma só assadeira, prático e com potencial para sobras.",
+            "porque": "Prato de domingo tradicional, suculento e reconfortante, com carne macia e mandioca desmanchando.",
             "tags": [
-              "carne_de_porco",
-              "forno",
-              "rende_sobra",
-              "completo"
+              "carne_vermelha",
+              "panela_de_pressao",
+              "tradicional"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "4 bistecas de porco",
-              "4 batatas médias em rodelas grossas",
-              "1 cebola grande em rodelas",
-              "2 dentes de alho amassados",
-              "Suco de 1 limão",
-              "2 colheres (sopa) de azeite",
-              "1 colher (chá) de páprica doce",
-              "Alecrim fresco a gosto",
-              "Sal e pimenta-do-reino a gosto"
+              "500g de acém em cubos grandes",
+              "300g de mandioca em pedaços",
+              "1 cebola picada",
+              "2 dentes de alho picados",
+              "Água, azeite e sal a gosto"
             ],
             "preparo": [
-              "Tempere as bistecas de porco com suco de limão, alho, páprica, sal e pimenta-do-reino. Deixe marinar por 15 minutos.",
-              "Pré-aqueça o forno a 200°C.",
-              "Em uma assadeira grande, misture as batatas e a cebola com azeite, sal, pimenta-do-reino e alecrim.",
-              "Disponha as bistecas de porco sobre os vegetais na assadeira.",
-              "Leve ao forno por cerca de 40-45 minutos, virando as bistecas na metade do tempo, até dourar e cozinhar por completo. Sirva."
+              "Em uma panela de pressão, doure a cebola e o alho no azeite.",
+              "Adicione os cubos de carne e sele bem de todos os lados.",
+              "Acrescente a mandioca, cubra com água e tempere com sal.",
+              "Tampe a panela e cozinhe por 25 minutos após pegar pressão.",
+              "Espere a pressão sair, abra e sirva bem quente."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/11492-bisteca-de-porco-assada-com-batatas.html",
-              "checked_at": "2026-11-23T03:02:35+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/carne-de-panela-com-mandioca",
+              "checked_at": "2026-12-07T03:45:12+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/16020706/pexels-photo-16020706.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Deliciosas costelas de porco assadas com batatas fritas em um prato branco.",
-              "bank_id": "16020706",
-              "credit": "Khải Huyền Trương",
-              "query": "Bisteca de Porco Assada com Batatas"
+              "url": "https://images.pexels.com/photos/18303016/pexels-photo-18303016.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Close-up de carne de sol brasileira com molho cremoso servido com batatas fritas de mandioca crocantes. Uma delícia culinária de Maceió.",
+              "bank_id": "18303016",
+              "credit": "Matheus Alves",
+              "query": "Carne de Panela com Mandioca na Pressão"
             },
-            "id": "bisteca-de-porco-assada-com-batatas-92e8cac9"
+            "id": "carne-de-panela-com-mandioca-na-pressao-4e2241b1"
           },
           {
             "nome": "Frango Assado com Batatas e Cenouras",
             "curso": "principal",
             "tempo": "45 minutos",
-            "porque": "Prato principal com frango e vegetais, assado no forno para um preparo prático e com potencial para sobras.",
+            "porque": "Refeição completa de forno, prática e perfeita para o almoço relaxado de domingo.",
             "tags": [
               "frango",
               "forno",
-              "rende_sobra",
-              "saudavel"
+              "completo"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "4 sobrecoxas de frango (com ou sem pele)",
-              "3 batatas médias em cubos grandes",
-              "2 cenouras médias em rodelas grossas",
-              "1 cebola grande em gomos",
-              "2 dentes de alho amassados",
-              "Suco de 1 limão",
-              "2 colheres (sopa) de azeite",
-              "1 colher (chá) de páprica doce",
-              "Alecrim fresco a gosto",
-              "Sal e pimenta-do-reino a gosto"
+              "500g de sobrecoxas de frango",
+              "2 batatas em cubos",
+              "1 cenoura em rodelas",
+              "1 cebola em pétalas",
+              "Azeite, sal e orégano a gosto"
             ],
             "preparo": [
-              "Tempere as sobrecoxas de frango com suco de limão, alho, páprica, sal e pimenta-do-reino. Deixe marinar por 15 minutos.",
-              "Pré-aqueça o forno a 200°C.",
-              "Em uma assadeira grande, misture as batatas, cenouras e cebola com azeite, sal, pimenta-do-reino e alecrim.",
-              "Disponha as sobrecoxas de frango sobre os vegetais na assadeira.",
-              "Leve ao forno por cerca de 40-45 minutos, virando o frango na metade do tempo, até dourar e cozinhar por completo. Sirva."
+              "Tempere o frango com sal, orégano e azeite.",
+              "Em uma assadeira, distribua o frango junto com as batatas, as cenouras e a cebola.",
+              "Regue tudo com mais um fio de azeite e cubra com papel-alumínio.",
+              "Asse a 200ºC por 30 minutos.",
+              "Remova o papel-alumínio e deixe no forno por mais 15 minutos para dourar os legumes e a carne."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Frango-assado-com-batatas-e-cenouras",
-              "checked_at": "2026-11-23T03:02:35+00:00"
+              "suggested_url": "https://www.receitasnestle.com.br/receitas/frango-assado-com-batatas-e-cenouras",
+              "checked_at": "2026-12-07T03:45:13+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/1309595/pexels-photo-1309595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso jantar de frango com brócolis, cenouras e batatas fritas em um prato.",
-              "bank_id": "1309595",
-              "credit": "Lukas Blazek",
+              "url": "https://images.pexels.com/photos/16845749/pexels-photo-16845749.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Delicioso frango assado com molho, vegetais e batatas servido em um prato. Perfeito para uma refeição gourmet.",
+              "bank_id": "16845749",
+              "credit": "Huzaifa Bukhari",
               "query": "Frango Assado com Batatas e Cenouras"
             },
             "id": "frango-assado-com-batatas-e-cenouras-18315e0a"
           },
           {
-            "nome": "Ovos Cozidos Recheados",
+            "nome": "Patê de Atum Cremoso",
             "curso": "entrada",
-            "tempo": "20 minutos",
-            "porque": "Entrada simples e rica em proteína, fácil de preparar e ideal para um lanche ou aperitivo.",
+            "tempo": "10 minutos",
+            "porque": "Entrada rápida e versátil para acompanhar torradas ou pão fresco.",
             "tags": [
-              "ovos",
-              "vegetariano",
+              "entrada",
               "rapido",
-              "proteina"
+              "facil"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "6 ovos grandes",
-              "3 colheres (sopa) de maionese",
-              "1 colher (chá) de mostarda",
-              "Sal e pimenta-do-reino a gosto",
-              "Salsinha picada para decorar (opcional)"
+              "1 lata de atum escorrido",
+              "2 colheres (sopa) de maionese",
+              "1 colher (sopa) de salsinha picada",
+              "Gotas de limão e sal a gosto"
             ],
             "preparo": [
-              "Cozinhe os ovos em água fervente por cerca de 10 minutos. Resfrie em água gelada, descasque e corte ao meio no sentido do comprimento.",
-              "Retire as gemas e coloque em uma tigela. Amasse as gemas com um garfo.",
-              "Adicione a maionese, a mostarda, sal e pimenta-do-reino às gemas amassadas. Misture bem até obter um creme homogêneo.",
-              "Recheie as claras cozidas com o creme de gemas, utilizando uma colher ou saco de confeitar.",
-              "Decore com salsinha picada, se desejar, e sirva gelado."
+              "Em uma tigela pequena, desfie o atum com um garfo.",
+              "Adicione a maionese, a salsinha picada e algumas gotas de limão.",
+              "Misture bem até obter uma pasta homogênea.",
+              "Sirva acompanhado de torradas ou biscoitos salgados."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/11490-ovos-cozidos-recheados.html",
-              "checked_at": "2026-11-23T03:02:37+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/11438-pate-de-atum-simples.html",
+              "checked_at": "2026-12-07T03:45:14+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/2402506/pexels-photo-2402506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso café da manhã com ovos cozidos e pão tostado, perfeito para começar o dia.",
-              "bank_id": "2402506",
-              "credit": "Krisztina Papp",
-              "query": "Ovos Cozidos Recheados"
+              "url": "https://images.pexels.com/photos/4869427/pexels-photo-4869427.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Um filet de atum gourmet servido sobre purê de batatas com guarnição colorida em um prato branco.",
+              "bank_id": "4869427",
+              "credit": "ROMAN ODINTSOV",
+              "query": "Patê de Atum Cremoso"
             },
-            "id": "ovos-cozidos-recheados-a67d2627"
+            "id": "pate-de-atum-cremoso-68d23014"
           },
           {
-            "nome": "Compota de Frutas Vermelhas Rápida",
+            "nome": "Cocada de Forno com Laranja",
             "curso": "sobremesa",
-            "tempo": "20 minutos",
-            "porque": "Sobremesa versátil e rápida, ideal para acompanhar iogurte, sorvete ou panquecas, com o sabor vibrante das frutas vermelhas.",
+            "tempo": "35 minutos",
+            "porque": "Sobremesa caseira de forno com toque especial de laranja, perfeita para fechar a semana.",
             "tags": [
-              "doce",
-              "fruta",
-              "rapido",
-              "versatil"
+              "sobremesa",
+              "forno",
+              "doce"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "300 g de frutas vermelhas frescas ou congeladas (morango, amora, framboesa)",
-              "½ xícara (chá) de açúcar",
-              "Suco de ½ limão"
+              "2 xícaras de côco ralado fresco ou em flocos",
+              "1 lata de leite condensado",
+              "2 ovos",
+              "Raspas da casca de 1 laranja"
             ],
             "preparo": [
-              "Em uma panela pequena, coloque as frutas vermelhas, o açúcar e o suco de limão.",
-              "Leve ao fogo baixo, mexendo ocasionalmente, por cerca de 15-20 minutos, ou até as frutas ficarem macias e o molho encorpado.",
-              "Se as frutas forem congeladas, não é necessário descongelar antes. Apenas aumente um pouco o tempo de cozimento.",
-              "Retire do fogo e deixe esfriar. Sirva a compota morna ou fria."
+              "Preaqueça o forno a 180ºC.",
+              "Em uma tigela, misture o coco ralado, o leite condensado, os ovos e as raspas de laranja.",
+              "Despeje a mistura em uma travessa pequena untada.",
+              "Leve ao forno por cerca de 25 a 30 minutos até que a superfície esteja dourada e firme."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/Compota-de-frutas-vermelhas-rapida",
-              "checked_at": "2026-11-23T03:02:38+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/cocada-de-forno",
+              "checked_at": "2026-12-07T03:45:14+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/28245164/pexels-photo-28245164.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Close-up de uma geleia de frutas vermelhas fresca fervendo em uma panela com vapor subindo, enfatizando a culinária caseira.",
-              "bank_id": "28245164",
-              "credit": "Amar  Preciado",
-              "query": "Compota de Frutas Vermelhas Rápida"
+              "url": "https://images.pexels.com/photos/39070760/pexels-photo-39070760.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Close-up de uma torta de frango caseira aberta em um prato laranja, sob luz quente.",
+              "bank_id": "39070760",
+              "credit": "Mayara Caroline  Mombelli",
+              "query": "Cocada de Forno com Laranja"
             },
-            "id": "compota-de-frutas-vermelhas-rapida-ef175589"
+            "id": "cocada-de-forno-com-laranja-f54ed313"
           }
         ]
       }

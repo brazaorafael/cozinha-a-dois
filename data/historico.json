@@ -6662,5 +6662,126 @@
     ],
     "data": "05/12/2026",
     "fonte_status": "unverified"
+  },
+  {
+    "id": "frango-assado-com-batatas-simples-06a060c6",
+    "titulo": "Frango Assado com Batatas Simples",
+    "tags": [
+      "frango",
+      "forno",
+      "facil"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "salada-de-folhas-verdes-com-tomate-3ef4178f",
+    "titulo": "Salada de Folhas Verdes com Tomate",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "salada"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "mousse-de-limao-pratico-efeb81a2",
+    "titulo": "Mousse de Limão Prático",
+    "tags": [
+      "sobremesa",
+      "doce",
+      "rapido"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "carne-com-vagem-e-agriao-na-cachaca-95e266dc",
+    "titulo": "Carne com Vagem e Agrião na Cachaça",
+    "tags": [
+      "carne_vermelha",
+      "panela_unica",
+      "vegetais"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "salada-de-frutas-com-calda-de-hortela-23380469",
+    "titulo": "Salada de Frutas com Calda de Hortelã",
+    "tags": [
+      "sobremesa",
+      "frutas",
+      "leve"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "sobrecoxa-assada-perfeita-f8b46adb",
+    "titulo": "Sobrecoxa Assada Perfeita",
+    "tags": [
+      "frango",
+      "airfryer",
+      "pratico"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "bife-role-bracciola-c73e16bc",
+    "titulo": "Bife Rolê (Bracciola)",
+    "tags": [
+      "carne_vermelha",
+      "tradicional",
+      "molho"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "mousse-de-abacate-49bbf593",
+    "titulo": "Mousse de Abacate",
+    "tags": [
+      "sobremesa",
+      "doce",
+      "facil"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "salada-verde-com-cenoura-ralada-a4921c7f",
+    "titulo": "Salada Verde com Cenoura Ralada",
+    "tags": [
+      "entrada",
+      "salada",
+      "vegetariano"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "pate-de-atum-cremoso-68d23014",
+    "titulo": "Patê de Atum Cremoso",
+    "tags": [
+      "entrada",
+      "rapido",
+      "facil"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "cocada-de-forno-com-laranja-f54ed313",
+    "titulo": "Cocada de Forno com Laranja",
+    "tags": [
+      "sobremesa",
+      "forno",
+      "doce"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
   }
 ]
