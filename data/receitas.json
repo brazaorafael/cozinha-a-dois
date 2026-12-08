@@ -1,178 +1,173 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-07T00:44:30-03:00",
+  "gerado_em": "2026-12-07T21:20:45-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "06/12/2026",
-    "dia_semana": "domingo",
+    "data": "07/12/2026",
+    "dia_semana": "segunda",
     "pratos": [
       {
-        "nome": "Picadinho de filé mignon",
-        "curso": "principal",
-        "tempo": "35 minutos",
-        "porque": "Prato principal à base de carne vermelha preferida, saboroso, reconfortante e que rende perfeitamente a sobra para o almoço individual.",
-        "tags": [
-          "principal",
-          "carne_vermelha",
-          "pratico"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de filé mignon em cubos",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "2 colheres de sopa de extrato de tomate",
-          "1 colher de sopa de molho inglês",
-          "1 colher de sopa de farinha de trigo",
-          "Azeite, sal e salsa picada a gosto"
-        ],
-        "preparo": [
-          "Tempere os cubos de carne com sal e pimenta.",
-          "Em uma panela com azeite, doure a carne em lotes e reserve.",
-          "Na mesma panela, refogue a cebola e o alho até murcharem.",
-          "Polvilhe a farinha de trigo, adicione o extrato de tomate, o molho inglês e devolva a carne.",
-          "Cozinhe por alguns minutos até o molho encorpar, finalize com salsa e sirva."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/picadinho-de-file-mignon",
-          "title": "Picadinho de filé mignon - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-06T19:04:02+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-4502-picadinho-receita.webp",
-          "alt": "Picadinho de filé mignon"
-        },
-        "id": "picadinho-de-file-mignon-c8e4be37"
-      },
-      {
-        "nome": "Frango xadrez",
+        "nome": "Carne moída com vagem",
         "curso": "principal",
         "tempo": "30 minutos",
-        "porque": "Segundo prato principal ágil, rico em vegetais coloridos e com excelente equilíbrio de proteínas para complementar o cardápio.",
+        "porque": "Prato prático, rico em proteína com carne vermelha e equilibrado com vegetais frescos, ideal para o jantar a dois com sobra excelente para o almoço individual.",
         "tags": [
-          "principal",
-          "frango",
-          "vegetais",
-          "rapido"
+          "carne_bovina",
+          "rapido",
+          "prato_unico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "400g de peito de frango em cubos",
-          "1 pimentão vermelho em cubos",
-          "1 pimentão amarelo em cubos",
-          "1 cebola em cubos",
-          "3 colheres de sopa de shoyu",
-          "2 colheres de sopa de amendoim torrado",
-          "1 colher de sopa de amido de milho",
-          "Azeite e água"
+          "500 g de patinho moído",
+          "300 g de vagem",
+          "1 cebola média picada",
+          "2 dentes de alho picados",
+          "2 colheres (sopa) de azeite",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere o frango com uma pitada de sal e reserve.",
-          "Em uma frigideira grande com azeite, doure os cubos de frango e retire-os.",
-          "No mesmo fundo, refogue a cebola e os pimentões até ficarem macios.",
-          "Dissolva o amido de milho em um pouco de água com o shoyu e junte aos vegetais.",
-          "Retorne o frango à panela, polvilhe o amendoim torrado e misture até engrossar."
+          "Lave, seque e corte as pontas das vagens, picando-as em pedaços médios.",
+          "Aqueça uma panela média com metade do azeite em fogo médio e doure a carne moída em montinhos, sem mexer muito para pegar cor.",
+          "Tempore a carne com sal e pimenta, acrescente a cebola e o alho, refogando até murchar.",
+          "Junte a vagem picada e um pouco de água, tampe e deixe cozinhar por alguns minutos até que o vegetal fique macio, porém firme.",
+          "Ajuste os temperos, misture bem e sirva quente."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/frango-xadrez",
-          "title": "Frango xadrez - Panelinha",
+          "url": "https://panelinha.com.br/receita/carne-moida-com-vagem",
+          "title": "Carne moída com vagem - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-06T19:04:03+00:00"
+          "checked_at": "2026-12-08T00:20:56+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-9566-blog-frango-xadrez-2.webp",
-          "alt": "Frango xadrez"
+          "url": "https://i.panelinha.com.br/i1/bk-9426-carne-moida-com-vagem.webp",
+          "alt": "Carne moída com vagem"
         },
-        "id": "frango-xadrez-10f44e3e"
+        "id": "carne-moida-com-vagem-d470933c"
       },
       {
-        "nome": "Salada caprese clássica",
-        "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Entrada leve, fresca e super rápida que abre o apetite combinando tomates maduros e muçarela de búfala.",
+        "nome": "Abobrinha recheada com carne moída",
+        "curso": "principal",
+        "tempo": "40 minutos",
+        "porque": "Combina perfeitamente carne vermelha magra e vegetais em porções calibradas para o casal, assadas de forma prática e sem fritura.",
         "tags": [
-          "entrada",
-          "vegetariano",
-          "facil",
-          "rapido"
+          "forno",
+          "carne_bovina",
+          "saudavel"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
-          "5 tomates maduros",
-          "3 muçarelas de búfala",
-          "3 ramos de manjericão fresco",
-          "Azeite a gosto",
-          "Sal e pimenta-do-reino moída na hora a gosto"
+          "2 abobrinhas italianas médias",
+          "300 g de patinho moído",
+          "1/2 cebola picada",
+          "1 dente de alho picado",
+          "Queijo parmesão ralado a gosto",
+          "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Lave e seque os tomates e as folhas de manjericão.",
-          "Corte os tomates e as muçarelas de búfala em fatias.",
-          "Disponha as fatias intercaladas em uma travessa.",
-          "Espalhe as folhas de manjericão por cima.",
-          "Tempere com azeite, sal e pimenta-do-reino a gosto antes de servir."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/salada-caprese-classica",
-          "title": "Salada caprese clássica - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-06T19:04:03+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-2040-receita-esta-caprese.webp",
-          "alt": "Salada caprese clássica"
-        },
-        "id": "salada-caprese-classica-3d7b2b58"
-      },
-      {
-        "nome": "Brigadeiro de colher da Rita Lobo",
-        "curso": "sobremesa",
-        "tempo": "15 minutos",
-        "porque": "Sobremesa clássica brasileira rápida, cremosa e na medida certa para encerrar o jantar a dois com muito aconchego.",
-        "tags": [
-          "sobremesa",
-          "doce",
-          "facil",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "1 lata de leite condensado (395 g)",
-          "1 ⅓ xícara de chá de leite",
-          "2 colheres de sopa de cacau em pó",
-          "1 colher de sopa de manteiga"
-        ],
-        "preparo": [
-          "Em uma panela média, coloque o leite condensado, o leite, o cacau em pó e a manteiga.",
-          "Misture bem com um batedor de arame até dissolver o cacau.",
-          "Leve ao fogo médio, mexendo sempre com uma espátula de silicone.",
-          "Cozinhe por cerca de 15 minutos após ferver, até obter uma consistência cremosa.",
-          "Transfira para tigelinhas individuais e sirva morno ou em temperatura ambiente."
+          "Preaqueça o forno em temperatura média (180 ºC).",
+          "Lave as abobrinhas, corte-as ao meio no sentido do comprimento e retire parte da polpa com uma colher para formar canoas.",
+          "Refogue a cebola e o alho em uma panela com azeite, junte a carne moída, tempere com sal e pimenta e deixe cozinhar até dourar.",
+          "Preencha as cavidades das abobrinhas com o refogado de carne moída.",
+          "Polvilhe queijo parmesão por cima e leve ao forno por cerca de 25 minutos até assar e gratinar."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/brigadeiro-de-colher-da-rita-lobo",
-          "checked_at": "2026-12-06T19:04:04+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/abobrinha-recheada-com-carne-moida",
+          "checked_at": "2026-12-08T00:20:57+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/10003880/pexels-photo-10003880.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Uma vibrante composição plana apresentando pratos e colheres de cerâmica coloridos com designs abstratos.",
-          "bank_id": "10003880",
-          "credit": "Karen Laårk Boshoff",
-          "query": "Brigadeiro de colher da Rita Lobo"
+          "url": "https://images.pexels.com/photos/36865407/pexels-photo-36865407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Abobrinha recheada com arroz, deliciosa e servida em uma frigideira sobre uma mesa de madeira.",
+          "bank_id": "36865407",
+          "credit": "Teodor Buhl",
+          "query": "Abobrinha recheada com carne moída"
         },
-        "id": "brigadeiro-de-colher-da-rita-lobo-c32e6513"
+        "id": "abobrinha-recheada-com-carne-moida-0a110a81"
+      },
+      {
+        "nome": "Salada de pepino ao murro",
+        "curso": "entrada",
+        "tempo": "15 minutos",
+        "porque": "Uma entrada refrescante, super rápida de fazer e que traz excelente textura e contraste leve para abrir o apetite do jantar.",
+        "tags": [
+          "rapido",
+          "vegetariano",
+          "salada"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "2 pepinos japoneses",
+          "3 talos de cebolinha fatiados",
+          "1 colher (sopa) de vinagre de arroz",
+          "2 colheres (sopa) de shoyu",
+          "1 colher (chá) de gergelim branco torrado"
+        ],
+        "preparo": [
+          "Lave bem os pepinos japoneses e descarte as pontas.",
+          "Dê leves batidas nos pepinos com a lateral de uma faca larga (o murro) para que rachem levemente.",
+          "Corte os pepinos em pedaços diagonais e transfira para uma tigela.",
+          "Tempore com o vinagre de arroz, o shoyu e misture bem.",
+          "Polvilhe o gergelim branco e a cebolinha fatiada antes de servir."
+        ],
+        "fonte": {
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://panelinha.com.br/receita/salada-pepino-ao-murro",
+          "checked_at": "2026-12-08T00:20:57+00:00"
+        },
+        "imagem": {
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/34298925/pexels-photo-34298925.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosa salada mista com rabanetes, pepinos e folhas verdes. Perfeita para uma alimentação saudável.",
+          "bank_id": "34298925",
+          "credit": "Jonathan Borba",
+          "query": "Salada de pepino ao murro"
+        },
+        "id": "salada-de-pepino-ao-murro-9af70f10"
+      },
+      {
+        "nome": "Musse prática de chocolate",
+        "curso": "sobremesa",
+        "tempo": "25 minutos",
+        "porque": "Sobremesa clássica de chocolate, refinada e infalível para fechar o jantar a dois com toque especial, podendo ser antecipada na geladeira.",
+        "tags": [
+          "doce",
+          "sobremesa",
+          "chocolate"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "200 g de chocolate meio amargo",
+          "4 ovos em temperatura ambiente",
+          "1/4 de xícara (chá) de açúcar",
+          "1 colher (sopa) de cachaça"
+        ],
+        "preparo": [
+          "Pique e derreta o chocolate em banho-maria ou no micro-ondas de 1 em 1 minuto, mexendo até amornar.",
+          "Separe as claras das gemas dos ovos; junte a cachaça às gemas e misture ao chocolate já frio.",
+          "Bata as claras em neve na batedeira, adicionando o açúcar gradualmente até ficarem firmes.",
+          "Incorpore 1/3 das claras ao chocolate e, depois, adicione o restante delicadamente com movimentos de baixo para cima.",
+          "Distribua em tigelinhas individuais e leve à geladeira por pelo menos 3 horas antes de servir."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/musse-pratica-de-chocolate",
+          "title": "Musse prática de chocolate - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-08T00:20:58+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-3256-musse-pratica-de-chocolate.webp",
+          "alt": "Musse prática de chocolate"
+        },
+        "id": "musse-pratica-de-chocolate-15e3de8d"
       }
     ]
   },

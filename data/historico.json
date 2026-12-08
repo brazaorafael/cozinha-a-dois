@@ -6783,5 +6783,27 @@
     ],
     "data": "07/12/2026",
     "fonte_status": "unverified"
+  },
+  {
+    "id": "carne-moida-com-vagem-d470933c",
+    "titulo": "Carne moída com vagem",
+    "tags": [
+      "carne_bovina",
+      "rapido",
+      "prato_unico"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "salada-de-pepino-ao-murro-9af70f10",
+    "titulo": "Salada de pepino ao murro",
+    "tags": [
+      "rapido",
+      "vegetariano",
+      "salada"
+    ],
+    "data": "07/12/2026",
+    "fonte_status": "unverified"
   }
 ]
