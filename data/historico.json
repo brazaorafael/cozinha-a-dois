@@ -6805,5 +6805,49 @@
     ],
     "data": "07/12/2026",
     "fonte_status": "unverified"
+  },
+  {
+    "id": "ragu-de-frigideira-2193264b",
+    "titulo": "Ragu de frigideira",
+    "tags": [
+      "principal",
+      "carne_vermelha",
+      "pratico"
+    ],
+    "data": "08/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "ensopado-de-quiabo-428b3fb9",
+    "titulo": "Ensopado de quiabo",
+    "tags": [
+      "principal",
+      "vegetariano",
+      "equilibrado"
+    ],
+    "data": "08/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "salada-morna-de-tomate-com-balsamico-e-manjerica-22dc1a46",
+    "titulo": "Salada morna de tomate com balsâmico e manjericão",
+    "tags": [
+      "entrada",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "08/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "bolo-de-banana-simples-edb0e055",
+    "titulo": "Bolo de banana simples",
+    "tags": [
+      "sobremesa",
+      "doce",
+      "facil"
+    ],
+    "data": "08/12/2026",
+    "fonte_status": "verified"
   }
 ]

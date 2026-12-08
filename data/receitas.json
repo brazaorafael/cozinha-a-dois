@@ -1,173 +1,171 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-07T21:20:45-03:00",
+  "gerado_em": "2026-12-08T19:13:22-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "07/12/2026",
-    "dia_semana": "segunda",
+    "data": "08/12/2026",
+    "dia_semana": "terça",
     "pratos": [
       {
-        "nome": "Carne moída com vagem",
+        "nome": "Ragu de frigideira",
         "curso": "principal",
         "tempo": "30 minutos",
-        "porque": "Prato prático, rico em proteína com carne vermelha e equilibrado com vegetais frescos, ideal para o jantar a dois com sobra excelente para o almoço individual.",
+        "porque": "Prato principal à base de carne vermelha, altamente saboroso, prático e que rende porção extra para o almoço individual do dia seguinte.",
         "tags": [
-          "carne_bovina",
-          "rapido",
-          "prato_unico"
+          "principal",
+          "carne_vermelha",
+          "pratico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500 g de patinho moído",
-          "300 g de vagem",
-          "1 cebola média picada",
+          "400 g de carne moída (patinho)",
+          "1 lata de tomate pelado",
+          "1 cebola picada",
           "2 dentes de alho picados",
-          "2 colheres (sopa) de azeite",
-          "Sal e pimenta-do-reino a gosto"
+          "Folhas de manjericão fresco e azeite a gosto"
         ],
         "preparo": [
-          "Lave, seque e corte as pontas das vagens, picando-as em pedaços médios.",
-          "Aqueça uma panela média com metade do azeite em fogo médio e doure a carne moída em montinhos, sem mexer muito para pegar cor.",
-          "Tempore a carne com sal e pimenta, acrescente a cebola e o alho, refogando até murchar.",
-          "Junte a vagem picada e um pouco de água, tampe e deixe cozinhar por alguns minutos até que o vegetal fique macio, porém firme.",
-          "Ajuste os temperos, misture bem e sirva quente."
+          "Aqueça uma frigideira grande com azeite e doure a cebola e o alho.",
+          "Adicione a carne moída e refogue até perder o tom rosado, desencaixotando os torrões.",
+          "Incorpore o tomate pelado amassado com o garfo e misture bem.",
+          "Deixe cozinhar em fogo baixo por cerca de 15 minutos até o molho encorpar.",
+          "Finalize com folhas de manjericão fresco e sirva em seguida."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/carne-moida-com-vagem",
-          "title": "Carne moída com vagem - Panelinha",
+          "url": "https://panelinha.com.br/receita/ragu-de-frigideira",
+          "title": "Ragu de frigideira - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-08T00:20:56+00:00"
+          "checked_at": "2026-12-08T22:13:32+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-9426-carne-moida-com-vagem.webp",
-          "alt": "Carne moída com vagem"
+          "url": "https://i.panelinha.com.br/i1/bk-9307-ragu-de-frigideira-com-pimentao-assado-e-polenta.webp",
+          "alt": "Ragu de frigideira"
         },
-        "id": "carne-moida-com-vagem-d470933c"
+        "id": "ragu-de-frigideira-2193264b"
       },
       {
-        "nome": "Abobrinha recheada com carne moída",
+        "nome": "Ensopado de quiabo",
         "curso": "principal",
-        "tempo": "40 minutos",
-        "porque": "Combina perfeitamente carne vermelha magra e vegetais em porções calibradas para o casal, assadas de forma prática e sem fritura.",
+        "tempo": "25 minutos",
+        "porque": "Excelente opção para garantir o consumo de vegetais no jantar, fazendo uma dupla perfeita com a carne moída.",
         "tags": [
-          "forno",
-          "carne_bovina",
-          "saudavel"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "2 abobrinhas italianas médias",
-          "300 g de patinho moído",
-          "1/2 cebola picada",
-          "1 dente de alho picado",
-          "Queijo parmesão ralado a gosto",
-          "Azeite, sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Preaqueça o forno em temperatura média (180 ºC).",
-          "Lave as abobrinhas, corte-as ao meio no sentido do comprimento e retire parte da polpa com uma colher para formar canoas.",
-          "Refogue a cebola e o alho em uma panela com azeite, junte a carne moída, tempere com sal e pimenta e deixe cozinhar até dourar.",
-          "Preencha as cavidades das abobrinhas com o refogado de carne moída.",
-          "Polvilhe queijo parmesão por cima e leve ao forno por cerca de 25 minutos até assar e gratinar."
-        ],
-        "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/abobrinha-recheada-com-carne-moida",
-          "checked_at": "2026-12-08T00:20:57+00:00"
-        },
-        "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/36865407/pexels-photo-36865407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Abobrinha recheada com arroz, deliciosa e servida em uma frigideira sobre uma mesa de madeira.",
-          "bank_id": "36865407",
-          "credit": "Teodor Buhl",
-          "query": "Abobrinha recheada com carne moída"
-        },
-        "id": "abobrinha-recheada-com-carne-moida-0a110a81"
-      },
-      {
-        "nome": "Salada de pepino ao murro",
-        "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Uma entrada refrescante, super rápida de fazer e que traz excelente textura e contraste leve para abrir o apetite do jantar.",
-        "tags": [
-          "rapido",
+          "principal",
           "vegetariano",
-          "salada"
+          "equilibrado"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 pepinos japoneses",
-          "3 talos de cebolinha fatiados",
-          "1 colher (sopa) de vinagre de arroz",
-          "2 colheres (sopa) de shoyu",
-          "1 colher (chá) de gergelim branco torrado"
+          "300 g de quiabo lavado e seco",
+          "1 lata de tomate pelado",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "Azeite, sal e água"
         ],
         "preparo": [
-          "Lave bem os pepinos japoneses e descarte as pontas.",
-          "Dê leves batidas nos pepinos com a lateral de uma faca larga (o murro) para que rachem levemente.",
-          "Corte os pepinos em pedaços diagonais e transfira para uma tigela.",
-          "Tempore com o vinagre de arroz, o shoyu e misture bem.",
-          "Polvilhe o gergelim branco e a cebolinha fatiada antes de servir."
+          "Corte o quiabo em rodelas médias, descartando as pontas.",
+          "Em uma panela, refogue a cebola e o alho no azeite até murcharem.",
+          "Adicione o quiabo e refogue por alguns minutos para diminuir a baba.",
+          "Junte o tomate pelado e um pouco de água, temperando com sal.",
+          "Tampe a panela e deixe cozinhar em fogo médio por 10 minutos até o quiabo ficar macio."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/ensopado-de-quiabo",
+          "title": "Ensopado de quiabo - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-08T22:13:32+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-3831-ensopado-de-quiabo.webp",
+          "alt": "Ensopado de quiabo"
+        },
+        "id": "ensopado-de-quiabo-428b3fb9"
+      },
+      {
+        "nome": "Salada morna de tomate com balsâmico e manjericão",
+        "curso": "entrada",
+        "tempo": "15 minutos",
+        "porque": "Uma entrada leve, super rápida e aromática para abrir o apetite do casal usando ingredientes básicos.",
+        "tags": [
+          "entrada",
+          "vegetariano",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "2 ½ xícaras de tomate sweet grape (cerca de 500 g)",
+          "1 cebola-roxa",
+          "2 colheres (sopa) de vinagre balsâmico",
+          "2 ramos de manjericão",
+          "Azeite, sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Descasque e corte a cebola em meias-luas finas e os tomates ao meio.",
+          "Aqueça uma frigideira com azeite e refogue a cebola com uma pitada de sal por 2 minutos.",
+          "Acrescente os tomates e cozinhe por mais 3 minutos, mexendo com cuidado.",
+          "Desligue o fogo, regue com o vinagre balsâmico e ajuste o sal e a pimenta.",
+          "Misture as folhas de manjericão, regue com um fio de azeite e sirva morna."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/salada-pepino-ao-murro",
-          "checked_at": "2026-12-08T00:20:57+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/salada-morna-de-tomate-com-balsamicov-e-manjeric-o",
+          "checked_at": "2026-12-08T22:13:33+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/34298925/pexels-photo-34298925.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosa salada mista com rabanetes, pepinos e folhas verdes. Perfeita para uma alimentação saudável.",
-          "bank_id": "34298925",
-          "credit": "Jonathan Borba",
-          "query": "Salada de pepino ao murro"
+          "url": "https://images.pexels.com/photos/33573596/pexels-photo-33573596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosa salada caprese com burrata, tomates, manjericão e glacê balsâmico.",
+          "bank_id": "33573596",
+          "credit": "Nati",
+          "query": "Salada morna de tomate com balsâmico e manjericão"
         },
-        "id": "salada-de-pepino-ao-murro-9af70f10"
+        "id": "salada-morna-de-tomate-com-balsamico-e-manjerica-22dc1a46"
       },
       {
-        "nome": "Musse prática de chocolate",
+        "nome": "Bolo de banana simples",
         "curso": "sobremesa",
-        "tempo": "25 minutos",
-        "porque": "Sobremesa clássica de chocolate, refinada e infalível para fechar o jantar a dois com toque especial, podendo ser antecipada na geladeira.",
+        "tempo": "40 minutos",
+        "porque": "Aproveita bananas maduras de forma aconchegante, rendendo uma sobremesa caseira deliciosa para o casal saborear.",
         "tags": [
-          "doce",
           "sobremesa",
-          "chocolate"
+          "doce",
+          "facil"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "200 g de chocolate meio amargo",
-          "4 ovos em temperatura ambiente",
-          "1/4 de xícara (chá) de açúcar",
-          "1 colher (sopa) de cachaça"
+          "3 bananas maduras amassadas",
+          "1 xícara de açúcar",
+          "2 xícaras de farinha de trigo",
+          "1/2 xícara de óleo",
+          "2 ovos e 1 colher de sopa de fermento em pó"
         ],
         "preparo": [
-          "Pique e derreta o chocolate em banho-maria ou no micro-ondas de 1 em 1 minuto, mexendo até amornar.",
-          "Separe as claras das gemas dos ovos; junte a cachaça às gemas e misture ao chocolate já frio.",
-          "Bata as claras em neve na batedeira, adicionando o açúcar gradualmente até ficarem firmes.",
-          "Incorpore 1/3 das claras ao chocolate e, depois, adicione o restante delicadamente com movimentos de baixo para cima.",
-          "Distribua em tigelinhas individuais e leve à geladeira por pelo menos 3 horas antes de servir."
+          "Pré-aqueça o forno a 180°C e unte uma assadeira pequena com óleo e farinha.",
+          "Em uma tigela, bata os ovos com o açúcar e o óleo até homogenizar.",
+          "Acrescente as bananas amassadas e misture bem.",
+          "Incorpore a farinha de trigo aos poucos e finalize adicionando o fermento delicadamente.",
+          "Despeje na assadeira e leve ao forno por cerca de 30 minutos ou até dourar."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/musse-pratica-de-chocolate",
-          "title": "Musse prática de chocolate - Panelinha",
+          "url": "https://panelinha.com.br/receita/bolo-de-banana",
+          "title": "Bolo de banana - Panelinha",
           "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-08T00:20:58+00:00"
+          "confidence": 0.72,
+          "checked_at": "2026-12-08T22:13:34+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-3256-musse-pratica-de-chocolate.webp",
-          "alt": "Musse prática de chocolate"
+          "url": "https://i.panelinha.com.br/i1/bk-7368-bolo-de-banana-com-pedacos-de-chocolate.webp",
+          "alt": "Bolo de banana simples"
         },
-        "id": "musse-pratica-de-chocolate-15e3de8d"
+        "id": "bolo-de-banana-simples-edb0e055"
       }
     ]
   },
