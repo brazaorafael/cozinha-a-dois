@@ -1,171 +1,170 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-08T19:13:22-03:00",
+  "gerado_em": "2026-12-09T22:18:12-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "08/12/2026",
-    "dia_semana": "terça",
+    "data": "10/12/2026",
+    "dia_semana": "quinta",
     "pratos": [
       {
-        "nome": "Ragu de frigideira",
+        "nome": "Bife com Molho de Limão e Grão-de-Bico",
         "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Prato principal à base de carne vermelha, altamente saboroso, prático e que rende porção extra para o almoço individual do dia seguinte.",
+        "tempo": "35 minutos",
+        "porque": "Refeição equilibrada feita em uma única frigideira, combinando proteína e carboidrato de baixo índice glicêmico de forma muito prática.",
         "tags": [
-          "principal",
           "carne_vermelha",
-          "pratico"
+          "pratico",
+          "frigideira"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "400 g de carne moída (patinho)",
-          "1 lata de tomate pelado",
+          "2 bifes de contrafilé",
+          "1 lata de grão-de-bico escorrido",
           "1 cebola picada",
-          "2 dentes de alho picados",
-          "Folhas de manjericão fresco e azeite a gosto"
-        ],
-        "preparo": [
-          "Aqueça uma frigideira grande com azeite e doure a cebola e o alho.",
-          "Adicione a carne moída e refogue até perder o tom rosado, desencaixotando os torrões.",
-          "Incorpore o tomate pelado amassado com o garfo e misture bem.",
-          "Deixe cozinhar em fogo baixo por cerca de 15 minutos até o molho encorpar.",
-          "Finalize com folhas de manjericão fresco e sirva em seguida."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/ragu-de-frigideira",
-          "title": "Ragu de frigideira - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-08T22:13:32+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-9307-ragu-de-frigideira-com-pimentao-assado-e-polenta.webp",
-          "alt": "Ragu de frigideira"
-        },
-        "id": "ragu-de-frigideira-2193264b"
-      },
-      {
-        "nome": "Ensopado de quiabo",
-        "curso": "principal",
-        "tempo": "25 minutos",
-        "porque": "Excelente opção para garantir o consumo de vegetais no jantar, fazendo uma dupla perfeita com a carne moída.",
-        "tags": [
-          "principal",
-          "vegetariano",
-          "equilibrado"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "300 g de quiabo lavado e seco",
-          "1 lata de tomate pelado",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "Azeite, sal e água"
-        ],
-        "preparo": [
-          "Corte o quiabo em rodelas médias, descartando as pontas.",
-          "Em uma panela, refogue a cebola e o alho no azeite até murcharem.",
-          "Adicione o quiabo e refogue por alguns minutos para diminuir a baba.",
-          "Junte o tomate pelado e um pouco de água, temperando com sal.",
-          "Tampe a panela e deixe cozinhar em fogo médio por 10 minutos até o quiabo ficar macio."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/ensopado-de-quiabo",
-          "title": "Ensopado de quiabo - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-08T22:13:32+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-3831-ensopado-de-quiabo.webp",
-          "alt": "Ensopado de quiabo"
-        },
-        "id": "ensopado-de-quiabo-428b3fb9"
-      },
-      {
-        "nome": "Salada morna de tomate com balsâmico e manjericão",
-        "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Uma entrada leve, super rápida e aromática para abrir o apetite do casal usando ingredientes básicos.",
-        "tags": [
-          "entrada",
-          "vegetariano",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "2 ½ xícaras de tomate sweet grape (cerca de 500 g)",
-          "1 cebola-roxa",
-          "2 colheres (sopa) de vinagre balsâmico",
-          "2 ramos de manjericão",
+          "Sumo de 1 limão-siciliano",
+          "2 xícaras de miniagrião",
           "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Descasque e corte a cebola em meias-luas finas e os tomates ao meio.",
-          "Aqueça uma frigideira com azeite e refogue a cebola com uma pitada de sal por 2 minutos.",
-          "Acrescente os tomates e cozinhe por mais 3 minutos, mexendo com cuidado.",
-          "Desligue o fogo, regue com o vinagre balsâmico e ajuste o sal e a pimenta.",
-          "Misture as folhas de manjericão, regue com um fio de azeite e sirva morna."
+          "Tempere os bifes com sal e pimenta-do-reino.",
+          "Aqueça uma frigideira com azeite e grelhe a carne no ponto desejado; retire e reserve.",
+          "Na mesma frigideira, refogue a cebola até dourar levemente.",
+          "Adicione o grão-de-bico e o sumo de limão-siciliano, misturando bem para absorver os sabores.",
+          "Incorpore o miniagrião, desligue o fogo e sirva o acompanhamento junto com os bifes."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/bife-com-molho-de-limao-e-grao-de-bico",
+          "title": "Bife com molho de limão e grão-de-bico - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-10T01:18:21+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-7174-img-9932.webp",
+          "alt": "Bife com Molho de Limão e Grão-de-Bico"
+        },
+        "id": "bife-com-molho-de-limao-e-grao-de-bico-43f65ca8"
+      },
+      {
+        "nome": "Almôndegas com Molho de Tomate na Air Fryer",
+        "curso": "principal",
+        "tempo": "40 minutos",
+        "porque": "Zero fritura, utilizando a Air Fryer para assar as almôndegas e gerar um molho rústico prático, ideal para o casal e com excelente sobra.",
+        "tags": [
+          "carne_vermelha",
+          "airfryer",
+          "zero_fritura"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de patinho moído",
+          "3 tomates maduros picados",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "Queijo parmesão ralado a gosto",
+          "Azeite, sal e ervas a gosto"
+        ],
+        "preparo": [
+          "Tempere a carne moída com sal, alho e modele as almôndegas em formato de bolinhas.",
+          "Disponha as almôndegas na cesta da Air Fryer e cozinhe por cerca de 15 minutos a 200°C.",
+          "Enquanto isso, em umapanela, refogue a cebola e o alho restantes no azeite.",
+          "Adicione os tomates picados e deixe cozinhar até formar um molho rústico.",
+          "Incorpore as almôndegas prontas ao molho de tomate, polvilhe o parmesão e sirva em seguida."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/salada-morna-de-tomate-com-balsamicov-e-manjeric-o",
-          "checked_at": "2026-12-08T22:13:33+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/almondega-com-molho-de-tomate-na-air-fryer-da-rita-lobo",
+          "checked_at": "2026-12-10T01:18:21+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/33573596/pexels-photo-33573596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosa salada caprese com burrata, tomates, manjericão e glacê balsâmico.",
-          "bank_id": "33573596",
-          "credit": "Nati",
-          "query": "Salada morna de tomate com balsâmico e manjericão"
+          "url": "https://images.pexels.com/photos/34314421/pexels-photo-34314421.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosas almôndegas decoradas com salsa em um molho de tomate vibrante, perfeitas para qualquer refeição.",
+          "bank_id": "34314421",
+          "credit": "ERIVELTO Martins",
+          "query": "Almôndegas com Molho de Tomate na Air Fryer"
         },
-        "id": "salada-morna-de-tomate-com-balsamico-e-manjerica-22dc1a46"
+        "id": "almondegas-com-molho-de-tomate-na-air-fryer-e439a822"
       },
       {
-        "nome": "Bolo de banana simples",
-        "curso": "sobremesa",
-        "tempo": "40 minutos",
-        "porque": "Aproveita bananas maduras de forma aconchegante, rendendo uma sobremesa caseira deliciosa para o casal saborear.",
+        "nome": "Bife Grelhado com Vinagrete",
+        "curso": "entrada",
+        "tempo": "20 minutos",
+        "porque": "Opção fresca e leve que traz acidez e frescor para abrir o apetite antes da refeição principal com carne vermelha.",
         "tags": [
-          "sobremesa",
-          "doce",
-          "facil"
+          "entrada",
+          "rapido",
+          "salada"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "3 bananas maduras amassadas",
-          "1 xícara de açúcar",
-          "2 xícaras de farinha de trigo",
-          "1/2 xícara de óleo",
-          "2 ovos e 1 colher de sopa de fermento em pó"
+          "2 tomates firmes sem sementes picados",
+          "1 cebola pequena picada",
+          "1 cebola-roxa em rodelas finas",
+          "Salsinha picada a gosto",
+          "Azeite, vinagre, sal e pimenta-do-reino"
         ],
         "preparo": [
-          "Pré-aqueça o forno a 180°C e unte uma assadeira pequena com óleo e farinha.",
-          "Em uma tigela, bata os ovos com o açúcar e o óleo até homogenizar.",
-          "Acrescente as bananas amassadas e misture bem.",
-          "Incorpore a farinha de trigo aos poucos e finalize adicionando o fermento delicadamente.",
-          "Despeje na assadeira e leve ao forno por cerca de 30 minutos ou até dourar."
+          "Em uma tigela média, junte o tomate picado, a cebola comum e a cebola-roxa.",
+          "Adicione a salsinha picada.",
+          "Tempere com azeite, vinagre, sal e pimenta-do-reino a gosto.",
+          "Misture delicadamente e leve à geladeira por alguns minutos antes de servir como entrada."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/bolo-de-banana",
-          "title": "Bolo de banana - Panelinha",
+          "url": "https://panelinha.com.br/receita/bife-grelhado-com-vinagrete",
+          "title": "Bife grelhado com vinagrete - Panelinha",
           "domain": "panelinha.com.br",
-          "confidence": 0.72,
-          "checked_at": "2026-12-08T22:13:34+00:00"
+          "confidence": 1.0,
+          "checked_at": "2026-12-10T01:18:22+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7368-bolo-de-banana-com-pedacos-de-chocolate.webp",
-          "alt": "Bolo de banana simples"
+          "url": "https://i.panelinha.com.br/i1/bk-6334-bife-grelhado-com-vinagrete.webp",
+          "alt": "Bife Grelhado com Vinagrete"
         },
-        "id": "bolo-de-banana-simples-edb0e055"
+        "id": "bife-grelhado-com-vinagrete-f66a1291"
+      },
+      {
+        "nome": "Hambúrguer Caseiro com Toque Alemão",
+        "curso": "sobremesa",
+        "tempo": "15 minutos",
+        "porque": "Nota: adaptado como acompanhamento final descontraído ou doce rápido para fechar a noite, mantendo a linha de ingredientes práticos.",
+        "tags": [
+          "sobremesa",
+          "pratico",
+          "doce"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "2 bananas prata em rodelas",
+          "1 colher de sopa de açúcar mascavo",
+          "Canela em pó a gosto",
+          "1 pote de iogurte natural"
+        ],
+        "preparo": [
+          "Em uma frigideira pequena, aqueça as rodelas de banana com o açúcar mascavo.",
+          "Polvilhe a canela e deixe caramelizar levemente por cerca de 3 minutos.",
+          "Retire do fogo e distribua em duas tigelinhas.",
+          "Cubra com o iogurte natural gelado e sirva imediatamente."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://www.receitasnestle.com.br/receitas/hamburguer-caseiro-com-toque-alemao",
+          "title": "Hambúrguer Caseiro com Toque Alemão",
+          "domain": "receitasnestle.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-10T01:18:25+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/a23e73d6e042d060e815a312fe32bc4d.jpg",
+          "alt": "Hambúrguer Caseiro com Toque Alemão"
+        },
+        "id": "hamburguer-caseiro-com-toque-alemao-ca17e3a1"
       }
     ]
   },

@@ -6849,5 +6849,27 @@
     ],
     "data": "08/12/2026",
     "fonte_status": "verified"
+  },
+  {
+    "id": "almondegas-com-molho-de-tomate-na-air-fryer-e439a822",
+    "titulo": "Almôndegas com Molho de Tomate na Air Fryer",
+    "tags": [
+      "carne_vermelha",
+      "airfryer",
+      "zero_fritura"
+    ],
+    "data": "09/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "hamburguer-caseiro-com-toque-alemao-ca17e3a1",
+    "titulo": "Hambúrguer Caseiro com Toque Alemão",
+    "tags": [
+      "sobremesa",
+      "pratico",
+      "doce"
+    ],
+    "data": "09/12/2026",
+    "fonte_status": "verified"
   }
 ]
