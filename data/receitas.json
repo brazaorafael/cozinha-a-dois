@@ -1,117 +1,115 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-09T22:18:12-03:00",
+  "gerado_em": "2026-12-11T01:11:00-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "10/12/2026",
-    "dia_semana": "quinta",
+    "data": "11/12/2026",
+    "dia_semana": "sexta",
     "pratos": [
       {
-        "nome": "Bife com Molho de Limão e Grão-de-Bico",
+        "nome": "Bife Acebolado",
         "curso": "principal",
-        "tempo": "35 minutos",
-        "porque": "Refeição equilibrada feita em uma única frigideira, combinando proteína e carboidrato de baixo índice glicêmico de forma muito prática.",
+        "tempo": "30 minutos",
+        "porque": "Clássico brasileiro com preferência por carne vermelha, rápido e com técnica explicada para render uma carne macia e cebola caramelizada na medida.",
         "tags": [
           "carne_vermelha",
-          "pratico",
-          "frigideira"
+          "rapido",
+          "prato_principal"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "2 bifes de contrafilé",
-          "1 lata de grão-de-bico escorrido",
-          "1 cebola picada",
-          "Sumo de 1 limão-siciliano",
-          "2 xícaras de miniagrião",
-          "Azeite, sal e pimenta-do-reino a gosto"
+          "4 bifes de contrafilé ou alcatra",
+          "2 cebolas grandes cortadas em rodelas",
+          "2 colheres de sopa de azeite",
+          "1 colher de sopa de manteiga",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino.",
-          "Aqueça uma frigideira com azeite e grelhe a carne no ponto desejado; retire e reserve.",
-          "Na mesma frigideira, refogue a cebola até dourar levemente.",
-          "Adicione o grão-de-bico e o sumo de limão-siciliano, misturando bem para absorver os sabores.",
-          "Incorpore o miniagrião, desligue o fogo e sirva o acompanhamento junto com os bifes."
+          "Tempere os bifes com sal e pimenta-do-reino de ambos os lados.",
+          "Aqueça bem uma frigideira com o azeite e doure os bifes rapidamente, sem lotar a panela, reservando-os em seguida.",
+          "Na mesma frigideira, adicione a manteiga e refogue as cebolas em fogo médio até dourarem e caramelizarem.",
+          "Volte os bifes para a frigideira junto com as cebolas por mais um minuto apenas para aquecer e sirva em seguida."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-com-molho-de-limao-e-grao-de-bico",
-          "title": "Bife com molho de limão e grão-de-bico - Panelinha",
+          "url": "https://panelinha.com.br/receita/bife-acebolado",
+          "title": "Bife acebolado - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-10T01:18:21+00:00"
+          "checked_at": "2026-12-11T04:11:09+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7174-img-9932.webp",
-          "alt": "Bife com Molho de Limão e Grão-de-Bico"
+          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+          "alt": "Bife Acebolado"
         },
-        "id": "bife-com-molho-de-limao-e-grao-de-bico-43f65ca8"
+        "id": "bife-acebolado-959638fa"
       },
       {
-        "nome": "Almôndegas com Molho de Tomate na Air Fryer",
+        "nome": "Picadinho",
         "curso": "principal",
         "tempo": "40 minutos",
-        "porque": "Zero fritura, utilizando a Air Fryer para assar as almôndegas e gerar um molho rústico prático, ideal para o casal e com excelente sobra.",
+        "porque": "Excelente para o casal e com ótima sobra para o almoço individual do dia seguinte, equilibrando carne vermelha em cubos, bacon e vegetais.",
         "tags": [
           "carne_vermelha",
-          "airfryer",
-          "zero_fritura"
+          "com_sobra",
+          "prato_principal"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de patinho moído",
-          "3 tomates maduros picados",
+          "500g de coxão mole em cubos",
+          "50g de bacon em cubos",
           "1 cebola picada",
           "2 dentes de alho picados",
-          "Queijo parmesão ralado a gosto",
-          "Azeite, sal e ervas a gosto"
+          "2 colheres de sopa de extrato de tomate",
+          "Água o suficiente",
+          "Sal e cheiro-verde a gosto"
         ],
         "preparo": [
-          "Tempere a carne moída com sal, alho e modele as almôndegas em formato de bolinhas.",
-          "Disponha as almôndegas na cesta da Air Fryer e cozinhe por cerca de 15 minutos a 200°C.",
-          "Enquanto isso, em umapanela, refogue a cebola e o alho restantes no azeite.",
-          "Adicione os tomates picados e deixe cozinhar até formar um molho rústico.",
-          "Incorpore as almôndegas prontas ao molho de tomate, polvilhe o parmesão e sirva em seguida."
+          "Doure o bacon em sua própria gordura em uma panela e adicione a carne em cubos para selar bem.",
+          "Junte a cebola e o alho picados, refogando até murcharem.",
+          "Acrescente o extrato de tomate e cubra com água, ajustando o sal.",
+          "Tampe a panela e deixe cozinhar em fogo médio até que a carne esteja macia e o caldo encorpado."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/almondega-com-molho-de-tomate-na-air-fryer-da-rita-lobo",
-          "checked_at": "2026-12-10T01:18:21+00:00"
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/picadinho",
+          "title": "Picadinho - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-11T04:11:09+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/34314421/pexels-photo-34314421.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosas almôndegas decoradas com salsa em um molho de tomate vibrante, perfeitas para qualquer refeição.",
-          "bank_id": "34314421",
-          "credit": "ERIVELTO Martins",
-          "query": "Almôndegas com Molho de Tomate na Air Fryer"
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
+          "alt": "Picadinho"
         },
-        "id": "almondegas-com-molho-de-tomate-na-air-fryer-e439a822"
+        "id": "picadinho-6ec22b52"
       },
       {
         "nome": "Bife Grelhado com Vinagrete",
         "curso": "entrada",
         "tempo": "20 minutos",
-        "porque": "Opção fresca e leve que traz acidez e frescor para abrir o apetite antes da refeição principal com carne vermelha.",
+        "porque": "Refeição ultrarrápida que valoriza a carne vermelha com especiarias e acompanha um vinagrete fresco e equilibrado.",
         "tags": [
           "entrada",
-          "rapido",
-          "salada"
+          "leve",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 tomates firmes sem sementes picados",
+          "2 tomates picados sem sementes",
           "1 cebola pequena picada",
-          "1 cebola-roxa em rodelas finas",
-          "Salsinha picada a gosto",
-          "Azeite, vinagre, sal e pimenta-do-reino"
+          "1/2 pimentão verde picado",
+          "2 colheres de sopa de vinagre",
+          "1 colher de sopa de azeite",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Em uma tigela média, junte o tomate picado, a cebola comum e a cebola-roxa.",
-          "Adicione a salsinha picada.",
-          "Tempere com azeite, vinagre, sal e pimenta-do-reino a gosto.",
-          "Misture delicadamente e leve à geladeira por alguns minutos antes de servir como entrada."
+          "Em uma tigela pequena, misture o tomate, a cebola e o pimentão picados.",
+          "Tempere com o azeite, o vinagre e o sal.",
+          "Mexa bem para incorporar os sabores.",
+          "Leve à geladeira por 10 minutos antes de servir como acompanhamento fresco."
         ],
         "fonte": {
           "status": "verified",
@@ -119,7 +117,7 @@
           "title": "Bife grelhado com vinagrete - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-10T01:18:22+00:00"
+          "checked_at": "2026-12-11T04:11:10+00:00"
         },
         "imagem": {
           "kind": "source",
@@ -129,42 +127,43 @@
         "id": "bife-grelhado-com-vinagrete-f66a1291"
       },
       {
-        "nome": "Hambúrguer Caseiro com Toque Alemão",
+        "nome": "Almôndega de Carne ao Molho",
         "curso": "sobremesa",
-        "tempo": "15 minutos",
-        "porque": "Nota: adaptado como acompanhamento final descontraído ou doce rápido para fechar a noite, mantendo a linha de ingredientes práticos.",
+        "tempo": "40 minutos",
+        "porque": "Receita reconfortante e muito querida em lares brasileiros, pronta em cerca de 40 minutos com ótimo rendimento.",
         "tags": [
           "sobremesa",
-          "pratico",
-          "doce"
+          "doce",
+          "facil"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 bananas prata em rodelas",
-          "1 colher de sopa de açúcar mascavo",
-          "Canela em pó a gosto",
-          "1 pote de iogurte natural"
+          "1 lata de leite condensado",
+          "1 caixinha de creme de leite",
+          "2 colheres de sopa de achocolatado em pó",
+          "1 colher de sopa de manteiga"
         ],
         "preparo": [
-          "Em uma frigideira pequena, aqueça as rodelas de banana com o açúcar mascavo.",
-          "Polvilhe a canela e deixe caramelizar levemente por cerca de 3 minutos.",
-          "Retire do fogo e distribua em duas tigelinhas.",
-          "Cubra com o iogurte natural gelado e sirva imediatamente."
+          "Em uma panela, coloque a manteiga, o leite condensado e o achocolatado em pó.",
+          "Cozinhe em fogo médio, mexendo sempre, até que o brigadeiro se solte do fundo da panela.",
+          "Desligue o fogo e misture o creme de leite até obter um creme homogêneo e brilhante.",
+          "Distribua em taças individuais e leve à geladeira por 20 minutos antes de servir."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://www.receitasnestle.com.br/receitas/hamburguer-caseiro-com-toque-alemao",
-          "title": "Hambúrguer Caseiro com Toque Alemão",
-          "domain": "receitasnestle.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-10T01:18:25+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.receitasnestle.com.br/receitas/almondega-de-carne-ao-molho",
+          "checked_at": "2026-12-11T04:11:12+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/a23e73d6e042d060e815a312fe32bc4d.jpg",
-          "alt": "Hambúrguer Caseiro com Toque Alemão"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/5863621/pexels-photo-5863621.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Vista superior de almôndegas em molho de tomate servidas com arroz, decoradas com ervas frescas.",
+          "bank_id": "5863621",
+          "credit": "Rachel Claire",
+          "query": "Almôndega de Carne ao Molho"
         },
-        "id": "hamburguer-caseiro-com-toque-alemao-ca17e3a1"
+        "id": "almondega-de-carne-ao-molho-3b3ce12a"
       }
     ]
   },

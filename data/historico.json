@@ -6871,5 +6871,27 @@
     ],
     "data": "09/12/2026",
     "fonte_status": "verified"
+  },
+  {
+    "id": "picadinho-6ec22b52",
+    "titulo": "Picadinho",
+    "tags": [
+      "carne_vermelha",
+      "com_sobra",
+      "prato_principal"
+    ],
+    "data": "11/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "almondega-de-carne-ao-molho-3b3ce12a",
+    "titulo": "Almôndega de Carne ao Molho",
+    "tags": [
+      "sobremesa",
+      "doce",
+      "facil"
+    ],
+    "data": "11/12/2026",
+    "fonte_status": "unverified"
   }
 ]
