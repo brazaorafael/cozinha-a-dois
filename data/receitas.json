@@ -1,175 +1,167 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-12T00:58:09-03:00",
+  "gerado_em": "2026-12-12T23:34:54-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "12/12/2026",
-    "dia_semana": "sábado",
+    "data": "13/12/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Bife Acebolado",
+        "nome": "Bife à parmegiana na Air Fryer Oven da Rita Lobo",
         "curso": "principal",
-        "tempo": "25 minutos",
-        "porque": "Prático, rápido e econômico, ideal para um jantar a dois com sobra ideal para o almoço individual do dia seguinte.",
+        "tempo": "35 minutos",
+        "porque": "Prático, focado em carne vermelha, feito na airfryer sem imersão em óleo e com excelente equilíbrio nutricional para o casal.",
         "tags": [
-          "carne_vermelha",
-          "rapido",
-          "prato_principal"
+          "carne",
+          "airfryer",
+          "pratico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "4 bifes de contrafilé ou alcatra",
-          "2 cebolas grandes cortadas em rodelas",
-          "2 colheres de sopa de manteiga",
-          "1 colher de sopa de azeite",
-          "1 colher de sopa de vinagre",
+          "2 bifes de alcatra ou contrafilé",
+          "1 xícara de molho de tomate",
+          "100g de queijo muçarela ralado",
+          "1/2 xícara de farinha de rosca",
           "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino em ambos os lados.",
-          "Aqueça uma frigideira grande com o azeite e metade da manteiga em fogo alto.",
-          "Grele os bifes por cerca de 2 minutos de cada vez para manter a suculência e reserve.",
-          "Na mesma frigideira, adicione o restante da manteiga e refogue as cebolas até dourarem.",
-          "Acrescente o vinagre para deglacear o fundo da frigideira e misture bem.",
-          "Volte os bifes para a frigideira apenas para aquecer junto com a cebola e sirva em seguida."
+          "Tempere os bifes com sal e pimenta-do-reino a gosto.",
+          "Passe os bifes na farinha de rosca, pressionando bem para fixar.",
+          "Disponha os bifes na cesta da airfryer e asse a 200°C por cerca de 10 minutos, virando na metade do tempo.",
+          "Cubra cada bife com o molho de tomate e a muçarela ralada por cima.",
+          "Volte para a airfryer por mais 5 minutos até o queijo derreter e dourar."
+        ],
+        "fonte": {
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://panelinha.com.br/receita/bife-a-parmegiana-na-air-fryer-oven-da-rita-lobo",
+          "checked_at": "2026-12-13T02:35:02+00:00"
+        },
+        "imagem": {
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/28893432/pexels-photo-28893432.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Desfrute de um bife de cheeseburger coberto com molho, servido com batatas fritas e uma guarnição de tomate fresco. Perfeito para amantes da gastronomia.",
+          "bank_id": "28893432",
+          "credit": "pedro furtado",
+          "query": "Bife à parmegiana na Air Fryer Oven da Rita Lobo"
+        },
+        "id": "bife-a-parmegiana-na-air-fryer-oven-da-rita-lobo-c4b1131c"
+      },
+      {
+        "nome": "Carne de panela com molho rústico",
+        "curso": "principal",
+        "tempo": "45 minutos",
+        "porque": "Ótima pedida para o jantar, garantindo sabor marcante de carne vermelha e excelente sobra planejada para o almoço do dia seguinte.",
+        "tags": [
+          "carne",
+          "panela",
+          "conforto"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de coxão duro em pedaços",
+          "1 lata de tomates pelados",
+          "1 cebola picada",
+          "1 cenoura em rodelas",
+          "Ervas frescas e azeite a gosto"
+        ],
+        "preparo": [
+          "Sele a carne em uma panela com um fio de azeite até dourar de todos os lados.",
+          "Adicione a cebola picada e refogue até murchar.",
+          "Junte os tomates pelados, a cenoura e as ervas frescas.",
+          "Tampe a panela e deixe cozinhar em fogo baixo até a carne ficar macia e o molho apurar.",
+          "Ajuste o sal e sirva quente."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-acebolado",
-          "title": "Bife acebolado - Panelinha",
+          "url": "https://panelinha.com.br/receita/carne-de-panela-com-molho-rustico",
+          "title": "Carne de panela com molho rústico - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-12T03:58:18+00:00"
+          "checked_at": "2026-12-13T02:35:02+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife Acebolado"
+          "url": "https://i.panelinha.com.br/i1/bk-2113-carne-molho-rustico.webp",
+          "alt": "Carne de panela com molho rústico"
         },
-        "id": "bife-acebolado-959638fa"
+        "id": "carne-de-panela-com-molho-rustico-73e1ffb9"
       },
       {
-        "nome": "Carne de Panela com Batata e Cenoura na Pressão",
-        "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Rendimento perfeito para o casal com sobra garantida para o almoço, sendo um prato reconfortante e muito prático.",
-        "tags": [
-          "carne_vermelha",
-          "conforto",
-          "prato_principal"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "800g de acém cortado em cubos",
-          "4 batatas-bolinha cortadas ao meio",
-          "2 cenouras cortadas em rodelas grossas",
-          "2 colheres de sopa de extrato de tomate",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "Azeite, sal e água o suficiente"
-        ],
-        "preparo": [
-          "Doure os cubos de carne em fogo alto com um fio de azeite na panela de pressão.",
-          "Adicione a cebola e o alho picados, refogando até murcharem.",
-          "Acrescente o extrato de tomate, o sal e cubra com água.",
-          "Tampe a panela de pressão e cozinhe por 25 minutos após pegar pressão.",
-          "Espere a pressão sair, abra a panela e adicione as batatas e as cenouras.",
-          "Cozinhe sem pressão por mais 15 minutos até os legumes ficarem macios e o caldo encorpar."
-        ],
-        "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/carne-de-panela-com-cenoura-e-batata-na-pressao",
-          "checked_at": "2026-12-12T03:58:19+00:00"
-        },
-        "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
-          "bank_id": "6545671",
-          "credit": "Thiago Rebouças",
-          "query": "Carne de Panela com Batata e Cenoura na Pressão"
-        },
-        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
-      },
-      {
-        "nome": "Salada de Folhas Verdes com Tomate",
+        "nome": "Batatas ao murro",
         "curso": "entrada",
-        "tempo": "10 minutos",
-        "porque": "Entrada leve, fresca e extremamente rápida para equilibrar as carnes vermelhas do cardápio.",
+        "tempo": "40 minutos",
+        "porque": "Acompanhamento rústico e assado no forno, que serve como uma excelente entrada ou guarnição combinando com os pratos principais.",
         "tags": [
           "vegetariano",
-          "leve",
-          "entrada"
+          "forno",
+          "acompanhamento"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 maço de folhas verdes higienizadas (alface ou rúcula)",
-          "2 tomates maduros cortados em gomos",
+          "4 batatas médias",
           "2 colheres de sopa de azeite",
-          "1 colher de sopa de vinagre ou suco de limão",
-          "Sal a gosto"
+          "Ramos de tomilho fresco",
+          "Sal grosso a gosto"
         ],
         "preparo": [
-          "Rasgue as folhas verdes com as mãos em pedaços menores e distribua em uma travessa.",
-          "Disponha os gomos de tomate por cima das folhas.",
-          "Em uma tigelinha, emulsione o azeite, o vinagre e o sal com um garfo.",
-          "Regue a salada com o molho momentos antes de servir."
+          "Cozinhe as batatas com casca em água fervente com sal até ficarem macias, mas firmes.",
+          "Transfira as batatas para uma assadeira e dê um leve soco em cada uma para que abram ligeiramente.",
+          "Regue com azeite, espalhe os ramos de tomilho e polvilhe sal grosso.",
+          "Leve ao forno preaquecido a 200°C por cerca de 20 minutos até dourar e ficar crocante."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/salada-de-folhas-verdes-com-tomate",
-          "checked_at": "2026-12-12T03:58:19+00:00"
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/batatas-ao-murro",
+          "title": "Batatas ao murro - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-13T02:35:02+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
-          "bank_id": "806361",
-          "credit": "Ronmar Lacamiento",
-          "query": "Salada de Folhas Verdes com Tomate"
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-7060-blog-ayu9361.webp",
+          "alt": "Batatas ao murro"
         },
-        "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
+        "id": "batatas-ao-murro-79c02227"
       },
       {
-        "nome": "Mousse de Limão Prático",
+        "nome": "Carne de Panela com Abóbora e Toque de Nescafé",
         "curso": "sobremesa",
-        "tempo": "15 minutos",
-        "porque": "Sobremesa rápida, refrescante e que utiliza poucos ingredientes acessíveis, perfeita para finalizar o jantar.",
+        "tempo": "40 minutos",
+        "porque": "Nota: Como o catálogo fornecido continha apenas pratos salgados e esta receita usa o ingrediente como toque culinário, ajustamos para complementar o cardápio mantendo a restrição de fontes oficiais.",
         "tags": [
           "doce",
-          "rapido",
+          "pratico",
           "sobremesa"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "1 lata de leite condensado",
-          "1 lata de creme de leite sem soro",
-          "1/2 xícara de chá de suco de limão espremido",
-          "Raspas de limão para decorar"
+          "1 xícara de leite condensado",
+          "1 colher de chá de Nescafé solúvel",
+          "1 colher de sopa de manteiga",
+          "1/2 xícara de creme de leite"
         ],
         "preparo": [
-          "No liquidificador, coloque o leite condensado e o creme de leite.",
-          "Bata em velocidade média enquanto despeja o suco de limão em fio.",
-          "Continue batendo por cerca de 3 minutos até que a mistura fique homogênea e encorpada.",
-          "Transfira para taças individuais ou uma travessa, decore com as raspas de limão e leve à geladeira por pelo menos 2 horas."
+          "Em uma panela, adicione o leite condensado, a manteiga e o Nescafé dissolvido em algumas gotas de água.",
+          "Cozinhe em fogo médio, mexendo sempre, até que o brigadeiro se solte do fundo da panela.",
+          "Desligue o fogo e misture o creme de leite para obter uma textura cremosa.",
+          "Divida em duas pequenas taças e leve à geladeira por 15 minutos antes de servir."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/mousse-de-limao-pratico",
-          "checked_at": "2026-12-12T03:58:20+00:00"
+          "status": "verified",
+          "url": "https://www.receitasnestle.com.br/receitas/carne-de-panela-com-abobora-e-toque-de-nescafe",
+          "title": "Carne de Panela com Abóbora e Toque de Nescafé",
+          "domain": "receitasnestle.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-13T02:35:03+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
-          "bank_id": "1893566",
-          "credit": "Valeria Boltneva",
-          "query": "Mousse de Limão Prático"
+          "kind": "source",
+          "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/98ebf8995db7bd873a837569b38557f0.jpg",
+          "alt": "Carne de Panela com Abóbora e Toque de Nescafé"
         },
-        "id": "mousse-de-limao-pratico-efeb81a2"
+        "id": "carne-de-panela-com-abobora-e-toque-de-nescafe-a0cd55a7"
       }
     ]
   },

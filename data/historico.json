@@ -6893,5 +6893,49 @@
     ],
     "data": "11/12/2026",
     "fonte_status": "unverified"
+  },
+  {
+    "id": "bife-a-parmegiana-na-air-fryer-oven-da-rita-lobo-c4b1131c",
+    "titulo": "Bife à parmegiana na Air Fryer Oven da Rita Lobo",
+    "tags": [
+      "carne",
+      "airfryer",
+      "pratico"
+    ],
+    "data": "12/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "carne-de-panela-com-molho-rustico-73e1ffb9",
+    "titulo": "Carne de panela com molho rústico",
+    "tags": [
+      "carne",
+      "panela",
+      "conforto"
+    ],
+    "data": "12/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "batatas-ao-murro-79c02227",
+    "titulo": "Batatas ao murro",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "acompanhamento"
+    ],
+    "data": "12/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "carne-de-panela-com-abobora-e-toque-de-nescafe-a0cd55a7",
+    "titulo": "Carne de Panela com Abóbora e Toque de Nescafé",
+    "tags": [
+      "doce",
+      "pratico",
+      "sobremesa"
+    ],
+    "data": "12/12/2026",
+    "fonte_status": "verified"
   }
 ]
