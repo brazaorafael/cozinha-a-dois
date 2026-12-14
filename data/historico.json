@@ -6970,5 +6970,82 @@
     ],
     "data": "13/12/2026",
     "fonte_status": "verified"
+  },
+  {
+    "id": "hamburguer-de-carne-moida-na-air-fryer-15178688",
+    "titulo": "Hambúrguer de Carne Moída na Air Fryer",
+    "tags": [
+      "airfryer",
+      "carne",
+      "pratico"
+    ],
+    "data": "14/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "lasanha-bolonhesa-no-wrap-na-air-fryer-e11cc7a1",
+    "titulo": "Lasanha Bolonhesa no Wrap na Air Fryer",
+    "tags": [
+      "airfryer",
+      "massa",
+      "pratico"
+    ],
+    "data": "14/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "pate-de-atum-2e1472c4",
+    "titulo": "Patê de Atum",
+    "tags": [
+      "entrada",
+      "peixe",
+      "rapido"
+    ],
+    "data": "14/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "lombo-braseado-com-laranja-e-alecrim-713230d9",
+    "titulo": "Lombo Braseado com Laranja e Alecrim",
+    "tags": [
+      "suino",
+      "panela_unica",
+      "aromatico"
+    ],
+    "data": "14/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "bife-com-molho-de-limao-e-grao-de-bico-9eef5f04",
+    "titulo": "Bife com Molho de Limão e Grão-de-Bico",
+    "tags": [
+      "carne",
+      "pratico",
+      "frigideira"
+    ],
+    "data": "14/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "lombinho-com-abobora-e-cebola-41b7b5ca",
+    "titulo": "Lombinho com Abóbora e Cebola",
+    "tags": [
+      "forno",
+      "suino",
+      "vegetais"
+    ],
+    "data": "14/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "frutas-assadas-com-farofa-doce-crocante-e-iogurt-e21cc1ac",
+    "titulo": "Frutas Assadas com Farofa Doce Crocante e Iogurte",
+    "tags": [
+      "sobremesa",
+      "fruta",
+      "forno"
+    ],
+    "data": "14/12/2026",
+    "fonte_status": "unverified"
   }
 ]
