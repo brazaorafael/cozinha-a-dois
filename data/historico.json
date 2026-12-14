@@ -6937,5 +6937,38 @@
     ],
     "data": "12/12/2026",
     "fonte_status": "verified"
+  },
+  {
+    "id": "frango-com-mel-e-especiarias-na-air-fryer-67129dd0",
+    "titulo": "Frango com mel e especiarias na Air Fryer",
+    "tags": [
+      "frango",
+      "airfryer",
+      "sem_fritura"
+    ],
+    "data": "13/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "vagem-refogada-com-cominho-limao-e-mel-bb4a93e6",
+    "titulo": "Vagem refogada com cominho, limão e mel",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "acompanhamento"
+    ],
+    "data": "13/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "chuchu-assado-com-especiarias-na-air-fryer-97dfb526",
+    "titulo": "Chuchu assado com especiarias na Air Fryer",
+    "tags": [
+      "vegetal",
+      "airfryer",
+      "pratico"
+    ],
+    "data": "13/12/2026",
+    "fonte_status": "verified"
   }
 ]

@@ -1,167 +1,173 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-12T23:34:54-03:00",
+  "gerado_em": "2026-12-13T23:21:07-03:00",
   "diario": {
     "tipo": "diario",
     "data": "13/12/2026",
     "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Bife à parmegiana na Air Fryer Oven da Rita Lobo",
+        "nome": "Bife Acebolado",
         "curso": "principal",
-        "tempo": "35 minutos",
-        "porque": "Prático, focado em carne vermelha, feito na airfryer sem imersão em óleo e com excelente equilíbrio nutricional para o casal.",
+        "tempo": "30 minutos",
+        "porque": "Atende perfeitamente à preferência por carne vermelha, com preparo rápido na frigideira e excelente rendimento para uma sobra prática.",
         "tags": [
-          "carne",
-          "airfryer",
+          "carne_vermelha",
+          "rapido",
           "pratico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "2 bifes de alcatra ou contrafilé",
-          "1 xícara de molho de tomate",
-          "100g de queijo muçarela ralado",
-          "1/2 xícara de farinha de rosca",
-          "Sal e pimenta-do-reino a gosto"
+          "400g de bife de contrafilé ou coxão mole",
+          "2 cebolas grandes cortadas em rodelas",
+          "2 colheres de sopa de azeite",
+          "Sal e pimenta-do-reino a gosto",
+          "1 dente de alho picado"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino a gosto.",
-          "Passe os bifes na farinha de rosca, pressionando bem para fixar.",
-          "Disponha os bifes na cesta da airfryer e asse a 200°C por cerca de 10 minutos, virando na metade do tempo.",
-          "Cubra cada bife com o molho de tomate e a muçarela ralada por cima.",
-          "Volte para a airfryer por mais 5 minutos até o queijo derreter e dourar."
-        ],
-        "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/bife-a-parmegiana-na-air-fryer-oven-da-rita-lobo",
-          "checked_at": "2026-12-13T02:35:02+00:00"
-        },
-        "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/28893432/pexels-photo-28893432.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Desfrute de um bife de cheeseburger coberto com molho, servido com batatas fritas e uma guarnição de tomate fresco. Perfeito para amantes da gastronomia.",
-          "bank_id": "28893432",
-          "credit": "pedro furtado",
-          "query": "Bife à parmegiana na Air Fryer Oven da Rita Lobo"
-        },
-        "id": "bife-a-parmegiana-na-air-fryer-oven-da-rita-lobo-c4b1131c"
-      },
-      {
-        "nome": "Carne de panela com molho rústico",
-        "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Ótima pedida para o jantar, garantindo sabor marcante de carne vermelha e excelente sobra planejada para o almoço do dia seguinte.",
-        "tags": [
-          "carne",
-          "panela",
-          "conforto"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de coxão duro em pedaços",
-          "1 lata de tomates pelados",
-          "1 cebola picada",
-          "1 cenoura em rodelas",
-          "Ervas frescas e azeite a gosto"
-        ],
-        "preparo": [
-          "Sele a carne em uma panela com um fio de azeite até dourar de todos os lados.",
-          "Adicione a cebola picada e refogue até murchar.",
-          "Junte os tomates pelados, a cenoura e as ervas frescas.",
-          "Tampe a panela e deixe cozinhar em fogo baixo até a carne ficar macia e o molho apurar.",
-          "Ajuste o sal e sirva quente."
+          "Tempere os bifes com sal, pimenta-do-reino e o alho picado.",
+          "Aqueça uma frigideira grande com metade do azeite em fogo alto.",
+          "Grele os bifes rapidamente dos dois lados até o ponto desejado e reserve em um prato.",
+          "Na mesma frigideira, adicione o restante do azeite e refogue as rodelas de cebola até dourarem.",
+          "Volte os bifes para a frigideira para aquecer junto com a cebola e sirva em seguida."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/carne-de-panela-com-molho-rustico",
-          "title": "Carne de panela com molho rústico - Panelinha",
+          "url": "https://panelinha.com.br/receita/bife-acebolado",
+          "title": "Bife acebolado - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-13T02:35:02+00:00"
+          "checked_at": "2026-12-14T02:21:17+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-2113-carne-molho-rustico.webp",
-          "alt": "Carne de panela com molho rústico"
+          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+          "alt": "Bife Acebolado"
         },
-        "id": "carne-de-panela-com-molho-rustico-73e1ffb9"
+        "id": "bife-acebolado-959638fa"
       },
       {
-        "nome": "Batatas ao murro",
+        "nome": "Frango com mel e especiarias na Air Fryer",
+        "curso": "principal",
+        "tempo": "35 minutos",
+        "porque": "Garante uma opção de ave suculenta sem utilizar fritura, aproveitando a praticidade da airfryer e temperos marcantes.",
+        "tags": [
+          "frango",
+          "airfryer",
+          "sem_fritura"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de peito ou sobrecoxa de frango",
+          "1 colher de sopa de mel",
+          "1 colher de chá de páprica",
+          "2 dentes de alho amassados",
+          "2 colheres de sopa de azeite",
+          "Sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Em uma tigela, misture o azeite, o mel, a páprica, o alho, o sal e a pimenta-do-reino.",
+          "Envolva os pedaços de frango nessa marinada, garantindo que fiquem bem cobertos.",
+          "Preaqueça a airfryer a 200°C por cerca de 5 minutos.",
+          "Coloque o frango no cesto da airfryer e deixe assar por 25 a 30 minutos, virando na metade do tempo.",
+          "Retire quando estiver dourado e cozido por inteiro."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/frango-com-mel-e-especiarias-na-air-fryer",
+          "title": "Frango com mel e especiarias na Air Fryer da Rita Lobo - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-14T02:21:17+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-6081-ayu9237.webp",
+          "alt": "Frango com mel e especiarias na Air Fryer"
+        },
+        "id": "frango-com-mel-e-especiarias-na-air-fryer-67129dd0"
+      },
+      {
+        "nome": "Vagem refogada com cominho, limão e mel",
         "curso": "entrada",
-        "tempo": "40 minutos",
-        "porque": "Acompanhamento rústico e assado no forno, que serve como uma excelente entrada ou guarnição combinando com os pratos principais.",
+        "tempo": "15 minutos",
+        "porque": "Adiciona uma porção equilibrada de vegetais com um toque agridoce sofisticado e preparo muito rápido.",
         "tags": [
           "vegetariano",
-          "forno",
+          "rapido",
           "acompanhamento"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "4 batatas médias",
-          "2 colheres de sopa de azeite",
-          "Ramos de tomilho fresco",
-          "Sal grosso a gosto"
+          "300g de vagem holandesa limpa",
+          "1 colher de chá de mel",
+          "1 colher de sopa de caldo de limão",
+          "1 pitada de cominho em pó",
+          "1 colher de sopa de azeite",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Cozinhe as batatas com casca em água fervente com sal até ficarem macias, mas firmes.",
-          "Transfira as batatas para uma assadeira e dê um leve soco em cada uma para que abram ligeiramente.",
-          "Regue com azeite, espalhe os ramos de tomilho e polvilhe sal grosso.",
-          "Leve ao forno preaquecido a 200°C por cerca de 20 minutos até dourar e ficar crocante."
+          "Lave bem as vagens e descarte as pontas.",
+          "Aqueça o azeite numa frigideira em fogo médio e adicione as vagens.",
+          "Tempere com o cominho e uma pitada de sal, refogando por cerca de 5 minutos até ficarem macias e crocantes.",
+          "Misture o mel com o caldo de limão e regue por cima das vagens.",
+          "Mexa por mais 1 minuto para incorporar os sabores e sirva logo em seguida."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/batatas-ao-murro",
-          "title": "Batatas ao murro - Panelinha",
+          "url": "https://panelinha.com.br/receita/vagem-refogada-com-cominho-limao-e-mel",
+          "title": "Vagem refogada com cominho, limão e mel - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-13T02:35:02+00:00"
+          "checked_at": "2026-12-14T02:21:17+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7060-blog-ayu9361.webp",
-          "alt": "Batatas ao murro"
+          "url": "https://i.panelinha.com.br/i1/bk-1535-ayu8139.webp",
+          "alt": "Vagem refogada com cominho, limão e mel"
         },
-        "id": "batatas-ao-murro-79c02227"
+        "id": "vagem-refogada-com-cominho-limao-e-mel-bb4a93e6"
       },
       {
-        "nome": "Carne de Panela com Abóbora e Toque de Nescafé",
+        "nome": "Chuchu assado com especiarias na Air Fryer",
         "curso": "sobremesa",
-        "tempo": "40 minutos",
-        "porque": "Nota: Como o catálogo fornecido continha apenas pratos salgados e esta receita usa o ingrediente como toque culinário, ajustamos para complementar o cardápio mantendo a restrição de fontes oficiais.",
+        "tempo": "25 minutos",
+        "porque": "Oferece uma alternativa leve, criativa e com especiarias aconchegantes usando a airfryer.",
         "tags": [
-          "doce",
-          "pratico",
-          "sobremesa"
+          "vegetal",
+          "airfryer",
+          "pratico"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 xícara de leite condensado",
-          "1 colher de chá de Nescafé solúvel",
-          "1 colher de sopa de manteiga",
-          "1/2 xícara de creme de leite"
+          "2 chuchus médios descascados e cortados em cubos",
+          "1 colher de sopa de azeite",
+          "1 pitada de cominho",
+          "1 pitada de canela em pó",
+          "1 dente de alho picado",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Em uma panela, adicione o leite condensado, a manteiga e o Nescafé dissolvido em algumas gotas de água.",
-          "Cozinhe em fogo médio, mexendo sempre, até que o brigadeiro se solte do fundo da panela.",
-          "Desligue o fogo e misture o creme de leite para obter uma textura cremosa.",
-          "Divida em duas pequenas taças e leve à geladeira por 15 minutos antes de servir."
+          "Descasque e corte o chuchu em cubos do mesmo tamanho para assarem por igual.",
+          "Em uma tigela, misture o azeite, o alho, o cominho, a canela e o sal.",
+          "Adicione os cubos de chuchu e misture bem para que fiquem temperados.",
+          "Transfira para o cesto da airfryer a 190°C.",
+          "Deixe assar por cerca de 20 minutos, sacudindo o cesto na metade do tempo até dourar."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://www.receitasnestle.com.br/receitas/carne-de-panela-com-abobora-e-toque-de-nescafe",
-          "title": "Carne de Panela com Abóbora e Toque de Nescafé",
-          "domain": "receitasnestle.com.br",
+          "url": "https://panelinha.com.br/receita/chuchu-assado-com-especiarias-na-air-fryer",
+          "title": "Chuchu assado com especiarias na Air Fryer da Rita Lobo - Panelinha",
+          "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-13T02:35:03+00:00"
+          "checked_at": "2026-12-14T02:21:18+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/98ebf8995db7bd873a837569b38557f0.jpg",
-          "alt": "Carne de Panela com Abóbora e Toque de Nescafé"
+          "url": "https://i.panelinha.com.br/i1/bk-1647-blog-chuchu-assado-na-af-2500x1664-1-1-1.webp",
+          "alt": "Chuchu assado com especiarias na Air Fryer"
         },
-        "id": "carne-de-panela-com-abobora-e-toque-de-nescafe-a0cd55a7"
+        "id": "chuchu-assado-com-especiarias-na-air-fryer-97dfb526"
       }
     ]
   },
