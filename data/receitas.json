@@ -1,173 +1,175 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-14T07:08:00-03:00",
+  "gerado_em": "2026-12-16T01:56:43-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "13/12/2026",
-    "dia_semana": "domingo",
+    "data": "16/12/2026",
+    "dia_semana": "quarta",
     "pratos": [
       {
-        "nome": "Bife Acebolado",
+        "nome": "Estrogonofe de Carne",
         "curso": "principal",
         "tempo": "30 minutos",
-        "porque": "Atende perfeitamente à preferência por carne vermelha, com preparo rápido na frigideira e excelente rendimento para uma sobra prática.",
+        "porque": "Receita muito apreciada, rápida de frigideira, perfeita para duas pessoas com sobra garantida e excelente equilíbrio de sabor.",
         "tags": [
           "carne_vermelha",
           "rapido",
-          "pratico"
+          "frigideira"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "400g de bife de contrafilé ou coxão mole",
-          "2 cebolas grandes cortadas em rodelas",
-          "2 colheres de sopa de azeite",
-          "Sal e pimenta-do-reino a gosto",
-          "1 dente de alho picado"
+          "500g de miolo de alcatra em tiras",
+          "200g de cogumelo-de-paris fatiado",
+          "1 caixa de creme de leite fresco",
+          "2 colheres de sopa de catchup",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal, pimenta-do-reino e o alho picado.",
-          "Aqueça uma frigideira grande com metade do azeite em fogo alto.",
-          "Grele os bifes rapidamente dos dois lados até o ponto desejado e reserve em um prato.",
-          "Na mesma frigideira, adicione o restante do azeite e refogue as rodelas de cebola até dourarem.",
-          "Volte os bifes para a frigideira para aquecer junto com a cebola e sirva em seguida."
+          "Tempere as tiras de carne com sal e pimenta-do-reino.",
+          "Doure a carne em uma frigideira grande com azeite em fogo alto, em lotes para não soltar água, e reserve.",
+          "Na mesma frigideira, refogue a cebola, o alho e os cogumelos até dourarem.",
+          "Volte a carne para a frigideira, adicione o catchup e misture bem.",
+          "Incorpore o creme de leite fresco, deixe aquecer sem ferver e sirva em seguida."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-acebolado",
-          "title": "Bife acebolado - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-14T02:21:17+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.panelinha.com.br/receita/estrogonofe-de-carne",
+          "checked_at": "2026-12-16T04:56:52+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife Acebolado"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/29935503/pexels-photo-29935503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Um delicioso prato de estrogonofe de carne com arroz e vegetais servido à mesa.",
+          "bank_id": "29935503",
+          "credit": "khezez  | خزاز",
+          "query": "Estrogonofe de Carne"
         },
-        "id": "bife-acebolado-959638fa"
+        "id": "estrogonofe-de-carne-b437bab9"
       },
       {
-        "nome": "Frango com mel e especiarias na Air Fryer",
+        "nome": "Carne de Panela com Batata e Cenoura na Pressão",
         "curso": "principal",
-        "tempo": "35 minutos",
-        "porque": "Garante uma opção de ave suculenta sem utilizar fritura, aproveitando a praticidade da airfryer e temperos marcantes.",
+        "tempo": "45 minutos",
+        "porque": "Prática e rápida na pressão, une carne vermelha macia e legumes nutritivos em uma única panela, ideal para a rotina.",
         "tags": [
-          "frango",
-          "airfryer",
-          "sem_fritura"
+          "carne_vermelha",
+          "panela_de_pressao",
+          "legumes"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de peito ou sobrecoxa de frango",
-          "1 colher de sopa de mel",
-          "1 colher de chá de páprica",
+          "800g de acém em cubos",
+          "4 batatas-bolinha cortadas ao meio",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada",
           "2 dentes de alho amassados",
-          "2 colheres de sopa de azeite",
-          "Sal e pimenta-do-reino a gosto"
+          "1 colher de chá de cominho e colorau",
+          "Azeite, sal e água o suficiente"
         ],
         "preparo": [
-          "Em uma tigela, misture o azeite, o mel, a páprica, o alho, o sal e a pimenta-do-reino.",
-          "Envolva os pedaços de frango nessa marinada, garantindo que fiquem bem cobertos.",
-          "Preaqueça a airfryer a 200°C por cerca de 5 minutos.",
-          "Coloque o frango no cesto da airfryer e deixe assar por 25 a 30 minutos, virando na metade do tempo.",
-          "Retire quando estiver dourado e cozido por inteiro."
+          "Tempere os cubos de acém com sal, alho, cominho e colorau.",
+          "Doure a carne com azeite no fundo da panela de pressão.",
+          "Adicione a cebola picada e refogue até murchar.",
+          "Acrescente água até cobrir a carne, feche a pressão e cozinhe por 25 minutos após o início do chiado.",
+          "Abra a pressão, junte as batatas e as cenouras, feche novamente e cozinhe por mais 8 minutos."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/frango-com-mel-e-especiarias-na-air-fryer",
-          "title": "Frango com mel e especiarias na Air Fryer da Rita Lobo - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-14T02:21:17+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura-na-pressao",
+          "checked_at": "2026-12-16T04:56:53+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-6081-ayu9237.webp",
-          "alt": "Frango com mel e especiarias na Air Fryer"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
+          "bank_id": "6545671",
+          "credit": "Thiago Rebouças",
+          "query": "Carne de Panela com Batata e Cenoura na Pressão"
         },
-        "id": "frango-com-mel-e-especiarias-na-air-fryer-67129dd0"
+        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
       },
       {
-        "nome": "Vagem refogada com cominho, limão e mel",
+        "nome": "Salada Verde com Cenoura Ralada",
         "curso": "entrada",
         "tempo": "15 minutos",
-        "porque": "Adiciona uma porção equilibrada de vegetais com um toque agridoce sofisticado e preparo muito rápido.",
+        "porque": "Garante o frescor e o equilíbrio de vegetais crus para acompanhar o jantar do casal.",
         "tags": [
-          "vegetariano",
-          "rapido",
-          "acompanhamento"
+          "salada",
+          "vegetais",
+          "leve"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "300g de vagem holandesa limpa",
-          "1 colher de chá de mel",
-          "1 colher de sopa de caldo de limão",
-          "1 pitada de cominho em pó",
-          "1 colher de sopa de azeite",
+          "1 maço de folhas verdes higienizadas",
+          "1 cenoura média ralada",
+          "Azeite de oliva",
+          "Suco de limão",
           "Sal a gosto"
         ],
         "preparo": [
-          "Lave bem as vagens e descarte as pontas.",
-          "Aqueça o azeite numa frigideira em fogo médio e adicione as vagens.",
-          "Tempere com o cominho e uma pitada de sal, refogando por cerca de 5 minutos até ficarem macias e crocantes.",
-          "Misture o mel com o caldo de limão e regue por cima das vagens.",
-          "Mexa por mais 1 minuto para incorporar os sabores e sirva logo em seguida."
+          "Rasgue as folhas verdes com as mãos e distribua em uma tigela.",
+          "Espalhe a cenoura ralada por cima das folhas.",
+          "Prepare o molho misturando azeite, suco de limão e sal em uma tigelinha.",
+          "Regue a salada apenas na hora de servir para manter a crocância."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/vagem-refogada-com-cominho-limao-e-mel",
-          "title": "Vagem refogada com cominho, limão e mel - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-14T02:21:17+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
+          "checked_at": "2026-12-16T04:56:54+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-1535-ayu8139.webp",
-          "alt": "Vagem refogada com cominho, limão e mel"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/37081055/pexels-photo-37081055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Salada colorida de legumes mistos com cenouras, feijões e folhas verdes em um prato branco.",
+          "bank_id": "37081055",
+          "credit": "Teguh S",
+          "query": "Salada Verde com Cenoura Ralada"
         },
-        "id": "vagem-refogada-com-cominho-limao-e-mel-bb4a93e6"
+        "id": "salada-verde-com-cenoura-ralada-a4921c7f"
       },
       {
-        "nome": "Chuchu assado com especiarias na Air Fryer",
+        "nome": "Mousse de Limão Prático",
         "curso": "sobremesa",
-        "tempo": "25 minutos",
-        "porque": "Oferece uma alternativa leve, criativa e com especiarias aconchegantes usando a airfryer.",
+        "tempo": "10 minutos",
+        "porque": "Sobremesa clássica, extremamente rápida e refrescante para finalizar a refeição.",
         "tags": [
-          "vegetal",
-          "airfryer",
-          "pratico"
+          "doce",
+          "rapido",
+          "gelado"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 chuchus médios descascados e cortados em cubos",
-          "1 colher de sopa de azeite",
-          "1 pitada de cominho",
-          "1 pitada de canela em pó",
-          "1 dente de alho picado",
-          "Sal a gosto"
+          "1 lata de leite condensado",
+          "1 lata de creme de leite sem soro",
+          "1/2 xícara de chá de suco de limão coado",
+          "Raspas de casca de limão para decorar"
         ],
         "preparo": [
-          "Descasque e corte o chuchu em cubos do mesmo tamanho para assarem por igual.",
-          "Em uma tigela, misture o azeite, o alho, o cominho, a canela e o sal.",
-          "Adicione os cubos de chuchu e misture bem para que fiquem temperados.",
-          "Transfira para o cesto da airfryer a 190°C.",
-          "Deixe assar por cerca de 20 minutos, sacudindo o cesto na metade do tempo até dourar."
+          "Coloque o leite condensado, o creme de leite e o suco de limão no liquidificador.",
+          "Bata em velocidade média por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
+          "Despeje o creme em taças individuais.",
+          "Leve à geladeira por pelo menos 2 horas antes de servir decorado com raspas de limão."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/chuchu-assado-com-especiarias-na-air-fryer",
-          "title": "Chuchu assado com especiarias na Air Fryer da Rita Lobo - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-14T02:21:18+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.receitasnestle.com.br/receitas/mousse-de-limao-pratico",
+          "checked_at": "2026-12-16T04:56:56+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-1647-blog-chuchu-assado-na-af-2500x1664-1-1-1.webp",
-          "alt": "Chuchu assado com especiarias na Air Fryer"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
+          "bank_id": "1893566",
+          "credit": "Valeria Boltneva",
+          "query": "Mousse de Limão Prático"
         },
-        "id": "chuchu-assado-com-especiarias-na-air-fryer-97dfb526"
+        "id": "mousse-de-limao-pratico-efeb81a2"
       }
     ]
   },
