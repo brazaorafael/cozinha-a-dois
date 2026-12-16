@@ -1,126 +1,119 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-16T01:56:43-03:00",
+  "gerado_em": "2026-12-16T17:09:27-03:00",
   "diario": {
     "tipo": "diario",
     "data": "16/12/2026",
     "dia_semana": "quarta",
     "pratos": [
       {
-        "nome": "Estrogonofe de Carne",
+        "nome": "Bife acebolado",
         "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Receita muito apreciada, rápida de frigideira, perfeita para duas pessoas com sobra garantida e excelente equilíbrio de sabor.",
+        "tempo": "20 minutos",
+        "porque": "Clássico rápido, saboroso e perfeito para o dia a dia de um casal, garantindo sobra na medida certa para o almoço individual.",
         "tags": [
           "carne_vermelha",
-          "rapido",
-          "frigideira"
+          "prato_principal",
+          "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de miolo de alcatra em tiras",
-          "200g de cogumelo-de-paris fatiado",
-          "1 caixa de creme de leite fresco",
-          "2 colheres de sopa de catchup",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "Azeite, sal e pimenta-do-reino a gosto"
+          "4 bifes de contrafilé ou alcatra",
+          "2 cebolas grandes cortadas em rodelas",
+          "2 colheres de sopa de manteiga",
+          "1 colher de sopa de azeite",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere as tiras de carne com sal e pimenta-do-reino.",
-          "Doure a carne em uma frigideira grande com azeite em fogo alto, em lotes para não soltar água, e reserve.",
-          "Na mesma frigideira, refogue a cebola, o alho e os cogumelos até dourarem.",
-          "Volte a carne para a frigideira, adicione o catchup e misture bem.",
-          "Incorpore o creme de leite fresco, deixe aquecer sem ferver e sirva em seguida."
+          "Tempere os bifes com sal e pimenta-do-reino a gosto.",
+          "Aqueça uma frigideira grande com o azeite e metade da manteiga em fogo alto.",
+          "Grelhe os bifes por cerca de 2 minutos de cada lado até o ponto desejado e retire.",
+          "Na mesma frigideira, adicione o restante da manteiga e refogue a cebola até dourar.",
+          "Cubra os bifes com as cebolas caramelizadas e sirva em seguida."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/estrogonofe-de-carne",
-          "checked_at": "2026-12-16T04:56:52+00:00"
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/bife-acebolado",
+          "title": "Bife acebolado - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-16T20:09:34+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/29935503/pexels-photo-29935503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Um delicioso prato de estrogonofe de carne com arroz e vegetais servido à mesa.",
-          "bank_id": "29935503",
-          "credit": "khezez  | خزاز",
-          "query": "Estrogonofe de Carne"
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+          "alt": "Bife acebolado"
         },
-        "id": "estrogonofe-de-carne-b437bab9"
+        "id": "bife-acebolado-959638fa"
       },
       {
-        "nome": "Carne de Panela com Batata e Cenoura na Pressão",
+        "nome": "Picadinho oriental em uma panela só",
         "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Prática e rápida na pressão, une carne vermelha macia e legumes nutritivos em uma única panela, ideal para a rotina.",
+        "tempo": "30 minutos",
+        "porque": "Excelente combinação de carne vermelha em tiras com vegetais variados, unindo agilidade, proteína e legumes equilibrados.",
         "tags": [
           "carne_vermelha",
-          "panela_de_pressao",
-          "legumes"
+          "prato_principal",
+          "uma_panela_so"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "800g de acém em cubos",
-          "4 batatas-bolinha cortadas ao meio",
-          "2 cenouras em rodelas grossas",
-          "1 cebola picada",
-          "2 dentes de alho amassados",
-          "1 colher de chá de cominho e colorau",
-          "Azeite, sal e água o suficiente"
+          "400g de contrafilé em tiras",
+          "1 abobrinha em cubos",
+          "1 pimentão vermelho em tiras",
+          "200g de cogumelo-de-paris fatiado",
+          "3 colheres de sopa de molho de soja"
         ],
         "preparo": [
-          "Tempere os cubos de acém com sal, alho, cominho e colorau.",
-          "Doure a carne com azeite no fundo da panela de pressão.",
-          "Adicione a cebola picada e refogue até murchar.",
-          "Acrescente água até cobrir a carne, feche a pressão e cozinhe por 25 minutos após o início do chiado.",
-          "Abra a pressão, junte as batatas e as cenouras, feche novamente e cozinhe por mais 8 minutos."
+          "Corte a carne em tiras e tempere com metade do molho de soja.",
+          "Aqueça uma panela grande ou wok e doure a carne rapidamente, retirando-a em seguida.",
+          "Na mesma panela, refogue o pimentão e os cogumelos até maciarem.",
+          "Adicione a abobrinha e refogue por mais alguns minutos.",
+          "Volte a carne para a panela, misture o restante do molho de soja e aqueça tudo antes de servir."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura-na-pressao",
-          "checked_at": "2026-12-16T04:56:53+00:00"
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/picadinho-oriental-em-uma-panela-so",
+          "title": "Picadinho oriental em uma panela só - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-16T20:09:34+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
-          "bank_id": "6545671",
-          "credit": "Thiago Rebouças",
-          "query": "Carne de Panela com Batata e Cenoura na Pressão"
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-4825-picadinho-oriental-em-uma-panela-so.webp",
+          "alt": "Picadinho oriental em uma panela só"
         },
-        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
+        "id": "picadinho-oriental-em-uma-panela-so-43a9b64c"
       },
       {
         "nome": "Salada Verde com Cenoura Ralada",
         "curso": "entrada",
         "tempo": "15 minutos",
-        "porque": "Garante o frescor e o equilíbrio de vegetais crus para acompanhar o jantar do casal.",
+        "porque": "Entrada leve, refrescante e cheia de fibras para abrir o apetite de forma saudável.",
         "tags": [
-          "salada",
-          "vegetais",
-          "leve"
+          "entrada",
+          "vegetariano",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 maço de folhas verdes higienizadas",
+          "2 xícaras de folhas verdes variadas",
           "1 cenoura média ralada",
-          "Azeite de oliva",
-          "Suco de limão",
-          "Sal a gosto"
+          "Azeite de oliva a gosto",
+          "Sal e limão a gosto"
         ],
         "preparo": [
-          "Rasgue as folhas verdes com as mãos e distribua em uma tigela.",
-          "Espalhe a cenoura ralada por cima das folhas.",
-          "Prepare o molho misturando azeite, suco de limão e sal em uma tigelinha.",
-          "Regue a salada apenas na hora de servir para manter a crocância."
+          "Lave bem e seque as folhas verdes.",
+          "Descasque e rale a cenoura no ralo fino ou grosso.",
+          "Misture as folhas e a cenoura em uma tigela.",
+          "Tempere com azeite, limão e sal momentos antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
-          "checked_at": "2026-12-16T04:56:54+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
+          "checked_at": "2026-12-16T20:09:35+00:00"
         },
         "imagem": {
           "kind": "bank",
@@ -135,31 +128,31 @@
       {
         "nome": "Mousse de Limão Prático",
         "curso": "sobremesa",
-        "tempo": "10 minutos",
-        "porque": "Sobremesa clássica, extremamente rápida e refrescante para finalizar a refeição.",
+        "tempo": "15 minutos",
+        "porque": "Sobremesa clássica, extremamente rápida de liquidificador e que equilibra o jantar com um toque cítrico.",
         "tags": [
+          "sobremesa",
           "doce",
-          "rapido",
-          "gelado"
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
           "1 lata de leite condensado",
-          "1 lata de creme de leite sem soro",
-          "1/2 xícara de chá de suco de limão coado",
-          "Raspas de casca de limão para decorar"
+          "1 lata de creme de leite",
+          "1/2 xícara de suco de limão espremido",
+          "Raspas de limão para decorar"
         ],
         "preparo": [
-          "Coloque o leite condensado, o creme de leite e o suco de limão no liquidificador.",
-          "Bata em velocidade média por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
-          "Despeje o creme em taças individuais.",
+          "Coloque o leite condensado e o creme de leite no liquidificador.",
+          "Adicione o suco de limão aos poucos, batendo sem parar até engrossar.",
+          "Distribua a mistura em taças individuais.",
           "Leve à geladeira por pelo menos 2 horas antes de servir decorado com raspas de limão."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.receitasnestle.com.br/receitas/mousse-de-limao-pratico",
-          "checked_at": "2026-12-16T04:56:56+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/mousse-de-limao-pratico",
+          "checked_at": "2026-12-16T20:09:35+00:00"
         },
         "imagem": {
           "kind": "bank",
