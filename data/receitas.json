@@ -1,35 +1,35 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-16T17:09:27-03:00",
+  "gerado_em": "2026-12-17T14:06:00-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "16/12/2026",
-    "dia_semana": "quarta",
+    "data": "17/12/2026",
+    "dia_semana": "quinta",
     "pratos": [
       {
         "nome": "Bife acebolado",
         "curso": "principal",
-        "tempo": "20 minutos",
-        "porque": "Clássico rápido, saboroso e perfeito para o dia a dia de um casal, garantindo sobra na medida certa para o almoço individual.",
+        "tempo": "15 minutos",
+        "porque": "Clássico brasileiro hiper prático, pronto em 15 minutos, ideal para casal com sobra na medida certa para o almoço seguinte.",
         "tags": [
           "carne_vermelha",
-          "prato_principal",
-          "rapido"
+          "rapido",
+          "classico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "4 bifes de contrafilé ou alcatra",
-          "2 cebolas grandes cortadas em rodelas",
-          "2 colheres de sopa de manteiga",
+          "2 bifes de contrafilé ou alcatra",
+          "1 cebola grande cortada em rodelas",
+          "1 colher de sopa de manteiga",
           "1 colher de sopa de azeite",
           "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino a gosto.",
+          "Tempere os bifes com sal e pimenta-do-reino em ambos os lados.",
           "Aqueça uma frigideira grande com o azeite e metade da manteiga em fogo alto.",
-          "Grelhe os bifes por cerca de 2 minutos de cada lado até o ponto desejado e retire.",
-          "Na mesma frigideira, adicione o restante da manteiga e refogue a cebola até dourar.",
-          "Cubra os bifes com as cebolas caramelizadas e sirva em seguida."
+          "Grele os bifes por cerca de 2 minutos de cada lado até dourarem, retirando-os em seguida.",
+          "Na mesma frigideira, adicione o restante da manteiga e refogue a cebola até ficar macia e dourada.",
+          "Retorne os bifes à frigideira apenas para aquecer com a cebola e sirva em seguida."
         ],
         "fonte": {
           "status": "verified",
@@ -37,7 +37,7 @@
           "title": "Bife acebolado - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-16T20:09:34+00:00"
+          "checked_at": "2026-12-17T17:06:08+00:00"
         },
         "imagem": {
           "kind": "source",
@@ -47,112 +47,114 @@
         "id": "bife-acebolado-959638fa"
       },
       {
-        "nome": "Picadinho oriental em uma panela só",
+        "nome": "Picadinho",
         "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Excelente combinação de carne vermelha em tiras com vegetais variados, unindo agilidade, proteína e legumes equilibrados.",
+        "tempo": "40 minutos",
+        "porque": "Carne vermelha cortada em cubos refogada com bacon e caldo encorpado, perfeita para render uma marmita saborosa no dia seguinte.",
         "tags": [
           "carne_vermelha",
-          "prato_principal",
-          "uma_panela_so"
+          "conforto",
+          "prato_unico"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "400g de contrafilé em tiras",
-          "1 abobrinha em cubos",
-          "1 pimentão vermelho em tiras",
-          "200g de cogumelo-de-paris fatiado",
-          "3 colheres de sopa de molho de soja"
+          "500g de coxão mole em cubos",
+          "50g de bacon em cubos",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "2 colheres de sopa de extrato de tomate",
+          "1 colher de sopa de molho inglês",
+          "Água fervente e sal a gosto"
         ],
         "preparo": [
-          "Corte a carne em tiras e tempere com metade do molho de soja.",
-          "Aqueça uma panela grande ou wok e doure a carne rapidamente, retirando-a em seguida.",
-          "Na mesma panela, refogue o pimentão e os cogumelos até maciarem.",
-          "Adicione a abobrinha e refogue por mais alguns minutos.",
-          "Volte a carne para a panela, misture o restante do molho de soja e aqueça tudo antes de servir."
+          "Em uma panela, doure o bacon na própria gordura e junte os cubos de carne para selar de todos os lados.",
+          "Adicione a cebola e o alho, refogando até que fiquem transparentes.",
+          "Incorpore o extrato de tomate e o molho inglês, misturando bem.",
+          "Cubra com água fervente, tampe a panela e deixe cozinhar em fogo baixo até a carne ficar macia.",
+          "Ajuste o sal se necessário e sirva quente."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/picadinho-oriental-em-uma-panela-so",
-          "title": "Picadinho oriental em uma panela só - Panelinha",
+          "url": "https://panelinha.com.br/receita/picadinho",
+          "title": "Picadinho - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-16T20:09:34+00:00"
+          "checked_at": "2026-12-17T17:06:08+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-4825-picadinho-oriental-em-uma-panela-so.webp",
-          "alt": "Picadinho oriental em uma panela só"
+          "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
+          "alt": "Picadinho"
         },
-        "id": "picadinho-oriental-em-uma-panela-so-43a9b64c"
+        "id": "picadinho-6ec22b52"
       },
       {
-        "nome": "Salada Verde com Cenoura Ralada",
+        "nome": "Salada de Folhas Verdes com Tomate",
         "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Entrada leve, refrescante e cheia de fibras para abrir o apetite de forma saudável.",
+        "tempo": "10 minutos",
+        "porque": "Entrada leve, refrescante e cheia de vegetais para equilibrar a refeição rica em carne vermelha.",
         "tags": [
-          "entrada",
           "vegetariano",
+          "fresco",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 xícaras de folhas verdes variadas",
-          "1 cenoura média ralada",
-          "Azeite de oliva a gosto",
-          "Sal e limão a gosto"
+          "2 xícaras de mix de folhas verdes higienizadas",
+          "1 tomate italiano cortado em gomos",
+          "2 colheres de sopa de azeite de oliva",
+          "1 colher de sopa de suco de limão",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Lave bem e seque as folhas verdes.",
-          "Descasque e rale a cenoura no ralo fino ou grosso.",
-          "Misture as folhas e a cenoura em uma tigela.",
-          "Tempere com azeite, limão e sal momentos antes de servir."
+          "Lave e seque bem as folhas verdes.",
+          "Disponha as folhas em uma travessa e distribua os gomos de tomate por cima.",
+          "Em uma tigelinha, emulsione o azeite, o suco de limão e o sal.",
+          "Regue a salada com o molho momentos antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
-          "checked_at": "2026-12-16T20:09:35+00:00"
+          "suggested_url": "https://www.panelinha.com.br/receita/salada-de-folhas-verdes-com-tomate",
+          "checked_at": "2026-12-17T17:06:08+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/37081055/pexels-photo-37081055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Salada colorida de legumes mistos com cenouras, feijões e folhas verdes em um prato branco.",
-          "bank_id": "37081055",
-          "credit": "Teguh S",
-          "query": "Salada Verde com Cenoura Ralada"
+          "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
+          "bank_id": "806361",
+          "credit": "Ronmar Lacamiento",
+          "query": "Salada de Folhas Verdes com Tomate"
         },
-        "id": "salada-verde-com-cenoura-ralada-a4921c7f"
+        "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
       },
       {
         "nome": "Mousse de Limão Prático",
         "curso": "sobremesa",
         "tempo": "15 minutos",
-        "porque": "Sobremesa clássica, extremamente rápida de liquidificador e que equilibra o jantar com um toque cítrico.",
+        "porque": "Sobremesa clássica de preparo extremamente rápido, ideal para encerrar o jantar com um toque cítrico.",
         "tags": [
-          "sobremesa",
           "doce",
-          "rapido"
+          "gelado",
+          "sobremesa"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
           "1 lata de leite condensado",
           "1 lata de creme de leite",
-          "1/2 xícara de suco de limão espremido",
-          "Raspas de limão para decorar"
+          "1/2 xícara de chá de suco de limão espremido"
         ],
         "preparo": [
-          "Coloque o leite condensado e o creme de leite no liquidificador.",
-          "Adicione o suco de limão aos poucos, batendo sem parar até engrossar.",
-          "Distribua a mistura em taças individuais.",
-          "Leve à geladeira por pelo menos 2 horas antes de servir decorado com raspas de limão."
+          "No liquidificador, coloque o leite condensado e o creme de leite.",
+          "Com o liquidificador ligado, adicione o suco de limão aos poucos até engrossar.",
+          "Bata por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
+          "Distribua em taças individuais e leve à geladeira por pelo menos 2 horas antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/mousse-de-limao-pratico",
-          "checked_at": "2026-12-16T20:09:35+00:00"
+          "suggested_url": "https://www.receitasnestle.com.br/receitas/mousse-de-limao-simples",
+          "checked_at": "2026-12-17T17:06:12+00:00"
         },
         "imagem": {
           "kind": "bank",
