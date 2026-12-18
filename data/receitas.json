@@ -1,160 +1,166 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-17T14:06:00-03:00",
+  "gerado_em": "2026-12-18T13:37:35-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "17/12/2026",
-    "dia_semana": "quinta",
+    "data": "18/12/2026",
+    "dia_semana": "sexta",
     "pratos": [
       {
-        "nome": "Bife acebolado",
+        "nome": "Estrogonofe de carne",
         "curso": "principal",
-        "tempo": "15 minutos",
-        "porque": "Clássico brasileiro hiper prático, pronto em 15 minutos, ideal para casal com sobra na medida certa para o almoço seguinte.",
+        "tempo": "30 minutos",
+        "porque": "Prato clássico e super prático, ideal para casal jovem, com carne vermelha macia e molho cremoso que rende perfeitamente para o almoço individual do dia seguinte.",
         "tags": [
-          "carne_vermelha",
+          "carne",
           "rapido",
-          "classico"
+          "jantar"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "2 bifes de contrafilé ou alcatra",
-          "1 cebola grande cortada em rodelas",
-          "1 colher de sopa de manteiga",
-          "1 colher de sopa de azeite",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino em ambos os lados.",
-          "Aqueça uma frigideira grande com o azeite e metade da manteiga em fogo alto.",
-          "Grele os bifes por cerca de 2 minutos de cada lado até dourarem, retirando-os em seguida.",
-          "Na mesma frigideira, adicione o restante da manteiga e refogue a cebola até ficar macia e dourada.",
-          "Retorne os bifes à frigideira apenas para aquecer com a cebola e sirva em seguida."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-acebolado",
-          "title": "Bife acebolado - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-17T17:06:08+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife acebolado"
-        },
-        "id": "bife-acebolado-959638fa"
-      },
-      {
-        "nome": "Picadinho",
-        "curso": "principal",
-        "tempo": "40 minutos",
-        "porque": "Carne vermelha cortada em cubos refogada com bacon e caldo encorpado, perfeita para render uma marmita saborosa no dia seguinte.",
-        "tags": [
-          "carne_vermelha",
-          "conforto",
-          "prato_unico"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de coxão mole em cubos",
-          "50g de bacon em cubos",
+          "500g de miolo de alcatra em tiras",
+          "200g de cogumelos-de-paris fatiados",
+          "1 caixa de creme de leite fresco",
+          "2 colheres de sopa de extrato de tomate",
           "1 cebola picada",
           "2 dentes de alho picados",
-          "2 colheres de sopa de extrato de tomate",
-          "1 colher de sopa de molho inglês",
-          "Água fervente e sal a gosto"
+          "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Em uma panela, doure o bacon na própria gordura e junte os cubos de carne para selar de todos os lados.",
-          "Adicione a cebola e o alho, refogando até que fiquem transparentes.",
-          "Incorpore o extrato de tomate e o molho inglês, misturando bem.",
-          "Cubra com água fervente, tampe a panela e deixe cozinhar em fogo baixo até a carne ficar macia.",
-          "Ajuste o sal se necessário e sirva quente."
+          "Tempere as tiras de carne com sal e pimenta-do-reino.",
+          "Em uma frigideira grande com azeite, doure a carne em etapas para não juntar água e reserve.",
+          "Na mesma panela, refogue a cebola, o alho e os cogumelos até dourarem.",
+          "Adicione o extrato de tomate e devolva a carne à panela.",
+          "Incorpore o creme de leite fresco, deixe aquecer sem ferver e sirva em seguida."
         ],
         "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/picadinho",
-          "title": "Picadinho - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-17T17:06:08+00:00"
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.panelinha.com.br/receita/Estrogonofe-de-carne",
+          "checked_at": "2026-12-18T16:37:45+00:00"
         },
         "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
-          "alt": "Picadinho"
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/29935503/pexels-photo-29935503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Um delicioso prato de estrogonofe de carne com arroz e vegetais servido à mesa.",
+          "bank_id": "29935503",
+          "credit": "khezez  | خزاز",
+          "query": "Estrogonofe de carne"
         },
-        "id": "picadinho-6ec22b52"
+        "id": "estrogonofe-de-carne-b437bab9"
       },
       {
-        "nome": "Salada de Folhas Verdes com Tomate",
+        "nome": "Carne de panela com batata e cenoura na pressão",
+        "curso": "principal",
+        "tempo": "45 minutos",
+        "porque": "Receita extremamente prática de panela única que une proteína bovina, carboidrato e vegetais de forma equilibrada, com ótima sobra para o almoço.",
+        "tags": [
+          "panela_de_pressao",
+          "carne",
+          "almoco"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "700g de acém em pedaços médios",
+          "4 batatas-bolinha cortadas ao meio",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "2 xícaras de chá de água",
+          "Azeite, sal e cheiro-verde a gosto"
+        ],
+        "preparo": [
+          "Na panela de pressão, doure a cebola e o alho em um fio de azeite.",
+          "Adicione os pedaços de acém e sele de todos os lados.",
+          "Acrescente a água, tampe a panela e cozinhe por 25 minutos após pegar pressão.",
+          "Espere a pressão sair, abra a panela e junte as batatas e as cenouras.",
+          "Cozinhe sem pressão até os legumes ficarem macios e finalize com cheiro-verde."
+        ],
+        "fonte": {
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.panelinha.com.br/receita/Carne-de-panela-com-batata-e-cenoura-na-pressao",
+          "checked_at": "2026-12-18T16:37:46+00:00"
+        },
+        "imagem": {
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
+          "bank_id": "6545671",
+          "credit": "Thiago Rebouças",
+          "query": "Carne de panela com batata e cenoura na pressão"
+        },
+        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
+      },
+      {
+        "nome": "Salada Verde com Cenoura Ralada",
         "curso": "entrada",
         "tempo": "10 minutos",
-        "porque": "Entrada leve, refrescante e cheia de vegetais para equilibrar a refeição rica em carne vermelha.",
+        "porque": "Uma entrada leve, fresca e crocante para equilibrar a refeição rica em carne vermelha, feita em poucos minutos.",
         "tags": [
-          "vegetariano",
-          "fresco",
+          "salada",
+          "leve",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 xícaras de mix de folhas verdes higienizadas",
-          "1 tomate italiano cortado em gomos",
+          "1 maço de folhas verdes higienizadas (alface ou rúcula)",
+          "1 cenoura média ralada",
           "2 colheres de sopa de azeite de oliva",
           "1 colher de sopa de suco de limão",
           "Sal a gosto"
         ],
         "preparo": [
-          "Lave e seque bem as folhas verdes.",
-          "Disponha as folhas em uma travessa e distribua os gomos de tomate por cima.",
-          "Em uma tigelinha, emulsione o azeite, o suco de limão e o sal.",
-          "Regue a salada com o molho momentos antes de servir."
+          "Lave e seque bem as folhas verdes, rasgando-as grosseiramente se necessário.",
+          "Descasque e rale a cenoura no ralo grosso.",
+          "Em uma tigela grande, misture as folhas e a cenoura ralada.",
+          "Tempere com o azeite, o suco de limão e o sal momentos antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/salada-de-folhas-verdes-com-tomate",
-          "checked_at": "2026-12-17T17:06:08+00:00"
+          "suggested_url": "https://www.panelinha.com.br/receita/Salada-Verde-com-Cenoura-Ralada",
+          "checked_at": "2026-12-18T16:37:47+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
-          "bank_id": "806361",
-          "credit": "Ronmar Lacamiento",
-          "query": "Salada de Folhas Verdes com Tomate"
+          "url": "https://images.pexels.com/photos/37081055/pexels-photo-37081055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Salada colorida de legumes mistos com cenouras, feijões e folhas verdes em um prato branco.",
+          "bank_id": "37081055",
+          "credit": "Teguh S",
+          "query": "Salada Verde com Cenoura Ralada"
         },
-        "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
+        "id": "salada-verde-com-cenoura-ralada-a4921c7f"
       },
       {
         "nome": "Mousse de Limão Prático",
         "curso": "sobremesa",
         "tempo": "15 minutos",
-        "porque": "Sobremesa clássica de preparo extremamente rápido, ideal para encerrar o jantar com um toque cítrico.",
+        "porque": "Sobremesa rápida, refrescante e muito amada pelos brasileiros, usando ingredientes acessíveis e sem complicações.",
         "tags": [
           "doce",
-          "gelado",
-          "sobremesa"
+          "sobremesa",
+          "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
           "1 lata de leite condensado",
-          "1 lata de creme de leite",
-          "1/2 xícara de chá de suco de limão espremido"
+          "1 caixa de creme de leite",
+          "1/2 xícara de chá de suco de limão coado",
+          "Raspas de casca de limão para decorar"
         ],
         "preparo": [
-          "No liquidificador, coloque o leite condensado e o creme de leite.",
-          "Com o liquidificador ligado, adicione o suco de limão aos poucos até engrossar.",
-          "Bata por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
-          "Distribua em taças individuais e leve à geladeira por pelo menos 2 horas antes de servir."
+          "No liquidificador, adicione o leite condensado, o creme de leite e o suco de limão.",
+          "Bata por cerca de 3 minutos até obter uma mistura homogênea e levemente consistente.",
+          "Distribua o creme em taças individuais ou em uma travessa.",
+          "Leve à geladeira por pelo menos 2 horas antes de servir.",
+          "Decore com as raspas de limão por cima."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.receitasnestle.com.br/receitas/mousse-de-limao-simples",
-          "checked_at": "2026-12-17T17:06:12+00:00"
+          "suggested_url": "https://www.receitasnestle.com.br/receitas/mousse-de-limao-pratico",
+          "checked_at": "2026-12-18T16:37:49+00:00"
         },
         "imagem": {
           "kind": "bank",
