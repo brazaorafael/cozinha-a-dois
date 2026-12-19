@@ -7047,5 +7047,27 @@
     ],
     "data": "14/12/2026",
     "fonte_status": "unverified"
+  },
+  {
+    "id": "carne-de-panela-com-batata-e-cenoura-8776ef46",
+    "titulo": "Carne de panela com batata e cenoura",
+    "tags": [
+      "carne_vermelha",
+      "legumes",
+      "panela_de_pressao"
+    ],
+    "data": "19/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "receita-simples-de-legumes-assados-na-air-fryer-041dd603",
+    "titulo": "Receita Simples de Legumes Assados na Air Fryer",
+    "tags": [
+      "vegetais",
+      "airfryer",
+      "saudavel"
+    ],
+    "data": "19/12/2026",
+    "fonte_status": "unverified"
   }
 ]
