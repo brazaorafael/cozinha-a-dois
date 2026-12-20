@@ -7069,5 +7069,17 @@
     ],
     "data": "19/12/2026",
     "fonte_status": "unverified"
+  },
+  {
+    "id": "picadinho-de-carne-3c3a27cc",
+    "titulo": "Picadinho de Carne",
+    "tags": [
+      "principal",
+      "carne_vermelha",
+      "almoco",
+      "conforto"
+    ],
+    "data": "20/12/2026",
+    "fonte_status": "verified"
   }
 ]

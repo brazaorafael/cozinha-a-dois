@@ -1,162 +1,165 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-19T12:42:09-03:00",
+  "gerado_em": "2026-12-20T12:57:27-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "19/12/2026",
-    "dia_semana": "sábado",
+    "data": "20/12/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Bife acebolado",
+        "nome": "Picadinho de Carne",
         "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Clássico brasileiro rápido, perfeito para o jantar de um casal, garantindo carne vermelha de preparo simples e com sobras práticas.",
+        "tempo": "40 minutos",
+        "porque": "Carne vermelha suculenta com molho rústico encorpado, perfeita para o jantar do casal com sobra garantida para o almoço.",
         "tags": [
+          "principal",
           "carne_vermelha",
-          "rapido",
-          "pratico"
+          "almoco",
+          "conforto"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "4 bifes de contrafilé ou alcatra",
-          "2 cebolas grandes cortadas em rodelas",
-          "2 colheres de sopa de azeite",
-          "1 colher de sopa de manteiga",
-          "1 colher de sopa de vinagre",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino a gosto.",
-          "Aqueça uma frigideira grande com o azeite e a manteiga em fogo alto.",
-          "Grele os bifes rapidamente de cada lado para dourar e reserve em um prato.",
-          "Na mesma frigideira, refogue as rodelas de cebola até dourarem, adicionando o vinagre para deglacear.",
-          "Retorne os bifes à frigideira apenas para aquecer e sirva cobertos com a cebola."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-acebolado",
-          "title": "Bife acebolado - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-19T15:42:17+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife acebolado"
-        },
-        "id": "bife-acebolado-959638fa"
-      },
-      {
-        "nome": "Carne de panela com batata e cenoura",
-        "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Excelente opção reconfortante e prática com carne vermelha e legumes integrados, gerando porções generosas que rendem o almoço do dia seguinte.",
-        "tags": [
-          "carne_vermelha",
-          "legumes",
-          "panela_de_pressao"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "800g de coxão mole em cubos grandes",
-          "2 batatas cortadas em quatro",
-          "2 cenouras em rodelas grossas",
+          "500g de coxão mole em cubos",
+          "100g de bacon em cubos",
           "1 cebola picada",
           "2 dentes de alho picados",
-          "2 xícaras de chá de água",
-          "Azeite, sal e cheiro-verde a gosto"
+          "2 colheres de sopa de extrato de tomate",
+          "1 colher de sopa de molho inglês",
+          "Sal e pimenta-do-reino a gosto",
+          "Água fervente"
         ],
         "preparo": [
-          "Doure a cebola e o alho no azeite em uma panela de pressão.",
-          "Adicione a carne e refogue até perder o tom avermelhado.",
-          "Acrescente a água, tampe a panela e cozinhe por 25 minutos após pegar pressão.",
-          "Abra a pressão, junte as batatas e as cenouras, e cozinhe sem pressão até os legumes ficarem macios.",
-          "Finalize com cheiro-verde picado e sirva quente."
+          "Em uma panela, doure o bacon na própria gordura e retire.",
+          "Na mesma panela, sele a carne em pequenos lotes para não juntar água.",
+          "Junte a cebola e o alho, refogando até murchar.",
+          "Adicione o extrato de tomate, o molho inglês, o bacon reservado e cubra com água fervente.",
+          "Deixe cozinhar em fogo médio com a panela semitampada até a carne ficar macia e o molho encorpar."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura",
-          "title": "Carne de panela com batata e cenoura - Panelinha",
+          "url": "https://panelinha.com.br/receita/picadinho",
+          "title": "Picadinho - Panelinha",
           "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-19T15:42:17+00:00"
+          "confidence": 0.42,
+          "checked_at": "2026-12-20T15:57:36+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7414-carne-de-panela.webp",
-          "alt": "Carne de panela com batata e cenoura"
+          "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
+          "alt": "Picadinho de Carne"
         },
-        "id": "carne-de-panela-com-batata-e-cenoura-8776ef46"
+        "id": "picadinho-de-carne-3c3a27cc"
       },
       {
-        "nome": "Receita Simples de Legumes Assados na Air Fryer",
-        "curso": "entrada",
-        "tempo": "20 minutos",
-        "porque": "Ótima guarnição rica em vegetais para acompanhar qualquer grelhado de carne vermelha, pronta em poucos minutos na airfryer.",
+        "nome": "Lombinho com Abóbora e Cebola",
+        "curso": "principal",
+        "tempo": "45 minutos",
+        "porque": "Excelente variação de proteína saborosa assada junto com abóbora, unindo carne e vegetais de forma muito prática no forno.",
         "tags": [
-          "vegetais",
-          "airfryer",
-          "saudavel"
+          "principal",
+          "forno",
+          "pratico",
+          "comida_caseira"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de lombo suíno em bifes ou pedaços",
+          "300g de abóbora japonesa em cubos",
+          "1 cebola em fatias",
+          "2 colheres de sopa de azeite",
+          "Sal, pimenta-do-reino e alecrim a gosto"
+        ],
+        "preparo": [
+          "Pré-aqueça o forno a 200°C.",
+          "Disponha o lombo, a abóbora em cubos e a cebola fatiada em uma assadeira.",
+          "Tempere tudo com azeite, sal, pimenta-do-reino e alecrim.",
+          "Misture bem os vegetais e envolva o lombo com os temperos.",
+          "Leve ao forno por cerca de 35 minutos, ou até que a abóbora esteja macia e a carne cozida."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/lombinho-com-abobora-e-cebola",
+          "title": "Lombinho com abóbora e cebola - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-20T15:57:36+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-5657-blog-ayu7374.webp",
+          "alt": "Lombinho com Abóbora e Cebola"
+        },
+        "id": "lombinho-com-abobora-e-cebola-41b7b5ca"
+      },
+      {
+        "nome": "Salada de Folhas Verdes com Tomate",
+        "curso": "entrada",
+        "tempo": "15 minutos",
+        "porque": "Entrada fresca e leve, abrindo a refeição com excelente equilíbrio de vegetais crus e rápidos de preparar.",
+        "tags": [
+          "entrada",
+          "vegetariano",
+          "rapido",
+          "salada"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 abobrinha em cubos",
-          "1 cenoura em rodelas finas",
-          "1 pimentão em tiras",
-          "1 colher de sopa de azeite",
-          "Sal, pimenta e ervas finas a gosto"
+          "1 maço de alface lavada e rasgada",
+          "2 tomates maduros picados",
+          "Azeite de oliva a gosto",
+          "Sal e vinagre a gosto"
         ],
         "preparo": [
-          "Higienize e corte todos os legumes no tamanho desejado.",
-          "Em um recipiente, misture os legumes com o azeite, o sal, a pimenta e as ervas.",
-          "Coloque na cesta da Airfryer pré-aquecida a 190°C.",
-          "Deixe assar por cerca de 15 minutos, sacudindo a cesta na metade do tempo para dourar por igual."
+          "Lave bem as folhas de alface e rasgue-as em pedaços menores.",
+          "Corte os tomates em cubos ou gomos.",
+          "Disponha a alface e o tomate em uma tigela grande.",
+          "Tempere com sal, vinagre e azeite de oliva minutos antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.receitasnestle.com.br/receitas/receita-simples-de-legumes-assados-na-air-fryer",
-          "checked_at": "2026-12-19T15:42:19+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br/receita/188448-salada-de-folhas-verdes.html",
+          "checked_at": "2026-12-20T15:57:37+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/14537687/pexels-photo-14537687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Um delicioso filé de salmão grelhado com legumes assados servido em um prato branco.",
-          "bank_id": "14537687",
-          "credit": "Cristian Mihaila",
-          "query": "Receita Simples de Legumes Assados na Air Fryer"
+          "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
+          "bank_id": "806361",
+          "credit": "Ronmar Lacamiento",
+          "query": "Salada de Folhas Verdes com Tomate"
         },
-        "id": "receita-simples-de-legumes-assados-na-air-fryer-041dd603"
+        "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
       },
       {
         "nome": "Mousse de Limão Prático",
         "curso": "sobremesa",
         "tempo": "10 minutos",
-        "porque": "Sobremesa clássica, extremamente rápida de liquidificador e que utiliza ingredientes acessíveis, ideal para fechar o jantar.",
+        "porque": "Sobremesa rápida, refrescante e com ingredientes acessíveis, ideal para finalizar o jantar a dois.",
         "tags": [
           "sobremesa",
           "doce",
-          "rapido"
+          "facil",
+          "gelado"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
           "1 lata de leite condensado",
-          "1 caixa de creme de leite",
+          "1 caixinha de creme de leite",
           "1/2 xícara de chá de suco de limão espremido",
           "Raspas de limão para decorar"
         ],
         "preparo": [
-          "Coloque o leite condensado, o creme de leite e o suco de limão no liquidificador.",
-          "Bata em velocidade média por cerca de 3 minutos até obter um creme homogêneo e consistente.",
-          "Despeje a mistura em taças individuais ou em uma travessa.",
-          "Leve à geladeira por pelo menos 2 horas antes de servir decorado com as raspas de limão."
+          "No liquidificador, adicione o leite condensado e o creme de leite.",
+          "Com o liquidificador ligado, despeje o suco de limão aos poucos até engrossar.",
+          "Bata por cerca de 2 minutos até obter uma mistura homogênea e cremosa.",
+          "Transfira para taças individuais, decore com raspas de limão e leve à geladeira por 30 minutos antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://tudogostoso.com.br/receita/11440-mousse-de-limao-rapido.html",
-          "checked_at": "2026-12-19T15:42:20+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br/receita/18021-mousse-de-limao-rapido.html",
+          "checked_at": "2026-12-20T15:57:38+00:00"
         },
         "imagem": {
           "kind": "bank",
