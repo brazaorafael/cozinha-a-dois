@@ -7081,5 +7081,60 @@
     ],
     "data": "20/12/2026",
     "fonte_status": "verified"
+  },
+  {
+    "id": "frango-xadrez-f69e7ec1",
+    "titulo": "Frango Xadrez",
+    "tags": [
+      "frango",
+      "vegetais",
+      "pratico"
+    ],
+    "data": "20/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "sobrecoxa-de-frango-com-salsao-tomilho-e-laranja-3673f324",
+    "titulo": "Sobrecoxa de frango com salsão, tomilho e laranja",
+    "tags": [
+      "frango",
+      "forno",
+      "aromatico"
+    ],
+    "data": "20/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "omelete-de-forno-com-mandioquinha-e-alho-poro-31eb3178",
+    "titulo": "Omelete de forno com mandioquinha e alho-poró",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "conforto"
+    ],
+    "data": "20/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "bolo-de-banana-simples-ac751042",
+    "titulo": "Bolo de banana simples",
+    "tags": [
+      "doce",
+      "caseiro",
+      "fruta"
+    ],
+    "data": "20/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "roseta-de-peixe-grelhada-c1060704",
+    "titulo": "Roseta de peixe grelhada",
+    "tags": [
+      "peixe",
+      "leve",
+      "rapido"
+    ],
+    "data": "20/12/2026",
+    "fonte_status": "verified"
   }
 ]
