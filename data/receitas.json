@@ -1,175 +1,171 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-20T22:29:47-03:00",
+  "gerado_em": "2026-12-21T17:04:19-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "20/12/2026",
-    "dia_semana": "domingo",
+    "data": "21/12/2026",
+    "dia_semana": "segunda",
     "pratos": [
       {
-        "nome": "Picadinho de Carne",
+        "nome": "Carne de panela com batata e cenoura",
         "curso": "principal",
-        "tempo": "40 minutos",
-        "porque": "Carne vermelha suculenta com molho rústico encorpado, perfeita para o jantar do casal com sobra garantida para o almoço.",
+        "tempo": "50 minutos",
+        "porque": "Clássico reconfortante de carne vermelha, com preparo prático na pressão, excelente equilíbrio nutricional e ótima sobra para o almoço individual.",
         "tags": [
-          "principal",
           "carne_vermelha",
-          "almoco",
-          "conforto"
+          "prato_principal",
+          "almoco"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de coxão mole em cubos",
-          "100g de bacon em cubos",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "2 colheres de sopa de extrato de tomate",
-          "1 colher de sopa de molho inglês",
-          "Sal e pimenta-do-reino a gosto",
-          "Água fervente"
+          "500g de acém em cubos",
+          "4 batatas-bolinha",
+          "2 cenouras",
+          "1 cebola",
+          "2 dentes de alho",
+          "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Em uma panela, doure o bacon na própria gordura e retire.",
-          "Na mesma panela, sele a carne em pequenos lotes para não juntar água.",
-          "Junte a cebola e o alho, refogando até murchar.",
-          "Adicione o extrato de tomate, o molho inglês, o bacon reservado e cubra com água fervente.",
-          "Deixe cozinhar em fogo médio com a panela semitampada até a carne ficar macia e o molho encorpar."
+          "Tempere a carne com sal e pimenta-do-reino.",
+          "Doure a carne em uma panela de pressão com um fio de azeite.",
+          "Acrescente a cebola e o alho picados, refogando até murchar.",
+          "Adicione água quente até cobrir, tampe a panela e cozinhe por 30 minutos após pegar pressão.",
+          "Junte as batatas e as cenouras cortadas, cozinhando sem pressão até ficarem macias."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/picadinho",
-          "title": "Picadinho - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 0.42,
-          "checked_at": "2026-12-20T15:57:36+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
-          "alt": "Picadinho de Carne"
-        },
-        "id": "picadinho-de-carne-3c3a27cc"
-      },
-      {
-        "nome": "Lombinho com Abóbora e Cebola",
-        "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Excelente variação de proteína saborosa assada junto com abóbora, unindo carne e vegetais de forma muito prática no forno.",
-        "tags": [
-          "principal",
-          "forno",
-          "pratico",
-          "comida_caseira"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de lombo suíno em bifes ou pedaços",
-          "300g de abóbora japonesa em cubos",
-          "1 cebola em fatias",
-          "2 colheres de sopa de azeite",
-          "Sal, pimenta-do-reino e alecrim a gosto"
-        ],
-        "preparo": [
-          "Pré-aqueça o forno a 200°C.",
-          "Disponha o lombo, a abóbora em cubos e a cebola fatiada em uma assadeira.",
-          "Tempere tudo com azeite, sal, pimenta-do-reino e alecrim.",
-          "Misture bem os vegetais e envolva o lombo com os temperos.",
-          "Leve ao forno por cerca de 35 minutos, ou até que a abóbora esteja macia e a carne cozida."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/lombinho-com-abobora-e-cebola",
-          "title": "Lombinho com abóbora e cebola - Panelinha",
+          "url": "https://panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura",
+          "title": "Carne de panela com batata e cenoura - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-20T15:57:36+00:00"
+          "checked_at": "2026-12-21T20:04:28+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-5657-blog-ayu7374.webp",
-          "alt": "Lombinho com Abóbora e Cebola"
+          "url": "https://i.panelinha.com.br/i1/bk-7414-carne-de-panela.webp",
+          "alt": "Carne de panela com batata e cenoura"
         },
-        "id": "lombinho-com-abobora-e-cebola-41b7b5ca"
+        "id": "carne-de-panela-com-batata-e-cenoura-8776ef46"
       },
       {
-        "nome": "Salada de Folhas Verdes com Tomate",
+        "nome": "Bife acebolado",
+        "curso": "principal",
+        "tempo": "20 minutos",
+        "porque": "Refeição rápida, focada em carne vermelha com alta preferência, pronta em poucos minutos e perfeita para o dia a dia a dois.",
+        "tags": [
+          "carne_vermelha",
+          "rapido",
+          "prato_principal"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "2 bifes de contrafilé ou coxão duro",
+          "1 cebola grande em rodelas",
+          "1 colher de sopa de azeite",
+          "Sal e pimenta-do-reino moída na hora a gosto"
+        ],
+        "preparo": [
+          "Tempere os bifes com sal e pimenta-do-reino dos dois lados.",
+          "Aqueça uma frigideira em fogo alto com o azeite.",
+          "Grele os bifes por cerca de 2 minutos de cada vez até o ponto desejado e retire.",
+          "Na mesma frigideira, refogue as rodelas de cebola até dourarem.",
+          "Cubra os bifes com a cebola refogada e sirva em seguida."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/bife-acebolado",
+          "title": "Bife acebolado - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-21T20:04:28+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+          "alt": "Bife acebolado"
+        },
+        "id": "bife-acebolado-959638fa"
+      },
+      {
+        "nome": "Salada Verde com Cenoura Ralada",
         "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Entrada fresca e leve, abrindo a refeição com excelente equilíbrio de vegetais crus e rápidos de preparar.",
+        "tempo": "10 minutos",
+        "porque": "Entrada leve, refrescante e cheia de vegetais crus para equilibrar o cardápio da refeição.",
         "tags": [
           "entrada",
-          "vegetariano",
-          "rapido",
+          "vegetais",
           "salada"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 maço de alface lavada e rasgada",
-          "2 tomates maduros picados",
-          "Azeite de oliva a gosto",
-          "Sal e vinagre a gosto"
+          "2 xícaras de folhas verdes variadas higienizadas",
+          "1 cenoura pequena ralada",
+          "1 colher de sopa de azeite",
+          "Sal e suco de limão a gosto"
         ],
         "preparo": [
-          "Lave bem as folhas de alface e rasgue-as em pedaços menores.",
-          "Corte os tomates em cubos ou gomos.",
-          "Disponha a alface e o tomate em uma tigela grande.",
-          "Tempere com sal, vinagre e azeite de oliva minutos antes de servir."
+          "Lave bem e rasgue as folhas verdes se necessário.",
+          "Descasque e rale a cenoura no ralo grosso.",
+          "Misture as folhas e a cenoura em uma tigela.",
+          "Tempere com azeite, limão e sal na hora de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/188448-salada-de-folhas-verdes.html",
-          "checked_at": "2026-12-20T15:57:37+00:00"
+          "suggested_url": "https://www.panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
+          "checked_at": "2026-12-21T20:04:29+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
-          "bank_id": "806361",
-          "credit": "Ronmar Lacamiento",
-          "query": "Salada de Folhas Verdes com Tomate"
+          "url": "https://images.pexels.com/photos/37081055/pexels-photo-37081055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Salada colorida de legumes mistos com cenouras, feijões e folhas verdes em um prato branco.",
+          "bank_id": "37081055",
+          "credit": "Teguh S",
+          "query": "Salada Verde com Cenoura Ralada"
         },
-        "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
+        "id": "salada-verde-com-cenoura-ralada-a4921c7f"
       },
       {
-        "nome": "Mousse de Limão Prático",
+        "nome": "Bolo de banana simples",
         "curso": "sobremesa",
-        "tempo": "10 minutos",
-        "porque": "Sobremesa rápida, refrescante e com ingredientes acessíveis, ideal para finalizar o jantar a dois.",
+        "tempo": "40 minutos",
+        "porque": "Sobremesa caseira e prática que aproveita ingredientes comuns, perfeita para acompanhar um café a dois.",
         "tags": [
           "sobremesa",
           "doce",
-          "facil",
-          "gelado"
+          "facil"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
-          "1 lata de leite condensado",
-          "1 caixinha de creme de leite",
-          "1/2 xícara de chá de suco de limão espremido",
-          "Raspas de limão para decorar"
+          "3 bananas maduras",
+          "2 xícaras de farinha de trigo",
+          "1 xícara de açúcar",
+          "2 ovos",
+          "1/2 xícara de óleo",
+          "1 colher de sopa de fermento em pó"
         ],
         "preparo": [
-          "No liquidificador, adicione o leite condensado e o creme de leite.",
-          "Com o liquidificador ligado, despeje o suco de limão aos poucos até engrossar.",
-          "Bata por cerca de 2 minutos até obter uma mistura homogênea e cremosa.",
-          "Transfira para taças individuais, decore com raspas de limão e leve à geladeira por 30 minutos antes de servir."
+          "Amasse duas bananas e corte a última em rodelas.",
+          "Em uma tigela, misture os ovos, o óleo e o açúcar.",
+          "Adicione as bananas amassadas e a farinha de trigo, mexendo bem.",
+          "Incorpore o fermento em pó delicadamente por último.",
+          "Despeje em uma assadeira untada, decore com as rodelas de banana e leve ao forno pré-aquecido a 180°C por 30 minutos."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.tudogostoso.com.br/receita/18021-mousse-de-limao-rapido.html",
-          "checked_at": "2026-12-20T15:57:38+00:00"
+          "suggested_url": "https://www.panelinha.com.br/receita/bolo-de-banana-simples",
+          "checked_at": "2026-12-21T20:04:30+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
-          "bank_id": "1893566",
-          "credit": "Valeria Boltneva",
-          "query": "Mousse de Limão Prático"
+          "url": "https://images.pexels.com/photos/4114126/pexels-photo-4114126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Visão de cima de uma banana descascada e outra com casca em um prato branco, destacando a alimentação saudável.",
+          "bank_id": "4114126",
+          "credit": "alleksana",
+          "query": "Bolo de banana simples"
         },
-        "id": "mousse-de-limao-pratico-efeb81a2"
+        "id": "bolo-de-banana-simples-ac751042"
       }
     ]
   },
