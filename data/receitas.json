@@ -1,74 +1,34 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-21T17:04:19-03:00",
+  "gerado_em": "2026-12-22T14:51:14-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "21/12/2026",
-    "dia_semana": "segunda",
+    "data": "22/12/2026",
+    "dia_semana": "terça",
     "pratos": [
       {
-        "nome": "Carne de panela com batata e cenoura",
-        "curso": "principal",
-        "tempo": "50 minutos",
-        "porque": "Clássico reconfortante de carne vermelha, com preparo prático na pressão, excelente equilíbrio nutricional e ótima sobra para o almoço individual.",
-        "tags": [
-          "carne_vermelha",
-          "prato_principal",
-          "almoco"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de acém em cubos",
-          "4 batatas-bolinha",
-          "2 cenouras",
-          "1 cebola",
-          "2 dentes de alho",
-          "Azeite, sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Tempere a carne com sal e pimenta-do-reino.",
-          "Doure a carne em uma panela de pressão com um fio de azeite.",
-          "Acrescente a cebola e o alho picados, refogando até murchar.",
-          "Adicione água quente até cobrir, tampe a panela e cozinhe por 30 minutos após pegar pressão.",
-          "Junte as batatas e as cenouras cortadas, cozinhando sem pressão até ficarem macias."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura",
-          "title": "Carne de panela com batata e cenoura - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-21T20:04:28+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7414-carne-de-panela.webp",
-          "alt": "Carne de panela com batata e cenoura"
-        },
-        "id": "carne-de-panela-com-batata-e-cenoura-8776ef46"
-      },
-      {
-        "nome": "Bife acebolado",
+        "nome": "Bife Acebolado",
         "curso": "principal",
         "tempo": "20 minutos",
-        "porque": "Refeição rápida, focada em carne vermelha com alta preferência, pronta em poucos minutos e perfeita para o dia a dia a dois.",
+        "porque": "Clássico da carne vermelha, prático, rápido e perfeito para o jantar do casal, com ótima sobra para o almoço individual.",
         "tags": [
           "carne_vermelha",
           "rapido",
-          "prato_principal"
+          "facil",
+          "grelhado"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
-          "2 bifes de contrafilé ou coxão duro",
-          "1 cebola grande em rodelas",
+          "2 bifes de contrafilé",
+          "1 cebola grande cortada em rodelas",
           "1 colher de sopa de azeite",
-          "Sal e pimenta-do-reino moída na hora a gosto"
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino dos dois lados.",
+          "Tempere os bifes de contrafilé com sal e pimenta-do-reino a gosto.",
           "Aqueça uma frigideira em fogo alto com o azeite.",
-          "Grele os bifes por cerca de 2 minutos de cada vez até o ponto desejado e retire.",
-          "Na mesma frigideira, refogue as rodelas de cebola até dourarem.",
+          "Grele os bifes por cerca de 2 minutos de cada lado até o ponto desejado e retire-os.",
+          "Na mesma frigideira, adicione as rodelas de cebola e refogue até dourarem.",
           "Cubra os bifes com a cebola refogada e sirva em seguida."
         ],
         "fonte": {
@@ -77,43 +37,86 @@
           "title": "Bife acebolado - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-21T20:04:28+00:00"
+          "checked_at": "2026-12-22T17:51:21+00:00"
         },
         "imagem": {
           "kind": "source",
           "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife acebolado"
+          "alt": "Bife Acebolado"
         },
         "id": "bife-acebolado-959638fa"
+      },
+      {
+        "nome": "Carne de Panela com Batata e Cenoura na Pressão",
+        "curso": "principal",
+        "tempo": "45 minutos",
+        "porque": "Prato reconfortante, focado em carne vermelha macia e legumes nutritivos cozidos juntos de forma prática para render ótimas marmitas.",
+        "tags": [
+          "carne_vermelha",
+          "pressao",
+          "conforto",
+          "legumes"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de acém em cubos",
+          "2 batatas médias cortadas em pedaços",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada",
+          "2 colheres de sopa de tempero caseiro"
+        ],
+        "preparo": [
+          "Doure a cebola e a carne em cubos na panela de pressão com um fio de azeite.",
+          "Adicione o tempero caseiro e refogue bem.",
+          "Acrescente água até cobrir parcialmente a carne, feche a pressão e cozinhe por 25 minutos.",
+          "Abra a panela, adicione as batatas e as cenouras.",
+          "Cozinhe sem pressão até os legumes ficarem macios e o caldo encorpar."
+        ],
+        "fonte": {
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://www.panelinha.com.br/receita/Carne-de-panela-com-batata-e-cenoura-na-pressão",
+          "checked_at": "2026-12-22T17:51:21+00:00"
+        },
+        "imagem": {
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
+          "bank_id": "6545671",
+          "credit": "Thiago Rebouças",
+          "query": "Carne de Panela com Batata e Cenoura na Pressão"
+        },
+        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
       },
       {
         "nome": "Salada Verde com Cenoura Ralada",
         "curso": "entrada",
         "tempo": "10 minutos",
-        "porque": "Entrada leve, refrescante e cheia de vegetais crus para equilibrar o cardápio da refeição.",
+        "porque": "Garante o equilíbrio de vegetais crus e frescos para iniciar a refeição de forma leve e saudável.",
         "tags": [
           "entrada",
           "vegetais",
-          "salada"
+          "fresco",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 xícaras de folhas verdes variadas higienizadas",
-          "1 cenoura pequena ralada",
-          "1 colher de sopa de azeite",
+          "1 maço de folhas verdes higienizadas",
+          "1 cenoura média ralada",
+          "Azeite a gosto",
           "Sal e suco de limão a gosto"
         ],
         "preparo": [
-          "Lave bem e rasgue as folhas verdes se necessário.",
-          "Descasque e rale a cenoura no ralo grosso.",
-          "Misture as folhas e a cenoura em uma tigela.",
-          "Tempere com azeite, limão e sal na hora de servir."
+          "Lave bem e rasgue as folhas verdes em uma tigela.",
+          "Adicione a cenoura ralada por cima das folhas.",
+          "Tempere com sal, suco de limão e azeite momentos antes de servir.",
+          "Misture delicadamente e sirva como entrada."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
-          "checked_at": "2026-12-21T20:04:29+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br",
+          "checked_at": "2026-12-22T17:51:22+00:00"
         },
         "imagem": {
           "kind": "bank",
@@ -126,46 +129,43 @@
         "id": "salada-verde-com-cenoura-ralada-a4921c7f"
       },
       {
-        "nome": "Bolo de banana simples",
+        "nome": "Mousse de Limão Prático",
         "curso": "sobremesa",
-        "tempo": "40 minutos",
-        "porque": "Sobremesa caseira e prática que aproveita ingredientes comuns, perfeita para acompanhar um café a dois.",
+        "tempo": "15 minutos",
+        "porque": "Uma sobremesa rápida, refrescante e muito fácil de preparar com ingredientes acessíveis.",
         "tags": [
           "sobremesa",
           "doce",
+          "rapido",
           "facil"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "3 bananas maduras",
-          "2 xícaras de farinha de trigo",
-          "1 xícara de açúcar",
-          "2 ovos",
-          "1/2 xícara de óleo",
-          "1 colher de sopa de fermento em pó"
+          "1 lata de leite condensado",
+          "1 lata de creme de leite",
+          "1/2 xícara de chá de suco de limão"
         ],
         "preparo": [
-          "Amasse duas bananas e corte a última em rodelas.",
-          "Em uma tigela, misture os ovos, o óleo e o açúcar.",
-          "Adicione as bananas amassadas e a farinha de trigo, mexendo bem.",
-          "Incorpore o fermento em pó delicadamente por último.",
-          "Despeje em uma assadeira untada, decore com as rodelas de banana e leve ao forno pré-aquecido a 180°C por 30 minutos."
+          "Coloque o leite condensado, o creme de leite e o suco de limão no liquidificador.",
+          "Bata por cerca de 3 minutos até obter um creme homogêneo e consistente.",
+          "Despeje em taças individuais ou em uma travessa.",
+          "Leve à geladeira por pelo menos 1 hora antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/bolo-de-banana-simples",
-          "checked_at": "2026-12-21T20:04:30+00:00"
+          "suggested_url": "https://www.tudogostoso.com.br",
+          "checked_at": "2026-12-22T17:51:23+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/4114126/pexels-photo-4114126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Visão de cima de uma banana descascada e outra com casca em um prato branco, destacando a alimentação saudável.",
-          "bank_id": "4114126",
-          "credit": "alleksana",
-          "query": "Bolo de banana simples"
+          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
+          "bank_id": "1893566",
+          "credit": "Valeria Boltneva",
+          "query": "Mousse de Limão Prático"
         },
-        "id": "bolo-de-banana-simples-ac751042"
+        "id": "mousse-de-limao-pratico-efeb81a2"
       }
     ]
   },
