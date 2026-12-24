@@ -1,63 +1,60 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-23T14:45:22-03:00",
+  "gerado_em": "2026-12-24T14:33:53-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "23/12/2026",
-    "dia_semana": "quarta",
+    "data": "24/12/2026",
+    "dia_semana": "quinta",
     "pratos": [
       {
-        "nome": "Picadinho Oriental em Uma Panela Só",
+        "nome": "Bife acebolado",
         "curso": "principal",
-        "tempo": "30 minutos",
-        "porque": "Prático, rico em vegetais e carne vermelha cortada em tiras. Traz um toque especial com shoyu, sendo excelente para garantir sobra saborosa para o almoço individual.",
+        "tempo": "20 minutos",
+        "porque": "Clássico brasileiro rápido, prático e ideal para o dia a dia de um casal, com ótima proporção de proteína.",
         "tags": [
-          "principal",
           "carne_vermelha",
-          "pratico",
-          "comida_caseira"
+          "rapido",
+          "facil"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "2 bifes de contrafilé em tiras (cerca de 300g)",
-          "1 abobrinha em cubos",
-          "1 pimentão em tiras",
-          "1 cebola cortada em cubos",
-          "1/2 xícara de chá de shoyu",
-          "2 colheres de sopa de óleo"
+          "2 bifes de contrafilé",
+          "1 cebola grande em rodelas",
+          "1 colher de sopa de azeite",
+          "Sal a gosto",
+          "Pimenta-do-reino moída na hora a gosto"
         ],
         "preparo": [
-          "Corte os bifes de contrafilé em tiras finas e deixe em temperatura ambiente.",
-          "Lave e corte os legumes (abobrinha, pimentão e cebola) em tamanhos uniformes.",
-          "Aqueça uma panela grande com o óleo e doure a carne rapidamente em fogo alto, retirando em seguida.",
-          "Na mesma panela, refogue a cebola, a abobrinha e o pimentão até ficarem al dente.",
-          "Volte a carne para a panela, adicione o shoyu, misture bem e deixe apurar por 2 minutos antes de servir."
+          "Tempere os bifes com sal e pimenta-do-reino de ambos os lados.",
+          "Aqueça bem uma frigideira com o azeite em fogo alto.",
+          "Doure os bifes por cerca de 2 minutos de cada lado e retire-os.",
+          "Na mesma frigideira, refogue a cebola até ficar macia e dourada.",
+          "Coloque as cebolas por cima dos bifes e sirva em seguida."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/picadinho-oriental-em-uma-panela-so",
-          "title": "Picadinho oriental em uma panela só - Panelinha",
+          "url": "https://panelinha.com.br/receita/bife-acebolado",
+          "title": "Bife acebolado - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-23T17:45:33+00:00"
+          "checked_at": "2026-12-24T17:34:00+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-4825-picadinho-oriental-em-uma-panela-so.webp",
-          "alt": "Picadinho Oriental em Uma Panela Só"
+          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
+          "alt": "Bife acebolado"
         },
-        "id": "picadinho-oriental-em-uma-panela-so-43a9b64c"
+        "id": "bife-acebolado-959638fa"
       },
       {
-        "nome": "Carne de Panela com Batata e Cenoura na Pressão",
+        "nome": "Carne de panela com batata e cenoura na pressão",
         "curso": "principal",
         "tempo": "45 minutos",
-        "porque": "Receita extremamente prática que cozinha a carne bovina e os legumes juntos na pressão, criando um caldo rico que garante uma sobra perfeita e reconfortante.",
+        "porque": "Carne vermelha reconfortante de panela única, perfeita para o jantar do casal com sobra garantida para o almoço do dia seguinte.",
         "tags": [
-          "principal",
           "carne_vermelha",
           "conforto",
-          "panelinha"
+          "almoco_extra"
         ],
         "rende_sobra": true,
         "ingredientes": [
@@ -65,22 +62,22 @@
           "4 batatas-bolinha cortadas ao meio",
           "2 cenouras em rodelas grossas",
           "1 cebola picada",
-          "2 colheres de sopa de extrato de tomate",
+          "2 dentes de alho picados",
           "2 xícaras de chá de água",
           "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Tempere os cubos de acém com sal e pimenta-do-reino a gosto.",
-          "Aqueça a panela de pressão com um fio de azeite e doure a carne de todos os lados.",
-          "Adicione a cebola picada e o extrato de tomate, refogando por mais 2 minutos.",
-          "Junte a água, feche a panela de pressão e cozinhe por 25 minutos após pegar pressão.",
-          "Espere a pressão sair, abra a panela, adicione as batatas e as cenouras, e cozinhe sem pressão por mais 15 minutos até os legumes ficarem macios."
+          "Tempere os cubos de carne com sal e pimenta-do-reino.",
+          "Na panela de pressão, aqueça o azeite e doure a carne de todos os lados.",
+          "Adicione a cebola e o alho, refogando até murchar.",
+          "Junte a água, feche a pressão e cozinhe por 25 minutos após pegar pressão.",
+          "Abra a panela, adicione a batata e a cenoura, e cozinhe sem pressão até os legumes ficarem macios."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura-na-pressao",
-          "checked_at": "2026-12-23T17:45:33+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/carne-de-panela-com-cenoura-e-batata-na-pressao",
+          "checked_at": "2026-12-24T17:34:01+00:00"
         },
         "imagem": {
           "kind": "bank",
@@ -88,93 +85,85 @@
           "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
           "bank_id": "6545671",
           "credit": "Thiago Rebouças",
-          "query": "Carne de Panela com Batata e Cenoura na Pressão"
+          "query": "Carne de panela com batata e cenoura na pressão"
         },
         "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
       },
       {
-        "nome": "Salada Verde com Cenoura Ralada",
+        "nome": "Salada de Folhas Verdes com Tomate",
         "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Uma entrada refrescante, leve e rica em fibras para abrir o apetite e equilibrar a refeição com vegetais crus.",
+        "tempo": "10 minutos",
+        "porque": "Entrada leve e refrescante que equilibra a refeição rica em proteínas e carboidratos.",
         "tags": [
-          "entrada",
-          "vegetariano",
+          "vegetais",
           "rapido",
-          "fresco"
+          "leve"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 maço de folhas verdes (alface ou rúcula)",
-          "1 cenoura média ralada",
-          "2 colheres de sopa de azeite",
-          "1 colher de sopa de vinagre ou suco de limão",
-          "Sal a gosto"
+          "2 xícaras de folhas verdes rasgadas",
+          "1 tomate maduro em gomos",
+          "1 colher de sopa de azeite",
+          "Sal e vinagre a gosto"
         ],
         "preparo": [
-          "Lave bem as folhas verdes e rasgue-as grosseiramente.",
-          "Descasque e rale a cenoura no ralo grosso.",
-          "Misture as folhas e a cenoura em uma tigela grande.",
-          "Tempere com o azeite, o vinagre ou limão e o sal imediatamente antes de servir."
+          "Lave e higienize bem as folhas verdes e os tomates.",
+          "Disponha as folhas em uma travessa e distribua os gomos de tomate por cima.",
+          "Tempere com sal, vinagre e azeite momentos antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
-          "checked_at": "2026-12-23T17:45:34+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/salada-de-folhas-verdes-com-tomate",
+          "checked_at": "2026-12-24T17:34:02+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/37081055/pexels-photo-37081055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Salada colorida de legumes mistos com cenouras, feijões e folhas verdes em um prato branco.",
-          "bank_id": "37081055",
-          "credit": "Teguh S",
-          "query": "Salada Verde com Cenoura Ralada"
+          "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
+          "bank_id": "806361",
+          "credit": "Ronmar Lacamiento",
+          "query": "Salada de Folhas Verdes com Tomate"
         },
-        "id": "salada-verde-com-cenoura-ralada-a4921c7f"
+        "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
       },
       {
-        "nome": "Bolo de Banana Simples",
+        "nome": "Mousse de Limão Prático",
         "curso": "sobremesa",
-        "tempo": "40 minutos",
-        "porque": "Uma sobremesa caseira, aconchegante e perfeita para aproveitar bananas maduras, acompanhando muito bem o café ou finalizando o jantar de forma doce e descomplicada.",
+        "tempo": "15 minutos",
+        "porque": "Sobremesa rápida, refrescante e com ingredientes fáceis de encontrar no supermercado.",
         "tags": [
-          "sobremesa",
           "doce",
           "facil",
-          "caseiro"
+          "gelado"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "3 bananas maduras",
-          "2 ovos",
-          "1/2 xícara de chá de óleo",
-          "1 xícara de chá de açúcar",
-          "1 e 1/2 xícara de chá de farinha de trigo",
-          "1 colher de sopa de fermento em pó"
+          "1 lata de leite condensado",
+          "1 lata de creme de leite",
+          "Suco de 3 limões"
         ],
         "preparo": [
-          "Pré-aqueça o forno a 180°C e unte uma forma pequena com óleo e farinha.",
-          "Amasse duas bananas com um garfo e pique a terceira em rodelas para a decoração.",
-          "Em uma tigela, bata os ovos, o óleo, o açúcar e as bananas amassadas.",
-          "Incorpore a farinha de trigo delicadamente e adicione o fermento por último, misturando com cuidado.",
-          "Despeje na forma, distribua as rodelas de banana por cima e leve ao forno por cerca de 30 minutos."
+          "Esprema o suco dos limões e reserve.",
+          "No liquidificador, coloque o leite condensado e o creme de leite.",
+          "Bata em velocidade média enquanto despeja o suco de limão aos poucos.",
+          "Distribua em taças individuais e leve à geladeira por pelo menos 2 horas antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/bolo-de-banana-simples",
-          "checked_at": "2026-12-23T17:45:35+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/mousse-de-limao-pratico",
+          "checked_at": "2026-12-24T17:34:03+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/4114126/pexels-photo-4114126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Visão de cima de uma banana descascada e outra com casca em um prato branco, destacando a alimentação saudável.",
-          "bank_id": "4114126",
-          "credit": "alleksana",
-          "query": "Bolo de Banana Simples"
+          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
+          "bank_id": "1893566",
+          "credit": "Valeria Boltneva",
+          "query": "Mousse de Limão Prático"
         },
-        "id": "bolo-de-banana-simples-ac751042"
+        "id": "mousse-de-limao-pratico-efeb81a2"
       }
     ]
   },
