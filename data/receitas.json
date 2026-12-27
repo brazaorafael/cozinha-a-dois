@@ -1,35 +1,36 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-24T14:33:53-03:00",
+  "gerado_em": "2026-12-27T14:16:31-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "24/12/2026",
-    "dia_semana": "quinta",
+    "data": "27/12/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
         "nome": "Bife acebolado",
         "curso": "principal",
-        "tempo": "20 minutos",
-        "porque": "Clássico brasileiro rápido, prático e ideal para o dia a dia de um casal, com ótima proporção de proteína.",
+        "tempo": "25 minutos",
+        "porque": "Um clássico reconfortante, rápido e focado na preferência por carne vermelha do casal.",
         "tags": [
           "carne_vermelha",
           "rapido",
-          "facil"
+          "prato_principal"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 bifes de contrafilé",
-          "1 cebola grande em rodelas",
-          "1 colher de sopa de azeite",
+          "2 bifes de contrafilé ou alcatra",
+          "1 cebola média",
+          "2 colheres de sopa de azeite",
           "Sal a gosto",
           "Pimenta-do-reino moída na hora a gosto"
         ],
         "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino de ambos os lados.",
-          "Aqueça bem uma frigideira com o azeite em fogo alto.",
-          "Doure os bifes por cerca de 2 minutos de cada lado e retire-os.",
-          "Na mesma frigideira, refogue a cebola até ficar macia e dourada.",
-          "Coloque as cebolas por cima dos bifes e sirva em seguida."
+          "Tempere os bifes com sal e pimenta-do-reino dos dois lados.",
+          "Corte a cebola em rodelas finas.",
+          "Aqueça metade do azeite numa frigideira em fogo alto e doure os bifes por cerca de 2 minutos de cada lado.",
+          "Retire os bifes e reserve em um prato.",
+          "Na mesma frigideira, adicione o restante do azeite e refogue a cebola até murchar e dourar.",
+          "Volte os bifes para a frigideira apenas para aquecer e sirva com as cebolas por cima."
         ],
         "fonte": {
           "status": "verified",
@@ -37,7 +38,7 @@
           "title": "Bife acebolado - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-24T17:34:00+00:00"
+          "checked_at": "2026-12-27T17:16:40+00:00"
         },
         "imagem": {
           "kind": "source",
@@ -47,123 +48,127 @@
         "id": "bife-acebolado-959638fa"
       },
       {
-        "nome": "Carne de panela com batata e cenoura na pressão",
+        "nome": "Picadinho",
         "curso": "principal",
-        "tempo": "45 minutos",
-        "porque": "Carne vermelha reconfortante de panela única, perfeita para o jantar do casal com sobra garantida para o almoço do dia seguinte.",
+        "tempo": "40 minutos",
+        "porque": "Prato saboroso com carne vermelha que rende sobras perfeitas para o almoço individual do dia seguinte.",
         "tags": [
           "carne_vermelha",
-          "conforto",
-          "almoco_extra"
+          "rende_sobra",
+          "prato_principal"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de acém em cubos grandes",
-          "4 batatas-bolinha cortadas ao meio",
-          "2 cenouras em rodelas grossas",
+          "500g de coxão mole em cubos",
+          "50g de bacon em cubos",
           "1 cebola picada",
           "2 dentes de alho picados",
-          "2 xícaras de chá de água",
-          "Azeite, sal e pimenta-do-reino a gosto"
+          "2 colheres de sopa de extrato de tomate",
+          "Azeite, sal e água o quanto baste"
         ],
         "preparo": [
-          "Tempere os cubos de carne com sal e pimenta-do-reino.",
-          "Na panela de pressão, aqueça o azeite e doure a carne de todos os lados.",
-          "Adicione a cebola e o alho, refogando até murchar.",
-          "Junte a água, feche a pressão e cozinhe por 25 minutos após pegar pressão.",
-          "Abra a panela, adicione a batata e a cenoura, e cozinhe sem pressão até os legumes ficarem macios."
+          "Doure o bacon em sua própria gordura numa panela e reserve.",
+          "Na mesma panela, doure os cubos de carne em pequenas quantidades para não juntar água.",
+          "Acrescente a cebola e o alho, refogando até murchar.",
+          "Adicione o extrato de tomate, o bacon e cubra com água.",
+          "Tampe e deixe cozinhar em fogo baixo até que a carne esteja macia e o caldo encorpado."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/carne-de-panela-com-cenoura-e-batata-na-pressao",
-          "checked_at": "2026-12-24T17:34:01+00:00"
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/picadinho",
+          "title": "Picadinho - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-27T17:16:41+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/6545671/pexels-photo-6545671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Carne assada macia servida com cenouras e batatas em um prato branco.",
-          "bank_id": "6545671",
-          "credit": "Thiago Rebouças",
-          "query": "Carne de panela com batata e cenoura na pressão"
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
+          "alt": "Picadinho"
         },
-        "id": "carne-de-panela-com-batata-e-cenoura-na-pressao-283a9074"
+        "id": "picadinho-6ec22b52"
       },
       {
-        "nome": "Salada de Folhas Verdes com Tomate",
+        "nome": "Vagem refogada com cominho, limão e mel",
         "curso": "entrada",
-        "tempo": "10 minutos",
-        "porque": "Entrada leve e refrescante que equilibra a refeição rica em proteínas e carboidratos.",
+        "tempo": "15 minutos",
+        "porque": "Uma entrada leve, rica em vegetais, com toque agridoce que equilibra o cardápio.",
         "tags": [
-          "vegetais",
-          "rapido",
-          "leve"
+          "vegetariano",
+          "entrada",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 xícaras de folhas verdes rasgadas",
-          "1 tomate maduro em gomos",
-          "1 colher de sopa de azeite",
-          "Sal e vinagre a gosto"
+          "200g de vagem holandesa limpa",
+          "1 colher de sopa de mel",
+          "1 colher de sopa de caldo de limão",
+          "1 pitada de cominho em pó",
+          "1 dente de alho picado",
+          "Azeite e sal a gosto"
         ],
         "preparo": [
-          "Lave e higienize bem as folhas verdes e os tomates.",
-          "Disponha as folhas em uma travessa e distribua os gomos de tomate por cima.",
-          "Tempere com sal, vinagre e azeite momentos antes de servir."
+          "Aqueça um fio de azeite numa frigideira e refogue o alho rapidamente.",
+          "Adicione a vagem holandesa e refogue por cerca de 3 minutos mexendo sempre.",
+          "Tempere com o cominho e uma pitada de sal.",
+          "Misture o mel com o caldo de limão e despeje sobre a vagem.",
+          "Deixe cozinhar por mais 1 minuto até caramelizar levemente e sirva morna."
         ],
         "fonte": {
-          "status": "unverified",
-          "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/salada-de-folhas-verdes-com-tomate",
-          "checked_at": "2026-12-24T17:34:02+00:00"
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/vagem-refogada-com-cominho-limao-e-mel",
+          "title": "Vagem refogada com cominho, limão e mel - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-27T17:16:41+00:00"
         },
         "imagem": {
-          "kind": "bank",
-          "url": "https://images.pexels.com/photos/806361/pexels-photo-806361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Mistura deliciosa de folhas verdes com tomates-cereja e carne servida em um prato branco, perfeita para uma refeição saudável.",
-          "bank_id": "806361",
-          "credit": "Ronmar Lacamiento",
-          "query": "Salada de Folhas Verdes com Tomate"
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-1535-ayu8139.webp",
+          "alt": "Vagem refogada com cominho, limão e mel"
         },
-        "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
+        "id": "vagem-refogada-com-cominho-limao-e-mel-bb4a93e6"
       },
       {
-        "nome": "Mousse de Limão Prático",
+        "nome": "Batata rústica na Air Fryer da Rita Lobo",
         "curso": "sobremesa",
-        "tempo": "15 minutos",
-        "porque": "Sobremesa rápida, refrescante e com ingredientes fáceis de encontrar no supermercado.",
+        "tempo": "30 minutos",
+        "porque": "Nota do curador: embora classificada como acompanhamento na fonte, encaixa-se como carboidrato prático sem fritura para complementar a refeição.",
         "tags": [
-          "doce",
-          "facil",
-          "gelado"
+          "airfryer",
+          "pratico",
+          "acompanhamento"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "1 lata de leite condensado",
-          "1 lata de creme de leite",
-          "Suco de 3 limões"
+          "2 batatas médias",
+          "1 ramo de alecrim",
+          "1 dente de alho amassado",
+          "1 colher de sopa de azeite",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Esprema o suco dos limões e reserve.",
-          "No liquidificador, coloque o leite condensado e o creme de leite.",
-          "Bata em velocidade média enquanto despeja o suco de limão aos poucos.",
-          "Distribua em taças individuais e leve à geladeira por pelo menos 2 horas antes de servir."
+          "Lave bem as batatas e corte em gomos no formato de publicar rústicas com casca.",
+          "Seque bem os pedaços com um pano limpo ou papel-toalha.",
+          "Em uma tigela, misture as batatas com o azeite, o sal, o alecrim e o dente de alho amassado.",
+          "Disponha na cesta da Air Fryer.",
+          "Programe a 200°C por cerca de 25 minutos, sacudindo a cesta na metade do tempo até dourar."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://panelinha.com.br/receita/mousse-de-limao-pratico",
-          "checked_at": "2026-12-24T17:34:03+00:00"
+          "suggested_url": "https://www.panelinha.com.br/receita/Batata-rustica-na-Air-Fryer",
+          "checked_at": "2026-12-27T17:16:42+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
-          "bank_id": "1893566",
-          "credit": "Valeria Boltneva",
-          "query": "Mousse de Limão Prático"
+          "url": "https://images.pexels.com/photos/7961933/pexels-photo-7961933.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Delicioso prato de batatas fritas crocantes, batatas recheadas, pedaços de queijo e molhos em uma mesa de madeira rústica.",
+          "bank_id": "7961933",
+          "credit": "Lucas Andrade",
+          "query": "Batata rústica na Air Fryer da Rita Lobo"
         },
-        "id": "mousse-de-limao-pratico-efeb81a2"
+        "id": "batata-rustica-na-air-fryer-da-rita-lobo-ecda88b4"
       }
     ]
   },
