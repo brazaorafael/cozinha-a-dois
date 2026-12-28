@@ -1,41 +1,5 @@
 [
   {
-    "id": "bifes-de-contrafile-47bd7deb",
-    "titulo": "Bifes de contrafilé",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido",
-      "para_dois"
-    ],
-    "data": "29/07/2026",
-    "fonte_status": "verified"
-  },
-  {
-    "id": "carne-moida-com-cebola-e-pimenta-siria-b33c0200",
-    "titulo": "Carne moída com cebola e pimenta síria",
-    "tags": [
-      "carne_moida",
-      "refogado",
-      "rapido",
-      "rende_sobra"
-    ],
-    "data": "29/07/2026",
-    "fonte_status": "unverified"
-  },
-  {
-    "id": "salada-picadinha-0b2eb76c",
-    "titulo": "Salada picadinha",
-    "tags": [
-      "salada",
-      "vegetais",
-      "rapido",
-      "leve"
-    ],
-    "data": "29/07/2026",
-    "fonte_status": "verified"
-  },
-  {
     "id": "pudim-rapido-de-tapioca-484a6aab",
     "titulo": "Pudim rápido de tapioca",
     "tags": [
@@ -7144,6 +7108,50 @@
       "airfryer",
       "pratico",
       "acompanhamento"
+    ],
+    "data": "27/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "tirinhas-de-frango-com-legumes-8e59df06",
+    "titulo": "Tirinhas de Frango com Legumes",
+    "tags": [
+      "frango",
+      "legumes",
+      "pratico"
+    ],
+    "data": "27/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "picadinho-de-legumes-e-frango-com-batata-doce-ba5aa8d1",
+    "titulo": "Picadinho de legumes e frango com batata doce",
+    "tags": [
+      "frango",
+      "legumes",
+      "equilibrado"
+    ],
+    "data": "27/12/2026",
+    "fonte_status": "unverified"
+  },
+  {
+    "id": "escondidinho-de-frango-cremoso-9977f466",
+    "titulo": "Escondidinho de frango cremoso",
+    "tags": [
+      "frango",
+      "forno",
+      "conforto"
+    ],
+    "data": "27/12/2026",
+    "fonte_status": "verified"
+  },
+  {
+    "id": "salmao-grelhado-com-pure-de-batata-doce-cd5fd5ad",
+    "titulo": "Salmão grelhado com purê de batata-doce",
+    "tags": [
+      "peixe",
+      "grelhado",
+      "saudavel"
     ],
     "data": "27/12/2026",
     "fonte_status": "unverified"

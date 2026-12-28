@@ -1,6 +1,6 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-27T14:16:31-03:00",
+  "gerado_em": "2026-12-27T23:17:23-03:00",
   "diario": {
     "tipo": "diario",
     "data": "27/12/2026",
@@ -174,7 +174,7 @@
   },
   "semanal": {
     "tipo": "semanal",
-    "periodo": "21/12 a 27/12/2026",
+    "periodo": "28/12 a 03/01/2027",
     "dias": [
       {
         "dia": "Segunda",
@@ -183,26 +183,26 @@
             "nome": "Bife acebolado",
             "curso": "principal",
             "tempo": "30 minutos",
-            "porque": "Receita clássica, prática e rápida, com técnica perfeita para a carne ficar macia e a cebola no ponto.",
+            "porque": "Clássico prato com carne vermelha preferida, rápido, prático e ideal para o casal, com sobra na medida certa para o almoço individual do dia seguinte.",
             "tags": [
               "carne_vermelha",
-              "pratico",
-              "rapido"
+              "rapido",
+              "facil"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "4 bifes de contrafilé",
+              "400g de bifes de contrafilé ou alcatra",
               "2 cebolas grandes cortadas em rodelas",
+              "1 colher de sopa de vinagre",
               "2 colheres de sopa de azeite",
-              "Sal a gosto",
-              "Pimenta-do-reino moída na hora a gosto"
+              "Sal e pimenta-do-reino a gosto"
             ],
             "preparo": [
-              "Tempere os bifes com sal e pimenta-do-reino dos dois lados.",
-              "Aqueça bem uma frigideira grande com metade do azeite em fogo alto.",
-              "Grele os bifes por cerca de 2 minutos de cada lado até dourarem e reserve.",
-              "Na mesma frigideira, adicione o restante do azeite e refogue as cebolas até murcharem e dourarem.",
-              "Retorne os bifes para a frigideira junto com as cebolas apenas para aquecer e sirva em seguida."
+              "Tempere os bifes com sal e pimenta-do-reino.",
+              "Aqueça metade do azeite em uma frigideira grande em fogo alto e grelhe os bifes por 2 minutos de cada lado.",
+              "Retire a carne e reserve em um prato.",
+              "Na mesma frigideira, adicione o restante do azeite e refogue as cebolas até dourarem bem.",
+              "Acrescente o vinagre para deglacear o fundo da panela, recoloque os bifes para aquecer e sirva em seguida."
             ],
             "fonte": {
               "status": "verified",
@@ -210,7 +210,7 @@
               "title": "Bife acebolado - Panelinha",
               "domain": "panelinha.com.br",
               "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:07+00:00"
+              "checked_at": "2026-12-28T02:17:43+00:00"
             },
             "imagem": {
               "kind": "source",
@@ -220,76 +220,73 @@
             "id": "bife-acebolado-959638fa"
           },
           {
-            "nome": "Picadinho",
+            "nome": "Tirinhas de Frango com Legumes",
             "curso": "principal",
-            "tempo": "45 minutos",
-            "porque": "Carne vermelha em cubos bem macia, excelente para o jantar a dois com sobra planejada para o almoço individual.",
+            "tempo": "35 minutos",
+            "porque": "Preparo rápido e leve em uma única panela, combinando proteína magra e vegetais frescos de fácil acesso.",
             "tags": [
-              "carne_vermelha",
-              "conforto",
-              "almoco_extra"
+              "frango",
+              "legumes",
+              "pratico"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "500g de coxão mole em cubos",
-              "100g de bacon picado",
-              "1 cebola picada",
-              "2 dentes de alho picados",
-              "2 colheres de sopa de extrato de tomate",
-              "1 colher de sopa de molho inglês",
-              "Água e sal a gosto"
+              "300g de peito de frango cortado em tiras",
+              "1 cenoura cortada em palitos finos",
+              "1 xícara de ervilha torta limpa",
+              "1 talo de salsão fatiado",
+              "2 colheres de sopa de azeite"
             ],
             "preparo": [
-              "Doure o bacon em uma panela grande e retire o excesso de gordura se necessário.",
-              "Adicione a carne em cubos aos poucos para dourar sem soltar muita água.",
-              "Acrescente a cebola e o alho, refogando até que fiquem macios.",
-              "Junte o extrato de tomate, o molho inglês e cubra com água.",
-              "Tampe a panela e deixe cozinhar em fogo baixo até a carne ficar macia e o molho encorpar."
+              "Tempere as tiras de frango com sal a gosto.",
+              "Aqueça o azeite em uma frigideira grande e doure o frango.",
+              "Adicione a cenoura e o salsão, refogando por cerca de 5 minutos.",
+              "Acrescente a ervilha torta e mexa até que todos os legumes fiquem al dente.",
+              "Ajuste os temperos e sirva quente."
             ],
             "fonte": {
               "status": "verified",
-              "url": "https://panelinha.com.br/receita/picadinho",
-              "title": "Picadinho - Panelinha",
-              "domain": "panelinha.com.br",
+              "url": "https://www.receitasnestle.com.br/receitas/tirinhas-de-frango-com-legumes",
+              "title": "Tirinhas de Frango com Legumes",
+              "domain": "receitasnestle.com.br",
               "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:08+00:00"
+              "checked_at": "2026-12-28T02:17:43+00:00"
             },
             "imagem": {
               "kind": "source",
-              "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
-              "alt": "Picadinho"
+              "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/1f417c7c0a3a432bda3e189a2cfa5d88.jpg",
+              "alt": "Tirinhas de Frango com Legumes"
             },
-            "id": "picadinho-6ec22b52"
+            "id": "tirinhas-de-frango-com-legumes-8e59df06"
           },
           {
             "nome": "Salada de Folhas Verdes com Tomate",
             "curso": "entrada",
-            "tempo": "15 minutos",
-            "porque": "Uma entrada leve e fresca para equilibrar a refeição rica em carne vermelha.",
+            "tempo": "10 minutos",
+            "porque": "Entrada leve, fresca e rápida para equilibrar o cardápio.",
             "tags": [
-              "leve",
+              "salada",
               "vegetariano",
               "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 maço de alface lavada e rasgada",
-              "2 tomates italianos cortados em gomos",
-              "Azeite a gosto",
-              "Vinagre a gosto",
+              "1 maço de folhas verdes higienizadas",
+              "2 tomates maduros em gomos",
+              "Azeite de oliva a gosto",
+              "Vinagre balsâmico a gosto",
               "Sal a gosto"
             ],
             "preparo": [
-              "Lave bem e seque as folhas de alface.",
-              "Disponha as folhas em uma travessa.",
-              "Distribua os gomos de tomate por cima.",
-              "Tempere com sal, vinagre e azeite momentos antes de servir."
+              "Rasgue as folhas verdes grosseiramente em uma tigela.",
+              "Distribua os gomos de tomate por cima das folhas.",
+              "Tempere com sal, azeite e vinagre balsâmico imediatamente antes de servir."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
               "suggested_url": "https://www.panelinha.com.br/receita/salada-de-folhas-verdes-com-tomate",
-              "checked_at": "2026-12-21T01:30:08+00:00"
+              "checked_at": "2026-12-28T02:17:44+00:00"
             },
             "imagem": {
               "kind": "bank",
@@ -305,29 +302,30 @@
             "nome": "Mousse de Limão Prático",
             "curso": "sobremesa",
             "tempo": "15 minutos",
-            "porque": "Sobremesa rápida, refrescante e que agrada facilmente.",
+            "porque": "Sobremesa rápida, refrescante e muito apreciada pelo casal.",
             "tags": [
               "doce",
-              "rapido",
+              "facil",
               "gelado"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
               "1 lata de leite condensado",
-              "1 caixa de creme de leite",
-              "1/2 xícara de chá de suco de limão"
+              "1 lata de creme de leite",
+              "1/2 xícara de chá de suco de limão",
+              "Raspas de limão para decorar"
             ],
             "preparo": [
-              "No liquidificador, coloque o leite condensado, o creme de leite e o suco de limão.",
-              "Bata por cerca de 3 minutos até obter uma mistura homogênea e levemente cremosa.",
-              "Despeje em taças individuais ou em uma travessa.",
-              "Leve à geladeira por pelo menos 2 horas antes de servir."
+              "Coloque o leite condensado, o creme de leite e o suco de limão no liquidificador.",
+              "Bata por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
+              "Transfira para taças individuais.",
+              "Leve à geladeira por pelo menos 2 horas antes de servir decorado com raspas de limão."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
               "suggested_url": "https://www.receitasnestle.com.br/receitas/mousse-de-limao-pratico",
-              "checked_at": "2026-12-21T01:30:10+00:00"
+              "checked_at": "2026-12-28T02:17:45+00:00"
             },
             "imagem": {
               "kind": "bank",
@@ -345,132 +343,295 @@
         "dia": "Terça",
         "pratos": [
           {
-            "nome": "Frango Xadrez",
+            "nome": "Carne de panela com batata e cenoura",
             "curso": "principal",
-            "tempo": "30 minutos",
-            "porque": "Prato leve, equilibrado com vegetais crocantes e pronto em menos de 45 minutos.",
+            "tempo": "45 minutos",
+            "porque": "Carne vermelha reconfortante feita na panela de pressão, combinando perfeitamente com legumes e gerando ótimas sobras.",
             "tags": [
-              "frango",
-              "vegetais",
-              "pratico"
+              "carne_vermelha",
+              "pressao",
+              "conforto"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "500g de peito de frango em cubos",
-              "1 pimentão verde em cubos",
-              "1 cebola em cubos",
-              "1 cenoura em rodelas finas",
-              "4 colheres de sopa de molho shoyu",
-              "2 colheres de sopa de amendoim torrado"
+              "500g de paleta ou acém bovino em pedaços",
+              "2 batatas médias cortadas em cubos grandes",
+              "2 cenouras em rodelas grossas",
+              "1 cebola picada",
+              "2 colheres de sopa de extrato de tomate"
             ],
             "preparo": [
-              "Tempere o frango com um pouco de shoyu e reserve.",
-              "Aqueça uma frigideira grande ou wok e doure os cubos de frango, retirando-os em seguida.",
-              "Na mesma panela, refogue a cebola, o pimentão e a cenoura até ficarem al dente.",
-              "Retorne o frango à panela, adicione o restante do shoyu e misture bem.",
-              "Finalize polvilhando o amendoim torrado por cima antes de servir."
+              "Doure a carne na panela de pressão com um fio de azeite.",
+              "Acrescente a cebola e o extrato de tomate, refogando por mais 2 minutos.",
+              "Cubra com água, tampe a pressão e cozinhe por 25 minutos após pegar pressão.",
+              "Espere a pressão sair, abra a panela e adicione a batata e a cenoura.",
+              "Cozinhe sem pressão até os legumes ficarem macios e o caldo engrossar."
             ],
             "fonte": {
               "status": "verified",
-              "url": "https://www.receitasnestle.com.br/receitas/frango-xadrez",
-              "title": "Frango Xadrez: receita original, fácil e muito suculenta",
-              "domain": "receitasnestle.com.br",
+              "url": "https://panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura",
+              "title": "Carne de panela com batata e cenoura - Panelinha",
+              "domain": "panelinha.com.br",
               "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:11+00:00"
+              "checked_at": "2026-12-28T02:17:46+00:00"
             },
             "imagem": {
               "kind": "source",
-              "url": "https://d1uz88p17r663j.cloudfront.net/original/ebd673453e2b23ec1dd42663b280d497_frango-xadrez-receitas-nestle.jpg",
-              "alt": "Frango Xadrez"
+              "url": "https://i.panelinha.com.br/i1/bk-7414-carne-de-panela.webp",
+              "alt": "Carne de panela com batata e cenoura"
             },
-            "id": "frango-xadrez-f69e7ec1"
+            "id": "carne-de-panela-com-batata-e-cenoura-8776ef46"
           },
           {
-            "nome": "Bife com molho de limão e grão-de-bico",
+            "nome": "Picadinho de legumes e frango com batata doce",
             "curso": "principal",
-            "tempo": "25 minutos",
-            "porque": "Praticidade máxima com carne vermelha: bife, acompanhamento e molho feitos na mesma frigideira.",
+            "tempo": "40 minutos",
+            "porque": "Prato altamente equilibrado e colorido, excelente para incorporar vários vegetais de forma prática e saborosa.",
             "tags": [
-              "carne_vermelha",
-              "pratico",
-              "uma_panela"
+              "frango",
+              "legumes",
+              "equilibrado"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 bifes de contrafilé",
-              "1 lata de grão-de-bico escorrido",
-              "1 cebola pequena picada",
-              "Suco e raspas de 1 limão-siciliano",
-              "1 colher de sopa de manteiga",
-              "Azeite, sal e pimenta-do-reino a gosto"
+              "300g de peito de frango em cubos",
+              "1 batata-doce média em cubos",
+              "1 abobrinha pequena picada",
+              "1 tomate picado",
+              "1 pimentão pequeno picado"
             ],
             "preparo": [
-              "Tempere os bifes com sal e pimenta.",
-              "Grele os bifes em uma frigideira com azeite e reserve aquecido.",
-              "Na mesma frigideira, adicione a manteiga e refogue a cebola.",
-              "Junte o grão-de-bico, o suco e as raspas de limão-siciliano, refogando por 3 minutos.",
-              "Sirva o grão-de-bico ao lado dos bifes."
+              "Cozinhe os cubos de batata-doce no vapor ou água até ficarem al dente.",
+              "Em uma panela, doure o frango com temperos a gosto.",
+              "Adicione o tomate e o pimentão, refogando até murchar.",
+              "Acrescente a abobrinha e a batata-doce cozida.",
+              "Misture bem, ajuste o sal e deixe apurar por 5 minutos antes de servir."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/bife-com-molho-de-limao-g-de-bico",
-              "checked_at": "2026-12-21T01:30:11+00:00"
+              "suggested_url": "https://anamariabraga.globo.com/receitas/picadinho-de-legumes-e-frango-com-batata-doce/",
+              "checked_at": "2026-12-28T02:17:48+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/27305268/pexels-photo-27305268.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso bife grelhado em um prato com molho e um pedaço de limão.",
-              "bank_id": "27305268",
-              "credit": "Valeria Boltneva",
-              "query": "Bife com molho de limão e grão-de-bico"
+              "url": "https://images.pexels.com/photos/9213963/pexels-photo-9213963.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Um prato gourmet de frango com legumes salteados e purê de batata-doce, servido em um ambiente rústico.",
+              "bank_id": "9213963",
+              "credit": "Loren Castillo",
+              "query": "Picadinho de legumes e frango com batata doce"
             },
-            "id": "bife-com-molho-de-limao-e-grao-de-bico-9eef5f04"
+            "id": "picadinho-de-legumes-e-frango-com-batata-doce-ba5aa8d1"
           },
           {
-            "nome": "Patê de Atum",
+            "nome": "Patê de Atum Cremoso",
             "curso": "entrada",
             "tempo": "10 minutos",
-            "porque": "Entrada rápida e saborosa para acompanhar torradas.",
+            "porque": "Entrada rápida e saborosa para acompanhar torradas ou pão.",
             "tags": [
-              "frio",
+              "entrada",
               "rapido",
-              "petisco"
+              "facil"
             ],
             "rende_sobra": false,
             "ingredientes": [
               "1 lata de atum escorrido",
               "3 colheres de sopa de maionese",
               "Salsinha picada a gosto",
-              "1 pitada de sal"
+              "Gotas de limão",
+              "Torradas para acompanhar"
             ],
             "preparo": [
               "Em uma tigela, desfie o atum com um garfo.",
-              "Acrescente a maionese e a salsinha picada.",
-              "Misture bem até obter uma pasta cremosa.",
-              "Ajuste o sal e sirva com torradas."
+              "Adicione a maionese, a salsinha e as gotas de limão.",
+              "Misture bem até formar uma pasta cremosa e homogênea.",
+              "Sirva acompanhado de torradas."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/12478-pate-de-atum.html",
-              "checked_at": "2026-12-21T01:30:14+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/11467-pate-de-atum-cremoso.html",
+              "checked_at": "2026-12-28T02:17:49+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/11960540/pexels-photo-11960540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Close-up de wraps gourmet de atum cobertos com alga e ovas em um molho rico.",
-              "bank_id": "11960540",
-              "credit": "Dima Valkov",
-              "query": "Patê de Atum"
+              "url": "https://images.pexels.com/photos/4869427/pexels-photo-4869427.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Um filet de atum gourmet servido sobre purê de batatas com guarnição colorida em um prato branco.",
+              "bank_id": "4869427",
+              "credit": "ROMAN ODINTSOV",
+              "query": "Patê de Atum Cremoso"
             },
-            "id": "pate-de-atum-2e1472c4"
+            "id": "pate-de-atum-cremoso-68d23014"
+          },
+          {
+            "nome": "Bolo de banana simples",
+            "curso": "sobremesa",
+            "tempo": "40 minutos",
+            "porque": "Sobremesa caseira deliciosa e aproveitável para o café.",
+            "tags": [
+              "bolo",
+              "doce",
+              "caseiro"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "3 bananas maduras amassadas",
+              "2 ovos",
+              "1 xícara de açúcar",
+              "1 e 1/2 xícara de farinha de trigo",
+              "1 colher de sopa de fermento em pó"
+            ],
+            "preparo": [
+              "Misture as bananas amassadas com os ovos e o açúcar.",
+              "Incorpore a farinha de trigo aos poucos e mexa bem.",
+              "Adicione o fermento em pó por último, misturando delicadamente.",
+              "Despeje em uma forma untada e enfarinhada.",
+              "Asse em forno preaquecido a 180°C por cerca de 30 minutos."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.tudogostoso.com.br/receita/12435-bolo-de-banana-simples.html",
+              "checked_at": "2026-12-28T02:17:50+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/36509525/pexels-photo-36509525.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Fatia de bolo de banana com cobertura de mirtilo sobre mesa de madeira em um ambiente aconchegante de café.",
+              "bank_id": "36509525",
+              "credit": "Nam Nguyen",
+              "query": "Bolo de banana simples"
+            },
+            "id": "bolo-de-banana-simples-ac751042"
+          }
+        ]
+      },
+      {
+        "dia": "Quarta",
+        "pratos": [
+          {
+            "nome": "Lombinho com abóbora e cebola",
+            "curso": "principal",
+            "tempo": "45 minutos",
+            "porque": "Usa carne suína de forma prática no forno, equilibrando proteína e vegetais com excelente rendimento para as marmitas.",
+            "tags": [
+              "porno",
+              "forno",
+              "pratico"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "500g de lombo de porco em pedaços",
+              "2 xícaras de abóbora japonesa em cubos",
+              "1 xícara de cebolas pérola descascadas",
+              "2 dentes de alho amassados",
+              "1/4 de xícara de vinho branco"
+            ],
+            "preparo": [
+              "Preaqueça o forno a 200°C.",
+              "Disponha o lombo, a abóbora e as cebolas em uma assadeira.",
+              "Tempere com azeite, sal, alho e regue com o vinho branco.",
+              "Cubra com papel-alumínio e leve ao forno por 25 minutos.",
+              "Remova o papel e deixe assar por mais 15 minutos até dourar."
+            ],
+            "fonte": {
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/lombinho-com-abobora-e-cebola",
+              "title": "Lombinho com abóbora e cebola - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-28T02:17:50+00:00"
+            },
+            "imagem": {
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-5657-blog-ayu7374.webp",
+              "alt": "Lombinho com abóbora e cebola"
+            },
+            "id": "lombinho-com-abobora-e-cebola-41b7b5ca"
+          },
+          {
+            "nome": "Escondidinho de frango cremoso",
+            "curso": "principal",
+            "tempo": "45 minutos",
+            "porque": "Receita econômica e reconfortante de frango com ótimo equilíbrio de carboidrato e proteína, pronta em pouco tempo.",
+            "tags": [
+              "frango",
+              "forno",
+              "conforto"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "2 xícaras de purê de batata pronto",
+              "2 xícaras de frango cozido e desfiado",
+              "1/2 xícara de requeijão cremoso",
+              "1/2 xícara de muçarela ralada",
+              "1/2 xícara de molho de tomate"
+            ],
+            "preparo": [
+              "Misture o frango desfiado com o molho de tomate e acerte o sal.",
+              "Em um refratário pequeno, faça uma camada com metade do purê de batata.",
+              "Distribua o frango ao molho e cubra com o requeijão.",
+              "Finalize com o restante do purê e polvilhe a muçarela ralada.",
+              "Leve ao forno preaquecido a 200°C apenas para gratinar por 15 minutos."
+            ],
+            "fonte": {
+              "status": "verified",
+              "url": "https://www.tudoreceitas.com/receita-de-escondidinho-de-frango-cremoso-11119.html",
+              "title": "Receita de Escondidinho de frango cremoso",
+              "domain": "tudoreceitas.com",
+              "confidence": 1.0,
+              "checked_at": "2026-12-28T02:17:51+00:00"
+            },
+            "imagem": {
+              "kind": "source",
+              "url": "https://cdn0.tudoreceitas.com/pt/posts/9/1/1/escondidinho_de_frango_cremoso_11119_orig.jpg",
+              "alt": "Escondidinho de frango cremoso"
+            },
+            "id": "escondidinho-de-frango-cremoso-9977f466"
+          },
+          {
+            "nome": "Salada Verde com Cenoura Ralada",
+            "curso": "entrada",
+            "tempo": "10 minutos",
+            "porque": "Entrada leve, crocante e cheia de vitaminas.",
+            "tags": [
+              "salada",
+              "leve",
+              "rapido"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "1 pacote de mix de folhas verdes",
+              "1 cenoura média ralada",
+              "Azeite de oliva extra virgem",
+              "Sal e limão a gosto"
+            ],
+            "preparo": [
+              "Lave e seque bem as folhas verdes.",
+              "Misture a cenoura ralada junto às folhas em uma travessa.",
+              "Tempere com sal, suco de limão e azeite na hora de servir."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
+              "checked_at": "2026-12-28T02:17:51+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/31789442/pexels-photo-31789442.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Uma vibrante salada de vegetais com cenouras, pepinos e alface em uma tigela de vidro.",
+              "bank_id": "31789442",
+              "credit": "Nuri's Faith",
+              "query": "Salada Verde com Cenoura Ralada"
+            },
+            "id": "salada-verde-com-cenoura-ralada-a4921c7f"
           },
           {
             "nome": "Mousse de Abacate",
             "curso": "sobremesa",
             "tempo": "10 minutos",
-            "porque": "Sobremesa cremosa, rápida e com ingredientes saudáveis.",
+            "porque": "Sobremesa cremosa, rápida e nutritiva.",
             "tags": [
               "doce",
               "facil",
@@ -478,21 +639,21 @@
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 abacate médio maduro",
-              "1 lata de leite condensado",
-              "Suco de 1 limão"
+              "1 abacate maduro",
+              "3 colheres de sopa de açúcar ou adoçante",
+              "Suco de 1 limão",
+              "1 caixinha de creme de leite"
             ],
             "preparo": [
-              "Retire a polpa do abacate e coloque no liquidificador.",
-              "Adicione o leite condensado e o suco de limão.",
-              "Bata até obter um creme liso e homogêneo.",
-              "Distribua em potinhos e leve à geladeira por 30 minutos antes de servir."
+              "Bata todos os ingredientes no liquidificador até obter um creme liso.",
+              "Distribua em tigelinhas individuais.",
+              "Leve à geladeira por 30 minutos antes de servir."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudoreceitas.com/receita-de-mousse-de-abacate-simples-7427.html",
-              "checked_at": "2026-12-21T01:30:15+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/11124-mousse-de-abacate-simples.html",
+              "checked_at": "2026-12-28T02:17:52+00:00"
             },
             "imagem": {
               "kind": "bank",
@@ -507,237 +668,25 @@
         ]
       },
       {
-        "dia": "Quarta",
-        "pratos": [
-          {
-            "nome": "Sobrecoxa de frango com salsão, tomilho e laranja",
-            "curso": "principal",
-            "tempo": "45 minutos",
-            "porque": "Combina o dourado na frigideira com finalização no forno, gerando suculência e um molho aromático incrível.",
-            "tags": [
-              "frango",
-              "forno",
-              "aromatico"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "4 sobrecoxas de frango",
-              "2 talos de salsão em fatias",
-              "Suco e raspas de 1 laranja",
-              "Ramos de tomilho a gosto",
-              "1 pedaço pequeno de gengibre ralado",
-              "Azeite, sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere as sobrecoxas com sal e pimenta-do-reino.",
-              "Doure as sobrecoxas com a pele para baixo em uma frigideira que vá ao forno.",
-              "Adicione o salsão, o gengibre e os ramos de tomilho ao redor do frango.",
-              "Regue com o suco de laranja e junte as raspas.",
-              "Leve ao forno preaquecido a 200°C por cerca de 25 minutos até assar e dourar."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/sobrecoxa-de-frango-com-salsao-tomilho-e-laranja",
-              "checked_at": "2026-12-21T01:30:16+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/40262801/pexels-photo-40262801.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Coxa de frango grelhada de dar água na boca, servida com arroz de açafrão e legumes, guarnecida com uma fatia de laranja.",
-              "bank_id": "40262801",
-              "credit": "Mohammad Fahim",
-              "query": "Sobrecoxa de frango com salsão, tomilho e laranja"
-            },
-            "id": "sobrecoxa-de-frango-com-salsao-tomilho-e-laranja-3673f324"
-          },
-          {
-            "nome": "Omelete de forno com mandioquinha e alho-poró",
-            "curso": "principal",
-            "tempo": "40 minutos",
-            "porque": "Opção sem carne vermelha/frango no meio da semana, rica em vegetais e carboidrato de boa qualidade.",
-            "tags": [
-              "vegetariano",
-              "forno",
-              "conforto"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "6 ovos",
-              "1 mandioquinha média ralada crua",
-              "1 xícara de chá de alho-poró em rodelas",
-              "2 colheres de sopa de azeite",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Em uma tigela, bata bem os ovos com um garfo ou fouet e tempere com sal e pimenta.",
-              "Refogue o alho-poró e a mandioquinha ralada em uma frigideira com azeite por 3 minutos.",
-              "Misture os vegetais refogados aos ovos batidos.",
-              "Despeje em uma travessa untada.",
-              "Asse em forno preaquecido a 180°C por cerca de 30 minutos até firmar e dourar."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/omelete-de-forno-com-mandioquinha-e-alho-poro",
-              "checked_at": "2026-12-21T01:30:17+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/15214139/pexels-photo-15214139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Vista de cima de uma omelete fatiada decorada com ervas frescas e alho, exibindo uma deliciosa fotografia de comida.",
-              "bank_id": "15214139",
-              "credit": "Susanna Marsiglia",
-              "query": "Omelete de forno com mandioquinha e alho-poró"
-            },
-            "id": "omelete-de-forno-com-mandioquinha-e-alho-poro-31eb3178"
-          },
-          {
-            "nome": "Salada Verde com Cenoura Ralada",
-            "curso": "entrada",
-            "tempo": "10 minutos",
-            "porque": "Entrada refrescante, colorida e muito simples de preparar.",
-            "tags": [
-              "leve",
-              "vegetariano",
-              "rapido"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "Folhas de alface e rúcula lavadas",
-              "1 cenoura média ralada",
-              "Azeite, limão e sal a gosto"
-            ],
-            "preparo": [
-              "Rasgue as folhas verdes em uma tigela.",
-              "Acrescente a cenoura ralada por cima.",
-              "Tempere com sal, limão e azeite na hora de servir."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/180295-salada-verde-com-cenoura.html",
-              "checked_at": "2026-12-21T01:30:19+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/37081055/pexels-photo-37081055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Salada colorida de legumes mistos com cenouras, feijões e folhas verdes em um prato branco.",
-              "bank_id": "37081055",
-              "credit": "Teguh S",
-              "query": "Salada Verde com Cenoura Ralada"
-            },
-            "id": "salada-verde-com-cenoura-ralada-a4921c7f"
-          },
-          {
-            "nome": "Bolo de banana simples",
-            "curso": "sobremesa",
-            "tempo": "40 minutos",
-            "porque": "Aproveita ingredientes comuns da despensa para uma sobremesa caseira aconchegante.",
-            "tags": [
-              "doce",
-              "caseiro",
-              "fruta"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "3 bananas maduras amassadas",
-              "2 xícaras de chá de farinha de trigo",
-              "1 xícara de chá de açúcar",
-              "1/2 xícara de chá de óleo",
-              "3 ovos",
-              "1 colher de sopa de fermento em pó"
-            ],
-            "preparo": [
-              "Bata no liquidificador os ovos, o óleo, o açúcar e as bananas amassadas.",
-              "Despeje a mistura em uma tigela e incorpore a farinha de trigo delicadamente.",
-              "Adicione o fermento em pó e misture com cuidado.",
-              "Despeje em uma forma untada e enfarinhada.",
-              "Asse em forno preaquecido a 180°C por 30 minutos."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/2012-bolo-de-banana-simples.html",
-              "checked_at": "2026-12-21T01:30:21+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/4114126/pexels-photo-4114126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Visão de cima de uma banana descascada e outra com casca em um prato branco, destacando a alimentação saudável.",
-              "bank_id": "4114126",
-              "credit": "alleksana",
-              "query": "Bolo de banana simples"
-            },
-            "id": "bolo-de-banana-simples-ac751042"
-          }
-        ]
-      },
-      {
         "dia": "Quinta",
         "pratos": [
-          {
-            "nome": "Roseta de peixe grelhada",
-            "curso": "principal",
-            "tempo": "20 minutos",
-            "porque": "Única refeição com peixe da semana, apresentada em formato prático que mantém o interior super úmido.",
-            "tags": [
-              "peixe",
-              "leve",
-              "rapido"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "2 filés de pescada em formato de roseta",
-              "1 colher de sopa de azeite",
-              "Sal e pimenta-do-reino a gosto",
-              "Gomos de limão para servir"
-            ],
-            "preparo": [
-              "Tempere os filés de peixe com sal e pimenta-do-reino.",
-              "Aqueça uma frigideira antiaderente com azeite em fogo médio.",
-              "Coloque as rosetas de peixe com cuidado na frigideira.",
-              "Grele por cerca de 4 a 5 minutos de cada lado até dourarem levemente.",
-              "Sirva imediatamente acompanhado de gomos de limão."
-            ],
-            "fonte": {
-              "status": "verified",
-              "url": "https://panelinha.com.br/receita/roseta-de-peixe-grelhada",
-              "title": "Roseta de peixe grelhada - Panelinha",
-              "domain": "panelinha.com.br",
-              "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:21+00:00"
-            },
-            "imagem": {
-              "kind": "source",
-              "url": "https://i.panelinha.com.br/i1/bk-9282-manga-grelhada-para-servir-com-pratos-salgados.webp",
-              "alt": "Roseta de peixe grelhada"
-            },
-            "id": "roseta-de-peixe-grelhada-c1060704"
-          },
           {
             "nome": "Bife acebolado",
             "curso": "principal",
             "tempo": "30 minutos",
-            "porque": "Clássico reconfortante de carne vermelha para garantir energia no jantar.",
+            "porque": "Aproveitando a sobra planejada do início da semana para garantir praticidade total no almoço ou jantar.",
             "tags": [
               "carne_vermelha",
               "pratico",
-              "rapido"
+              "aproveitamento"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "4 bifes de contrafilé",
-              "2 cebolas em rodelas",
-              "2 colheres de sopa de azeite",
-              "Sal e pimenta-do-reino a gosto"
+              "Sobra dos bifes acebolados preparados na segunda-feira"
             ],
             "preparo": [
-              "Tempere os bifes com sal e pimenta.",
-              "Aqueça o azeite na frigideira em fogo alto.",
-              "Grele os bifes rapidamente de cada lado e reserve.",
-              "Refogue as cebolas na mesma frigideira até caramelizarem levemente.",
-              "Coloque as cebolas sobre os bifes e sirva."
+              "Aqueça os bifes e as cebolas em uma frigideira em fogo baixo com um pingo de água para não ressecar.",
+              "Sirva acompanhado de arroz fresco."
             ],
             "fonte": {
               "status": "verified",
@@ -745,7 +694,7 @@
               "title": "Bife acebolado - Panelinha",
               "domain": "panelinha.com.br",
               "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:21+00:00"
+              "checked_at": "2026-12-28T02:17:53+00:00"
             },
             "imagem": {
               "kind": "source",
@@ -755,81 +704,114 @@
             "id": "bife-acebolado-959638fa"
           },
           {
-            "nome": "Salada de Pepino ao Murro",
+            "nome": "Carne de panela com batata e cenoura",
+            "curso": "principal",
+            "tempo": "20 minutos",
+            "porque": "Aproveitamento inteligente da carne de panela feita na terça-feira, mantendo a refeição saborosa e rápida.",
+            "tags": [
+              "carne_vermelha",
+              "pratico",
+              "reaproveitamento"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "Sobra da carne de panela com legumes de terça-feira"
+            ],
+            "preparo": [
+              "Transfira a sobra da carne com legumes para uma panela pequena.",
+              "Adicione duas colheres de sopa de água, tampe e aqueça em fogo médio por 10 minutos até borbulhar.",
+              "Sirva quente."
+            ],
+            "fonte": {
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura",
+              "title": "Carne de panela com batata e cenoura - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-28T02:17:53+00:00"
+            },
+            "imagem": {
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-7414-carne-de-panela.webp",
+              "alt": "Carne de panela com batata e cenoura"
+            },
+            "id": "carne-de-panela-com-batata-e-cenoura-8776ef46"
+          },
+          {
+            "nome": "Salada de pepino ao murro",
             "curso": "entrada",
             "tempo": "15 minutos",
-            "porque": "Entrada oriental refrescante e crocante.",
+            "porque": "Entrada refrescante, crocante e com toque oriental simples.",
             "tags": [
-              "leve",
-              "vegetariano",
-              "fresco"
+              "salada",
+              "fresco",
+              "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
               "2 pepinos japoneses",
+              "1 colher de chá de sal",
               "1 colher de sopa de vinagre de arroz",
-              "1 colher de chá de óleo de gergelim",
-              "Sal a gosto"
+              "1 fio de óleo de gergelim torrado"
             ],
             "preparo": [
-              "Lave os pepinos e dê leves batidas neles com a lateral de uma faca larga (ou rolo) até racharem.",
+              "Lave os pepinos e dê leves batidas neles com a lateral de uma faca grande até racharem.",
               "Corte os pepinos em pedaços diagonais.",
-              "Tempere com sal, vinagre de arroz e óleo de gergelim.",
-              "Sirva gelado."
+              "Tempere com o sal, o vinagre e o óleo de gergelim, deixando curtir por 5 minutos antes de servir."
             ],
             "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.tudoreceitas.com/receita-de-salada-de-pepino-ao-murro-10255.html",
-              "checked_at": "2026-12-21T01:30:22+00:00"
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/salada-de-pepino-ao-murro",
+              "title": "Salada de pepino ao murro - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-28T02:17:53+00:00"
             },
             "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/34298925/pexels-photo-34298925.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Deliciosa salada mista com rabanetes, pepinos e folhas verdes. Perfeita para uma alimentação saudável.",
-              "bank_id": "34298925",
-              "credit": "Jonathan Borba",
-              "query": "Salada de Pepino ao Murro"
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-7071-ayu2245-1.webp",
+              "alt": "Salada de pepino ao murro"
             },
-            "id": "salada-de-pepino-ao-murro-9af70f10"
+            "id": "salada-de-pepino-ao-murro-c8a0527d"
           },
           {
-            "nome": "Mousse de Chocolate de 3 Ingredientes",
+            "nome": "Frutas Assadas com Farofa Doce Crocante e Iogurte",
             "curso": "sobremesa",
-            "tempo": "15 minutos",
-            "porque": "Sobremesa prática e sofisticada com poucos ingredientes.",
+            "tempo": "25 minutos",
+            "porque": "Sobremesa equilibrada que utiliza frutas de forma aconchegante e saborosa.",
             "tags": [
-              "doce",
-              "chocolate",
-              "facil"
+              "frutas",
+              "forno",
+              "doce"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "200g de chocolate meio amargo derretido",
-              "3 claras em neve",
-              "1 lata de creme de leite sem soro"
+              "2 bananas ou maçãs picadas",
+              "2 colheres de sopa de aveia",
+              "1 colher de chá de açúcar mascavo",
+              "1 pote de iogurte natural"
             ],
             "preparo": [
-              "Derreta o chocolate em banho-maria ou no micro-ondas.",
-              "Misture o creme de leite sem soro ao chocolate derretido.",
-              "Incorpore as claras em neve delicadamente com movimentos de baixo para cima.",
-              "Coloque em taças e leve à geladeira por 3 horas."
+              "Coloque as frutas picadas em um refratário pequeno.",
+              "Misture a aveia com o açúcar mascavo e polvilhe por cima das frutas.",
+              "Asse em forno a 180°C por 15 minutos até dourar a farofinha.",
+              "Sirvam morno acompanhado de iogurte natural."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/188849-mousse-de-chocolate-de-3-ingredientes.html",
-              "checked_at": "2026-12-21T01:30:24+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/frutas-assadas-com-farofa-doce-crocante-e-iogurte",
+              "checked_at": "2026-12-28T02:17:54+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/11287582/pexels-photo-11287582.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Deliciosa mousse de chocolate em camadas em um copo de vidro transparente com raspas de chocolate, ao lado dos ingredientes.",
-              "bank_id": "11287582",
-              "credit": "Harish .P",
-              "query": "Mousse de Chocolate de 3 Ingredientes"
+              "url": "https://images.pexels.com/photos/15801885/pexels-photo-15801885.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Delicie-se com esta tigela de iogurte coberta com frutas vermelhas frescas, granola e hortelã em um impressionante prato vermelho.",
+              "bank_id": "15801885",
+              "credit": "Eduardo Krajan",
+              "query": "Frutas Assadas com Farofa Doce Crocante e Iogurte"
             },
-            "id": "mousse-de-chocolate-de-3-ingredientes-b195dd05"
+            "id": "frutas-assadas-com-farofa-doce-crocante-e-iogurt-e21cc1ac"
           }
         ]
       },
@@ -837,154 +819,145 @@
         "dia": "Sexta",
         "pratos": [
           {
-            "nome": "Picadinho",
+            "nome": "Lombinho com abóbora e cebola",
             "curso": "principal",
-            "tempo": "45 minutos",
-            "porque": "Carne vermelha saborosa e suculenta para fechar a semana com praticidade.",
+            "tempo": "20 minutos",
+            "porque": "Reaproveitamento prático do lombo assado na quarta-feira para uma refeição rápida de sexta-feira.",
             "tags": [
-              "carne_vermelha",
-              "conforto",
-              "tradicional"
+              "porco",
+              "pratico",
+              "reaproveitamento"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "500g de coxão mole em cubos",
-              "100g de bacon",
-              "1 cebola picada",
-              "2 dentes de alho",
-              "Extrato de tomate e molho inglês a gosto"
+              "Sobra do lombinho com abóbora da quarta-feira"
             ],
             "preparo": [
-              "Doure o bacon e reserve a gordura para selar a carne em cubos.",
-              "Acrescente a cebola e o alho picados, refogando bem.",
-              "Adicione o extrato de tomate, o molho inglês e cubra com água.",
-              "Cozinhe em fogo baixo até a carne desmanchar levemente no molho encorpado."
+              "Coloque a sobra do lombo e da abóbora em um refratário.",
+              "Cubra com papel-alumínio e aqueça no forno a 180°C por 15 minutos.",
+              "Sirva imediatamente."
             ],
             "fonte": {
               "status": "verified",
-              "url": "https://panelinha.com.br/receita/picadinho",
-              "title": "Picadinho - Panelinha",
+              "url": "https://panelinha.com.br/receita/lombinho-com-abobora-e-cebola",
+              "title": "Lombinho com abóbora e cebola - Panelinha",
               "domain": "panelinha.com.br",
               "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:24+00:00"
+              "checked_at": "2026-12-28T02:17:54+00:00"
             },
             "imagem": {
               "kind": "source",
-              "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
-              "alt": "Picadinho"
+              "url": "https://i.panelinha.com.br/i1/bk-5657-blog-ayu7374.webp",
+              "alt": "Lombinho com abóbora e cebola"
             },
-            "id": "picadinho-6ec22b52"
+            "id": "lombinho-com-abobora-e-cebola-41b7b5ca"
           },
           {
-            "nome": "Frango Xadrez",
+            "nome": "Escondidinho de frango cremoso",
             "curso": "principal",
-            "tempo": "30 minutos",
-            "porque": "Prato colorido, rápido e excelente para aproveitar ingredientes versáteis.",
+            "tempo": "20 minutos",
+            "porque": "Sobra planejada do escondidinho para garantir praticidade na sexta-feira à noite.",
             "tags": [
               "frango",
               "pratico",
-              "rapido"
+              "reaproveitamento"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "500g de peito de frango em cubos",
-              "Pimentão, cebola e cenoura picados",
-              "Molho shoyu e amendoim a gosto"
+              "Sobra do escondidinho de frango da quarta-feira"
             ],
             "preparo": [
-              "Doure o frango temperado em uma panela grande.",
-              "Acrescente os vegetais e refogue mantendo a crocância.",
-              "Adicione o shoyu, misture bem e finalize com o amendoim."
+              "Retire a porção correspondente do escondidinho da geladeira.",
+              "Leve ao forno ou micro-ondas até aquecer completamente por dentro e o queijo derreter.",
+              "Sirva quente."
             ],
             "fonte": {
               "status": "verified",
-              "url": "https://www.receitasnestle.com.br/receitas/frango-xadrez",
-              "title": "Frango Xadrez: receita original, fácil e muito suculenta",
-              "domain": "receitasnestle.com.br",
+              "url": "https://www.tudoreceitas.com/receita-de-escondidinho-de-frango-cremoso-11119.html",
+              "title": "Receita de Escondidinho de frango cremoso",
+              "domain": "tudoreceitas.com",
               "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:24+00:00"
+              "checked_at": "2026-12-28T02:17:55+00:00"
             },
             "imagem": {
               "kind": "source",
-              "url": "https://d1uz88p17r663j.cloudfront.net/original/ebd673453e2b23ec1dd42663b280d497_frango-xadrez-receitas-nestle.jpg",
-              "alt": "Frango Xadrez"
+              "url": "https://cdn0.tudoreceitas.com/pt/posts/9/1/1/escondidinho_de_frango_cremoso_11119_orig.jpg",
+              "alt": "Escondidinho de frango cremoso"
             },
-            "id": "frango-xadrez-f69e7ec1"
+            "id": "escondidinho-de-frango-cremoso-9977f466"
           },
           {
             "nome": "Salada Verde com Cenoura Ralada",
             "curso": "entrada",
             "tempo": "10 minutos",
-            "porque": "Entrada leve para iniciar o jantar de sexta-feira.",
+            "porque": "Entrada leve para acompanhar o jantar de sexta.",
             "tags": [
+              "salada",
               "leve",
-              "vegetariano",
               "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
               "Folhas verdes variadas",
-              "1 cenoura ralada",
-              "Azeite, limão e sal"
+              "Cenoura ralada",
+              "Azeite e limão"
             ],
             "preparo": [
-              "Lave e seque as folhas verdes.",
-              "Misture com a cenoura ralada em uma tigela.",
-              "Tempere com azeite, limão e sal a gosto."
+              "Monte as folhas limpas em uma travessa com a cenoura ralada.",
+              "Tempere a gosto antes de consumir."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/180295-salada-verde-com-cenoura.html",
-              "checked_at": "2026-12-21T01:30:25+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
+              "checked_at": "2026-12-28T02:17:55+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/31789442/pexels-photo-31789442.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Uma vibrante salada de vegetais com cenouras, pepinos e alface em uma tigela de vidro.",
-              "bank_id": "31789442",
-              "credit": "Nuri's Faith",
+              "url": "https://images.pexels.com/photos/37332330/pexels-photo-37332330.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Prato vibrante de cenoura ralada e ovo em um prato simples, perfeito para refeições saudáveis.",
+              "bank_id": "37332330",
+              "credit": "Gu Ko",
               "query": "Salada Verde com Cenoura Ralada"
             },
             "id": "salada-verde-com-cenoura-ralada-a4921c7f"
           },
           {
-            "nome": "Salada de Frutas com Calda de Hortelã",
+            "nome": "Brigadeiro de Colher",
             "curso": "sobremesa",
             "tempo": "15 minutos",
-            "porque": "Sobremesa fresca, leve e cheia de vitaminas.",
+            "porque": "Doce clássico, reconfortante e perfeito para comemorar o início do fim de semana a dois.",
             "tags": [
               "doce",
-              "fruta",
-              "leve"
+              "chocolate",
+              "facil"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "Frutas variadas picadas (banana, mamão, maçã, abacaxi)",
-              "Folhas de hortelã fresca picadas",
-              "Suco de laranja"
+              "1 lata de leite condensado",
+              "2 colheres de sopa de achocolatado ou cacau em pó",
+              "1 colher de sopa de manteiga"
             ],
             "preparo": [
-              "Pique todas as frutas em cubos médios e coloque em uma tigela.",
-              "Misture o suco de laranja com as folhas de hortelã picadas.",
-              "Despeje a calda sobre as frutas e misture delicadamente.",
-              "Mantenha na geladeira até a hora de servir."
+              "Em uma panela, junte o leite condensado, o achocolatado e a manteiga.",
+              "Cozinhe em fogo médio, mexendo sempre sem parar até desgrudar do fundo da panela.",
+              "Divida em duas panelinhas ou copinhos e sirva morno."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudoreceitas.com/receita-de-salada-de-frutas-com-calda-de-hortela-7170.html",
-              "checked_at": "2026-12-21T01:30:26+00:00"
+              "suggested_url": "https://www.tudogostoso.com.br/receita/1149-brigadeiro-de-colher.html",
+              "checked_at": "2026-12-28T02:17:57+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/4552985/pexels-photo-4552985.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Close-up de uma salada de frutas frescas coberta com lascas de coco e hortelã para um lanche saudável.",
-              "bank_id": "4552985",
-              "credit": "ROMAN ODINTSOV",
-              "query": "Salada de Frutas com Calda de Hortelã"
+              "url": "https://images.pexels.com/photos/10003880/pexels-photo-10003880.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Uma vibrante composição plana apresentando pratos e colheres de cerâmica coloridos com designs abstratos.",
+              "bank_id": "10003880",
+              "credit": "Karen Laårk Boshoff",
+              "query": "Brigadeiro de Colher"
             },
-            "id": "salada-de-frutas-com-calda-de-hortela-0fdd620c"
+            "id": "brigadeiro-de-colher-69f3e9ec"
           }
         ]
       },
@@ -992,25 +965,65 @@
         "dia": "Sábado",
         "pratos": [
           {
+            "nome": "Salmão grelhado com purê de batata-doce",
+            "curso": "principal",
+            "tempo": "35 minutos",
+            "porque": "Atende à cota semanal de peixe com preparo rápido na frigideira antiaderente e acompanhamento nutritivo.",
+            "tags": [
+              "peixe",
+              "grelhado",
+              "saudavel"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "2 filés de salmão",
+              "2 batatas-doces médias",
+              "1 colher de sopa de manteiga",
+              "Suco de 1/2 limão",
+              "Sal e pimenta a gosto"
+            ],
+            "preparo": [
+              "Cozinhe a batata-doce em água até ficar macia, depois esmague com a manteiga e sal para fazer o purê.",
+              "Tempere os filés de salmão com sal, pimenta e suco de limão.",
+              "Aqueça uma frigideira antiaderente e grelhe os filés por cerca de 4 minutos de cada lado até dourar.",
+              "Sirva o salmão acompanhado do purê de batata-doce."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://guiadacozinha.com.br/salmao-grelhado-com-pure-de-batata-doce-teste-o-prato-delicado/",
+              "checked_at": "2026-12-28T02:18:02+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/37332337/pexels-photo-37332337.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Um delicioso prato de salmão grelhado com batatas doces e guarnição, servido em um prato decorativo.",
+              "bank_id": "37332337",
+              "credit": "Gu Ko",
+              "query": "Salmão grelhado com purê de batata-doce"
+            },
+            "id": "salmao-grelhado-com-pure-de-batata-doce-cd5fd5ad"
+          },
+          {
             "nome": "Bife acebolado",
             "curso": "principal",
             "tempo": "30 minutos",
-            "porque": "Prato principal rápido e saboroso para o almoço/jantar de fim de semana.",
+            "porque": "Opção rápida de carne vermelha para o segundo prato do sábado.",
             "tags": [
               "carne_vermelha",
               "pratico",
               "classico"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "4 bifes de contrafilé",
-              "2 cebolas em rodelas",
+              "400g de bifes de alcatra",
+              "1 cebola em rodelas",
               "Azeite, sal e pimenta"
             ],
             "preparo": [
               "Tempere os bifes com sal e pimenta.",
-              "Aqueça o azeite na frigideira e doure os bifes rapidamente.",
-              "Refogue as cebolas na mesma gordura até caramelizarem.",
+              "Grelhe os bifes em uma frigideira bem quente com azeite.",
+              "Refogue as cebolas na mesma frigideira até macia e dourem.",
               "Cubra os bifes com a cebola e sirva."
             ],
             "fonte": {
@@ -1019,7 +1032,7 @@
               "title": "Bife acebolado - Panelinha",
               "domain": "panelinha.com.br",
               "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:27+00:00"
+              "checked_at": "2026-12-28T02:18:03+00:00"
             },
             "imagem": {
               "kind": "source",
@@ -1029,244 +1042,66 @@
             "id": "bife-acebolado-959638fa"
           },
           {
-            "nome": "Sobrecoxa de frango com salsão, tomilho e laranja",
-            "curso": "principal",
-            "tempo": "45 minutos",
-            "porque": "Opção elaborada, porém simples de executar para o fim de semana.",
-            "tags": [
-              "frango",
-              "forno",
-              "aromatico"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "4 sobrecoxas de frango",
-              "Salsão, laranja, tomilho e gengibre",
-              "Azeite, sal e pimenta"
-            ],
-            "preparo": [
-              "Tempere o frango e doure na frigideira.",
-              "Adicione o salsão, gengibre, tomilho e suco de laranja.",
-              "Asse no forno a 200°C por 25 minutos até dourar."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/sobrecoxa-de-frango-com-salsao-tomilho-e-laranja",
-              "checked_at": "2026-12-21T01:30:27+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/39070795/pexels-photo-39070795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Close-up de uma torta de frango saborosa com crosta dourada em um prato laranja.",
-              "bank_id": "39070795",
-              "credit": "Mayara Caroline  Mombelli",
-              "query": "Sobrecoxa de frango com salsão, tomilho e laranja"
-            },
-            "id": "sobrecoxa-de-frango-com-salsao-tomilho-e-laranja-3673f324"
-          },
-          {
-            "nome": "Patê de Atum",
+            "nome": "Salada de Folhas Verdes com Tomate",
             "curso": "entrada",
             "tempo": "10 minutos",
-            "porque": "Petisco prático para acompanhar o momento de descanso no sábado.",
+            "porque": "Entrada leve e clássica para o almoço ou jantar de sábado.",
             "tags": [
-              "frio",
-              "rapido",
-              "petisco"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "1 lata de atum",
-              "Maionese e salsinha a gosto"
-            ],
-            "preparo": [
-              "Desfie o atum e misture com a maionese e a salsinha.",
-              "Sirva com torradas ou pão."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.tudogostoso.com.br/receita/12478-pate-de-atum.html",
-              "checked_at": "2026-12-21T01:30:28+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/5638521/pexels-photo-5638521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso atum selado com espinafre fresco e redução de balsâmico em um prato branco.",
-              "bank_id": "5638521",
-              "credit": "Shameel mukkath",
-              "query": "Patê de Atum"
-            },
-            "id": "pate-de-atum-2e1472c4"
-          },
-          {
-            "nome": "Cocada de Forno com Laranja",
-            "curso": "sobremesa",
-            "tempo": "30 minutos",
-            "porque": "Sobremesa caseira deliciosa que traz um toque cítrico especial.",
-            "tags": [
-              "doce",
-              "forno",
-              "caseiro"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "2 xícaras de chá de coco fresco ralado",
-              "1 lata de leite condensado",
-              "2 ovos",
-              "Raspas e suco de 1 laranja"
-            ],
-            "preparo": [
-              "Em uma tigela, misture o coco ralado, o leite condensado, os ovos, o suco e as raspas de laranja.",
-              "Despeje em uma travessa pequena untada.",
-              "Leve ao forno preaquecido a 180°C por cerca de 25 minutos até dourar a superfície."
-            ],
-            "fonte": {
-              "status": "verified",
-              "url": "https://panelinha.com.br/receita/cocada-de-forno-com-laranja",
-              "title": "Cocada de forno com laranja - Panelinha",
-              "domain": "panelinha.com.br",
-              "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:29+00:00"
-            },
-            "imagem": {
-              "kind": "source",
-              "url": "https://i.panelinha.com.br/i1/bk-5755-receita-cocada.webp",
-              "alt": "Cocada de Forno com Laranja"
-            },
-            "id": "cocada-de-forno-com-laranja-14f53ee0"
-          }
-        ]
-      },
-      {
-        "dia": "Domingo",
-        "pratos": [
-          {
-            "nome": "Picadinho",
-            "curso": "principal",
-            "tempo": "45 minutos",
-            "porque": "Carne vermelha reconfortante para o almoço ou jantar de domingo a dois.",
-            "tags": [
-              "carne_vermelha",
-              "conforto",
-              "tradicional"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500g de coxão mole em cubos",
-              "Bacon, cebola, alho, extrato de tomate e molho inglês"
-            ],
-            "preparo": [
-              "Doure o bacon e sele os cubos de carne.",
-              "Refogue com cebola, alho e extrato de tomate.",
-              "Acrescente o molho inglês e água, cozinhando até amaciava."
-            ],
-            "fonte": {
-              "status": "verified",
-              "url": "https://panelinha.com.br/receita/picadinho",
-              "title": "Picadinho - Panelinha",
-              "domain": "panelinha.com.br",
-              "confidence": 1.0,
-              "checked_at": "2026-12-21T01:30:30+00:00"
-            },
-            "imagem": {
-              "kind": "source",
-              "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
-              "alt": "Picadinho"
-            },
-            "id": "picadinho-6ec22b52"
-          },
-          {
-            "nome": "Bife com molho de limão e grão-de-bico",
-            "curso": "principal",
-            "tempo": "25 minutos",
-            "porque": "Refeição completa feita de forma ágil para encerrar a semana com chave de ouro.",
-            "tags": [
-              "carne_vermelha",
-              "pratico",
-              "completo"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "Contrafilé, grão-de-bico, limão-siciliano e manteiga"
-            ],
-            "preparo": [
-              "Grele os bifes e reserve.",
-              "Na mesma frigideira, salteie o grão-de-bico com manteiga e limão-siciliano.",
-              "Sirve junto com a carne."
-            ],
-            "fonte": {
-              "status": "unverified",
-              "url": "",
-              "suggested_url": "https://www.panelinha.com.br/receita/bife-com-molho-de-limao-g-de-bico",
-              "checked_at": "2026-12-21T01:30:30+00:00"
-            },
-            "imagem": {
-              "kind": "bank",
-              "url": "https://images.pexels.com/photos/33859572/pexels-photo-33859572.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Delicioso schnitzel servido com batatas assadas e limão, acompanhado de molho cremoso.",
-              "bank_id": "33859572",
-              "credit": "Zhang Thomas",
-              "query": "Bife com molho de limão e grão-de-bico"
-            },
-            "id": "bife-com-molho-de-limao-e-grao-de-bico-9eef5f04"
-          },
-          {
-            "nome": "Salada de Pepino ao Murro",
-            "curso": "entrada",
-            "tempo": "15 minutos",
-            "porque": "Entrada leve e crocante para abrir o apetite no domingo.",
-            "tags": [
+              "salada",
               "leve",
-              "vegetariano",
               "fresco"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "Pepino japonês, vinagre de arroz e óleo de gergelim"
+              "Folhas verdes variadas",
+              "Tomates em gomos",
+              "Azeite e vinagre"
             ],
             "preparo": [
-              "Bata nos pepinos, pique em pedaços diagonais e tempere com os ingredientes orientais."
+              "Disponha as folhas e os tomates em uma tigela.",
+              "Tempere com azeite, vinagre e sal antes de levar à mesa."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
-              "suggested_url": "https://www.tudoreceitas.com/receita-de-salada-de-pepino-ao-murro-10255.html",
-              "checked_at": "2026-12-21T01:30:31+00:00"
+              "suggested_url": "https://www.panelinha.com.br/receita/salada-de-folhas-verdes-com-tomate",
+              "checked_at": "2026-12-28T02:18:03+00:00"
             },
             "imagem": {
               "kind": "bank",
-              "url": "https://images.pexels.com/photos/36929171/pexels-photo-36929171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              "alt": "Uma salada mista vibrante com queijo feta, pepinos e tomates servida em um recipiente de vidro.",
-              "bank_id": "36929171",
-              "credit": "Christina & Peter",
-              "query": "Salada de Pepino ao Murro"
+              "url": "https://images.pexels.com/photos/5602486/pexels-photo-5602486.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Vista superior de uma salada fresca com queijo e tomates em um prato preto, perfeita para uma alimentação saudável.",
+              "bank_id": "5602486",
+              "credit": "Patricio Ledeill",
+              "query": "Salada de Folhas Verdes com Tomate"
             },
-            "id": "salada-de-pepino-ao-murro-9af70f10"
+            "id": "salada-de-folhas-verdes-com-tomate-3ef4178f"
           },
           {
             "nome": "Mousse de Limão Prático",
             "curso": "sobremesa",
             "tempo": "15 minutos",
-            "porque": "Sobremesa leve, cítrica e prática para o domingo.",
+            "porque": "Sobremesa gelada e refrescante para o fim de semana.",
             "tags": [
               "doce",
-              "rapido",
+              "facil",
               "gelado"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "Leite condensado, creme de leite e suco de limão"
+              "1 lata de leite condensado",
+              "1 lata de creme de leite",
+              "1/2 xícara de suco de limão"
             ],
             "preparo": [
-              "Bata todos os ingredientes no liquidificador, coloque nas taças e gelar."
+              "Bata todos os ingredientes no liquidificador até engrossar.",
+              "Coloque em recipientes individuais e gele por 2 horas."
             ],
             "fonte": {
               "status": "unverified",
               "url": "",
               "suggested_url": "https://www.receitasnestle.com.br/receitas/mousse-de-limao-pratico",
-              "checked_at": "2026-12-21T01:30:31+00:00"
+              "checked_at": "2026-12-28T02:18:04+00:00"
             },
             "imagem": {
               "kind": "bank",
@@ -1277,6 +1112,157 @@
               "query": "Mousse de Limão Prático"
             },
             "id": "mousse-de-limao-pratico-efeb81a2"
+          }
+        ]
+      },
+      {
+        "dia": "Domingo",
+        "pratos": [
+          {
+            "nome": "Carne de panela com batata e cenoura",
+            "curso": "principal",
+            "tempo": "45 minutos",
+            "porque": "Prato especial de domingo com carne vermelha e legumes, ideal para saborear a dois sem trabalho excessivo.",
+            "tags": [
+              "carne_vermelha",
+              "conforto",
+              "domingo"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "500g de acém em cubos grandes",
+              "2 batatas",
+              "2 cenouras",
+              "1 cebola",
+              "Tempero a gosto"
+            ],
+            "preparo": [
+              "Doure a carne na pressão com cebola.",
+              "Adicione água e cozinhe por 25 minutos na pressão.",
+              "Abra, junte as batatas e cenouras e cozinhe até amaciarem.",
+              "Ajuste o sal e sirva."
+            ],
+            "fonte": {
+              "status": "verified",
+              "url": "https://panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura",
+              "title": "Carne de panela com batata e cenoura - Panelinha",
+              "domain": "panelinha.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-28T02:18:04+00:00"
+            },
+            "imagem": {
+              "kind": "source",
+              "url": "https://i.panelinha.com.br/i1/bk-7414-carne-de-panela.webp",
+              "alt": "Carne de panela com batata e cenoura"
+            },
+            "id": "carne-de-panela-com-batata-e-cenoura-8776ef46"
+          },
+          {
+            "nome": "Tirinhas de Frango com Legumes",
+            "curso": "principal",
+            "tempo": "35 minutos",
+            "porque": "Acompanhamento leve de frango e vegetais para balancear o almoço de domingo.",
+            "tags": [
+              "frango",
+              "legumes",
+              "equilibrado"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "300g de frango em tiras",
+              "Cenoura, ervilha torta e salsão",
+              "Azeite e sal"
+            ],
+            "preparo": [
+              "Refogue o frango no azeite até dourar.",
+              "Acrescente os legumes fatiados e refogue rapidamente.",
+              "Sirva quente."
+            ],
+            "fonte": {
+              "status": "verified",
+              "url": "https://www.receitasnestle.com.br/receitas/tirinhas-de-frango-com-legumes",
+              "title": "Tirinhas de Frango com Legumes",
+              "domain": "receitasnestle.com.br",
+              "confidence": 1.0,
+              "checked_at": "2026-12-28T02:18:04+00:00"
+            },
+            "imagem": {
+              "kind": "source",
+              "url": "https://www.receitasnestle.com.br/sites/default/files/srh_recipes/1f417c7c0a3a432bda3e189a2cfa5d88.jpg",
+              "alt": "Tirinhas de Frango com Legumes"
+            },
+            "id": "tirinhas-de-frango-com-legumes-8e59df06"
+          },
+          {
+            "nome": "Salada Verde com Cenoura Ralada",
+            "curso": "entrada",
+            "tempo": "10 minutos",
+            "porque": "Entrada refrescante e saudável para abrir o apetite no domingo.",
+            "tags": [
+              "salada",
+              "leve",
+              "fresco"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "Mix de folhas",
+              "Cenoura ralada",
+              "Azeite e limão"
+            ],
+            "preparo": [
+              "Misture as folhas limpas e a cenoura em uma travessa.",
+              "Tempere na hora de servir."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
+              "checked_at": "2026-12-28T02:18:05+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/5741139/pexels-photo-5741139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Vista de cima de cenouras raladas frescas em uma tigela oval preta sobre uma superfície escura rústica.",
+              "bank_id": "5741139",
+              "credit": "Eva Bronzini",
+              "query": "Salada Verde com Cenoura Ralada"
+            },
+            "id": "salada-verde-com-cenoura-ralada-a4921c7f"
+          },
+          {
+            "nome": "Bolo de banana simples",
+            "curso": "sobremesa",
+            "tempo": "40 minutos",
+            "porque": "Bolo caseiro reconfortante para fechar a semana com chave de ouro no café do domingo.",
+            "tags": [
+              "bolo",
+              "doce",
+              "caseiro"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "Bananas, ovos, açúcar, farinha e fermento"
+            ],
+            "preparo": [
+              "Bata os ingredientes da massa e adicione o fermento.",
+              "Asse em forno médio por 30 minutos.",
+              "Sirva fatiado."
+            ],
+            "fonte": {
+              "status": "unverified",
+              "url": "",
+              "suggested_url": "https://www.tudogostoso.com.br/receita/12435-bolo-de-banana-simples.html",
+              "checked_at": "2026-12-28T02:18:06+00:00"
+            },
+            "imagem": {
+              "kind": "bank",
+              "url": "https://images.pexels.com/photos/5419335/pexels-photo-5419335.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "alt": "Três deliciosas fatias de pão de banana dispostas em um fundo branco limpo, perfeitas para fotografia de alimentos.",
+              "bank_id": "5419335",
+              "credit": "Polina Tankilevitch",
+              "query": "Bolo de banana simples"
+            },
+            "id": "bolo-de-banana-simples-ac751042"
           }
         ]
       }
