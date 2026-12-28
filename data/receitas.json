@@ -1,174 +1,171 @@
 {
   "versao_schema": 2,
-  "gerado_em": "2026-12-27T23:17:23-03:00",
+  "gerado_em": "2026-12-28T18:22:45-03:00",
   "diario": {
     "tipo": "diario",
-    "data": "27/12/2026",
-    "dia_semana": "domingo",
+    "data": "28/12/2026",
+    "dia_semana": "segunda",
     "pratos": [
       {
-        "nome": "Bife acebolado",
+        "nome": "Bife com molho de limão e grão-de-bico",
         "curso": "principal",
-        "tempo": "25 minutos",
-        "porque": "Um clássico reconfortante, rápido e focado na preferência por carne vermelha do casal.",
+        "tempo": "35 minutos",
+        "porque": "Combina carne vermelha grelhada de forma rápida com grão-de-bico, trazendo saciedade, fibras e excelente equilíbrio nutricional para o casal.",
         "tags": [
           "carne_vermelha",
           "rapido",
-          "prato_principal"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "2 bifes de contrafilé ou alcatra",
-          "1 cebola média",
-          "2 colheres de sopa de azeite",
-          "Sal a gosto",
-          "Pimenta-do-reino moída na hora a gosto"
-        ],
-        "preparo": [
-          "Tempere os bifes com sal e pimenta-do-reino dos dois lados.",
-          "Corte a cebola em rodelas finas.",
-          "Aqueça metade do azeite numa frigideira em fogo alto e doure os bifes por cerca de 2 minutos de cada lado.",
-          "Retire os bifes e reserve em um prato.",
-          "Na mesma frigideira, adicione o restante do azeite e refogue a cebola até murchar e dourar.",
-          "Volte os bifes para a frigideira apenas para aquecer e sirva com as cebolas por cima."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/bife-acebolado",
-          "title": "Bife acebolado - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-27T17:16:40+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-7957-blog-ayu8198.webp",
-          "alt": "Bife acebolado"
-        },
-        "id": "bife-acebolado-959638fa"
-      },
-      {
-        "nome": "Picadinho",
-        "curso": "principal",
-        "tempo": "40 minutos",
-        "porque": "Prato saboroso com carne vermelha que rende sobras perfeitas para o almoço individual do dia seguinte.",
-        "tags": [
-          "carne_vermelha",
-          "rende_sobra",
-          "prato_principal"
+          "proteina"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de coxão mole em cubos",
-          "50g de bacon em cubos",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "2 colheres de sopa de extrato de tomate",
-          "Azeite, sal e água o quanto baste"
+          "2 bifes de contrafilé",
+          "1 xícara de grão-de-bico cozido",
+          "1 cebola roxa em fatias",
+          "Suco e raspas de 1 limão-siciliano",
+          "1 colher (sopa) de páprica doce",
+          "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Doure o bacon em sua própria gordura numa panela e reserve.",
-          "Na mesma panela, doure os cubos de carne em pequenas quantidades para não juntar água.",
-          "Acrescente a cebola e o alho, refogando até murchar.",
-          "Adicione o extrato de tomate, o bacon e cubra com água.",
-          "Tampe e deixe cozinhar em fogo baixo até que a carne esteja macia e o caldo encorpado."
+          "Tempere os bifes com sal, pimenta e metade da páprica doce.",
+          "Aqueça uma frigideira com azeite e grelhe os bifes por cerca de 3 minutos de cada lado; reserve.",
+          "Na mesma frigideira, refogue a cebola roxa até murchar levemente.",
+          "Adicione o grão-de-bico cozido, o suco e as raspas de limão e o restante da páprica, aquecendo por 2 minutos.",
+          "Sirva os bifes acompanhados do grão-de-bico temperado."
         ],
         "fonte": {
           "status": "verified",
-          "url": "https://panelinha.com.br/receita/picadinho",
-          "title": "Picadinho - Panelinha",
+          "url": "https://panelinha.com.br/receita/bife-com-molho-de-limao-e-grao-de-bico",
+          "title": "Bife com molho de limão e grão-de-bico - Panelinha",
           "domain": "panelinha.com.br",
           "confidence": 1.0,
-          "checked_at": "2026-12-27T17:16:41+00:00"
+          "checked_at": "2026-12-28T21:22:53+00:00"
         },
         "imagem": {
           "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-9273-blog-prato-picadinho-louca-e-panela-oxford-1-2.webp",
-          "alt": "Picadinho"
+          "url": "https://i.panelinha.com.br/i1/bk-7174-img-9932.webp",
+          "alt": "Bife com molho de limão e grão-de-bico"
         },
-        "id": "picadinho-6ec22b52"
+        "id": "bife-com-molho-de-limao-e-grao-de-bico-43f65ca8"
       },
       {
-        "nome": "Vagem refogada com cominho, limão e mel",
-        "curso": "entrada",
-        "tempo": "15 minutos",
-        "porque": "Uma entrada leve, rica em vegetais, com toque agridoce que equilibra o cardápio.",
-        "tags": [
-          "vegetariano",
-          "entrada",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "200g de vagem holandesa limpa",
-          "1 colher de sopa de mel",
-          "1 colher de sopa de caldo de limão",
-          "1 pitada de cominho em pó",
-          "1 dente de alho picado",
-          "Azeite e sal a gosto"
-        ],
-        "preparo": [
-          "Aqueça um fio de azeite numa frigideira e refogue o alho rapidamente.",
-          "Adicione a vagem holandesa e refogue por cerca de 3 minutos mexendo sempre.",
-          "Tempere com o cominho e uma pitada de sal.",
-          "Misture o mel com o caldo de limão e despeje sobre a vagem.",
-          "Deixe cozinhar por mais 1 minuto até caramelizar levemente e sirva morna."
-        ],
-        "fonte": {
-          "status": "verified",
-          "url": "https://panelinha.com.br/receita/vagem-refogada-com-cominho-limao-e-mel",
-          "title": "Vagem refogada com cominho, limão e mel - Panelinha",
-          "domain": "panelinha.com.br",
-          "confidence": 1.0,
-          "checked_at": "2026-12-27T17:16:41+00:00"
-        },
-        "imagem": {
-          "kind": "source",
-          "url": "https://i.panelinha.com.br/i1/bk-1535-ayu8139.webp",
-          "alt": "Vagem refogada com cominho, limão e mel"
-        },
-        "id": "vagem-refogada-com-cominho-limao-e-mel-bb4a93e6"
-      },
-      {
-        "nome": "Batata rústica na Air Fryer da Rita Lobo",
-        "curso": "sobremesa",
+        "nome": "Picadinho oriental em uma panela só",
+        "curso": "principal",
         "tempo": "30 minutos",
-        "porque": "Nota do curador: embora classificada como acompanhamento na fonte, encaixa-se como carboidrato prático sem fritura para complementar a refeição.",
+        "porque": "Receita ágil em panela única que mistura tiras de carne vermelha com legumes variados, garantindo praticidade, sabor marcante e sobra para o almoço.",
         "tags": [
-          "airfryer",
+          "carne_vermelha",
           "pratico",
-          "acompanhamento"
+          "legumes"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de contrafilé em tiras",
+          "1 abobrinha em cubos",
+          "1 pimentão vermelho em tiras",
+          "100g de cogumelo-de-paris fatiado",
+          "4 colheres (sopa) de shoyu",
+          "Azeite, alho e cebola picados a gosto"
+        ],
+        "preparo": [
+          "Tempere as tiras de carne com um pouco de alho e cebola.",
+          "Aqueça uma panela grande com azeite e doure a carne rapidamente em fogo alto; retire e reserve.",
+          "Na mesma panela, refogue os cogumelos, o pimentão e a abobrinha até ficarem al dente.",
+          "Retorne a carne para a panela, adicione o shoyu e misture bem.",
+          "Deixe cozinhar por mais 2 minutos para incorporar os sabores e sirva quente."
+        ],
+        "fonte": {
+          "status": "verified",
+          "url": "https://panelinha.com.br/receita/picadinho-oriental-em-uma-panela-so",
+          "title": "Picadinho oriental em uma panela só - Panelinha",
+          "domain": "panelinha.com.br",
+          "confidence": 1.0,
+          "checked_at": "2026-12-28T21:22:53+00:00"
+        },
+        "imagem": {
+          "kind": "source",
+          "url": "https://i.panelinha.com.br/i1/bk-4825-picadinho-oriental-em-uma-panela-so.webp",
+          "alt": "Picadinho oriental em uma panela só"
+        },
+        "id": "picadinho-oriental-em-uma-panela-so-43a9b64c"
+      },
+      {
+        "nome": "Salada Verde com Cenoura Ralada",
+        "curso": "entrada",
+        "tempo": "10 minutos",
+        "porque": "Adiciona frescor, fibras e vitaminas cruas ao jantar, equilibrando perfeitamente a refeição com carne vermelha.",
+        "tags": [
+          "entrada",
+          "leve",
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 batatas médias",
-          "1 ramo de alecrim",
-          "1 dente de alho amassado",
-          "1 colher de sopa de azeite",
+          "2 xícaras de folhas verdes variadas higienizadas",
+          "1 cenoura média ralada",
+          "Azeite de oliva extra virgem",
+          "Suco de limão",
           "Sal a gosto"
         ],
         "preparo": [
-          "Lave bem as batatas e corte em gomos no formato de publicar rústicas com casca.",
-          "Seque bem os pedaços com um pano limpo ou papel-toalha.",
-          "Em uma tigela, misture as batatas com o azeite, o sal, o alecrim e o dente de alho amassado.",
-          "Disponha na cesta da Air Fryer.",
-          "Programe a 200°C por cerca de 25 minutos, sacudindo a cesta na metade do tempo até dourar."
+          "Lave bem e rasgue as folhas verdes se necessário.",
+          "Descasque e rale a cenoura no ralo grosso.",
+          "Disponha as folhas em uma travessa e espalhe a cenoura ralada por cima.",
+          "Tempere com azeite, suco de limão e sal momentos antes de servir."
         ],
         "fonte": {
           "status": "unverified",
           "url": "",
-          "suggested_url": "https://www.panelinha.com.br/receita/Batata-rustica-na-Air-Fryer",
-          "checked_at": "2026-12-27T17:16:42+00:00"
+          "suggested_url": "https://panelinha.com.br/receita/salada-verde-com-cenoura-ralada",
+          "checked_at": "2026-12-28T21:22:53+00:00"
         },
         "imagem": {
           "kind": "bank",
-          "url": "https://images.pexels.com/photos/7961933/pexels-photo-7961933.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "alt": "Delicioso prato de batatas fritas crocantes, batatas recheadas, pedaços de queijo e molhos em uma mesa de madeira rústica.",
-          "bank_id": "7961933",
-          "credit": "Lucas Andrade",
-          "query": "Batata rústica na Air Fryer da Rita Lobo"
+          "url": "https://images.pexels.com/photos/31789442/pexels-photo-31789442.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Uma vibrante salada de vegetais com cenouras, pepinos e alface em uma tigela de vidro.",
+          "bank_id": "31789442",
+          "credit": "Nuri's Faith",
+          "query": "Salada Verde com Cenoura Ralada"
         },
-        "id": "batata-rustica-na-air-fryer-da-rita-lobo-ecda88b4"
+        "id": "salada-verde-com-cenoura-ralada-a4921c7f"
+      },
+      {
+        "nome": "Mousse de Limão Prático",
+        "curso": "sobremesa",
+        "tempo": "15 minutos",
+        "porque": "Uma sobremesa clássica, rápida, refrescante e de preparo descomplicado para finalizar o jantar a dois.",
+        "tags": [
+          "sobremesa",
+          "doce",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "1 lata de leite condensado",
+          "1 caixinha de creme de leite",
+          "1/2 xícara de suco de limão espremido",
+          "Raspas de limão para decorar"
+        ],
+        "preparo": [
+          "No liquidificador, adicione o leite condensado e o creme de leite.",
+          "Bata em velocidade média e vá despejando o suco de limão aos poucos.",
+          "Bata por cerca de 3 minutos até obter uma mistura homogênea e cremosa.",
+          "Distribua em tigelinhas individuais, decore com raspas de limão e leve à geladeira por 10 minutos antes de servir."
+        ],
+        "fonte": {
+          "status": "unverified",
+          "url": "",
+          "suggested_url": "https://tudogostoso.com.br/receita/18063-mousse-de-limao-pratico.html",
+          "checked_at": "2026-12-28T21:22:54+00:00"
+        },
+        "imagem": {
+          "kind": "bank",
+          "url": "https://images.pexels.com/photos/1893566/pexels-photo-1893566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "alt": "Deliciosa mousse de limão decorada com framboesas frescas, hortelã e raspas de chocolate em um prato preto.",
+          "bank_id": "1893566",
+          "credit": "Valeria Boltneva",
+          "query": "Mousse de Limão Prático"
+        },
+        "id": "mousse-de-limao-pratico-efeb81a2"
       }
     ]
   },
